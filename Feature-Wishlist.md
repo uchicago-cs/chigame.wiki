@@ -24,11 +24,11 @@ Users must be able to create matches for a specific game. This feature is not re
 - Mechanisms for inviting specific users to the lobby (or opening it up just to friends, or specific groups of friends).
 - Keeping track of the outcome of a match. 
 
-## Friend Groups + Match Proposals
+## Groups + Match Proposals
 
-Besides supporting a "friend" relationship between users, it must also be possible to create groups of friends, and to provide mechanisms for inviting someone to join a group of friends.
+Besides supporting a "friend" relationship between users, it must also be possible to create groups of users, and to provide mechanisms for inviting someone to join a group of user (note: the users in these groups do not necessarily have to be friends with each other).
 
-Groups of friends must be able to message each other, and to send out "match proposals", where a member of the group suggests playing a specific game, providing a date and time for the match, and other members of the group confirm whether they're interested or not. If enough friends are interested, the match proposal becomes a lobby for that match.
+Groups must be able to message each other, and to send out "match proposals", where a member of the group suggests playing a specific game, providing a date and time for the match, and other members of the group confirm whether they're interested or not. If enough group members are interested, the match proposal becomes a lobby for that match.
 
 ## Tournaments
 
