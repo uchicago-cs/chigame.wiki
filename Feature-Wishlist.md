@@ -58,7 +58,7 @@ This would be a very design-heavy feature, as our current data model does not in
 
 Ultimately, it should be possible for users to play multiplayer games in their browser through chigame. To get to that point, it would be valuable for a team or two to start exploring what the implementation of these games could look like on the frontend, as well as the kind of API calls they might need to make to chigame.
 
-This is a very experimental component, as it involves researching technologies that we have not covered in class. It can be suitable for teams who are particularly interested in that research aspect of software development.
+This is a very experimental component, as it involves researching technologies that we have not covered in class, particularly the use of JavaScript and JavaScript-based frontend libraries. This doesn't mean you have to already know about these technologies to work on this component; instead, this component can give a team more experience with researching new technologies/libraries for a project.
 
 ## APIs
 
