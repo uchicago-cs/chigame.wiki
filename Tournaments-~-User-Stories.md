@@ -1,8 +1,8 @@
-## User Stories for Creating a Tournament
+## User stories for creating a tournament
 
 
-## User Stories for a Tournament in Progress
+## User stories for a tournament in progress
 
 
-## User Stories for Displaying a Tournament
+## User stories for displaying a tournament
 
