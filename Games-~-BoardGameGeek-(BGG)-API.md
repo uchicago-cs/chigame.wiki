@@ -1,6 +1,8 @@
-# Using the BoardGameGeek (BGG) API
+## Using the BoardGameGeek (BGG) API
 
-## Official API Documentation and Guides
+We plan to use the information from BGG to assist admins when they create games. 
+
+### Official API Documentation and Guides
 
 The official documentation: https://boardgamegeek.com/wiki/page/BGG_XML_API2
 
@@ -10,7 +12,7 @@ All calls use the following base url:
 
 `https://www.boardgamegeek.com/xmlapi2/`
 
-## Getting a list of games
+### Getting a list of games
 
 Returns all games with `<search_term>` contained in their name, sorted alphabetically:
 
@@ -27,7 +29,7 @@ Get a list of the hottest boardgames on the site:
 Ex: `https://www.boardgamegeek.com/xmlapi2/search?type=boardgame&query=catan`
 
 
-## Getting information on a game
+### Getting information on a game
 
 Returns the listing information for the game with id equal to `<bgg_id>`:
 
@@ -40,7 +42,7 @@ We can get extra information on description and ratings by adding stats:
 Ex: `https://www.boardgamegeek.com/xmlapi2/thing?id=13&stats=1`
 
 
-## Handling the XML Response
+### Handling the XML Response
 
 The BGG API returns XML, not JSON, so we need to handle responses slightly differently.
 
