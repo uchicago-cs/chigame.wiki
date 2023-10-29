@@ -26,7 +26,7 @@ Get a list of the hottest boardgames on the site:
 
 `/hot?boardgame`
 
-Ex: `https://www.boardgamegeek.com/xmlapi2/search?type=boardgame&query=catan`
+Example response: https://www.boardgamegeek.com/xmlapi2/search?type=boardgame&query=catan
 
 
 ### Getting information on a game
@@ -39,7 +39,7 @@ We can get extra information on description and ratings by adding stats:
 
 `/thing?id=<bgg_id>&stats=1`
 
-Ex: `https://www.boardgamegeek.com/xmlapi2/thing?id=13&stats=1`
+Example response: https://www.boardgamegeek.com/xmlapi2/thing?id=13&stats=1
 
 
 ### Handling the XML Response
