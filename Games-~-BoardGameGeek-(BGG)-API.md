@@ -35,7 +35,7 @@ Returns the listing information for the game with id equal to `<bgg_id>`:
 
 `/thing?id=<bgg_id>`
 
-We can get extra information on ratings by adding `stats=1`:
+We can get extra information on ratings and other statistics by adding `stats=1`:
 
 `/thing?id=<bgg_id>&stats=1`
 
