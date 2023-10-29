@@ -2,21 +2,26 @@
 
 ## Official API Documentation and Guides
 
-https://boardgamegeek.com/wiki/page/BGG_XML_API2
+The official documentation: https://boardgamegeek.com/wiki/page/BGG_XML_API2
 
-http://www.tayloraliss.com/bggapi/
+A useful guide someone put together: http://www.tayloraliss.com/bggapi/
 
-All calls use the following base url: `https://www.boardgamegeek.com/xmlapi2/`
+All calls use the following base url: 
+
+`https://www.boardgamegeek.com/xmlapi2/`
 
 ## Getting a list of games
 
-Returns all games with search_term contained in their name, sorted alphabetically
+Returns all games with `<search_term>` contained in their name, sorted alphabetically:
+
 `/search?type=boardgame&query=<search_term>`
 
-We can require that the result exactly match the search term
+We can require that the result exactly match the search term:
+
 `/search?type=boardgame&exact=1&query=<search_term>`
 
-Get a list of the hottest boardgames on the site
+Get a list of the hottest boardgames on the site:
+
 `/hot?boardgame`
 
 Ex: `https://www.boardgamegeek.com/xmlapi2/search?type=boardgame&query=catan`
@@ -24,16 +29,20 @@ Ex: `https://www.boardgamegeek.com/xmlapi2/search?type=boardgame&query=catan`
 
 ## Getting information on a game
 
-Returns the listing information for the game with id equal to `<bgg_id>`
+Returns the listing information for the game with id equal to `<bgg_id>`:
+
 `/thing?id=<bgg_id>`
 
-We can get extra information on description and ratings by adding stats
+We can get extra information on description and ratings by adding stats:
+
 `/thing?id=<bgg_id>&stats=1`
 
 Ex: `https://www.boardgamegeek.com/xmlapi2/thing?id=13&stats=1`
 
 
 ## Handling the XML Response
+
+The BGG API returns XML, not JSON, so we need to handle responses slightly differently.
 
 #### JS
 
