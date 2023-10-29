@@ -39,17 +39,17 @@ Ex: `https://www.boardgamegeek.com/xmlapi2/thing?id=13&stats=1`
 
 ```
 fetch(url)
-.then(response => response.text())
-.then(data => {
-let parser = new DOMParser();
-let xmlDoc = parser.parseFromString(data, "text/xml");
+    .then(response => response.text())
+    .then(data => {
+        let parser = new DOMParser();
+        let xmlDoc = parser.parseFromString(data, "text/xml");
 
-let name = xmlDoc.querySelector('name').getAttribute('value');
-let image = xmlDoc.querySelector('image').textContent;
-let description = xmlDoc.querySelector('description').textContent;
-}).catch(error => {
-console.error('Error:', error);
-});
+        let name = xmlDoc.querySelector('name').getAttribute('value');
+        let image = xmlDoc.querySelector('image').textContent;
+        let description = xmlDoc.querySelector('description').textContent;
+    }).catch(error => {
+        console.error('Error:', error);
+    });
 ```
 
 
@@ -63,5 +63,6 @@ response = requests.get(url)
 root = ET.fromstring(response.text)
 
 name = root.find(".//name").text
+image = root.find(".//image").text
 description = root.find(".//description").text
 ```
