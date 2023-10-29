@@ -71,7 +71,7 @@ import xml.etree.ElementTree as ET
 response = requests.get(url)
 root = ET.fromstring(response.text)
 
-name = root.find(".//name").text
+name = root.find(".//name").value
 image = root.find(".//image").text
 description = root.find(".//description").text
 ```
