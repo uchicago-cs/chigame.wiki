@@ -6,3 +6,6 @@
 
 * Games
   * [User Stories](./Games-~-User-Stories)
+
+* Matches
+  * [User Stories](./Matches-~-User-Stories)
