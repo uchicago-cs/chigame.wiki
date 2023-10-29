@@ -1,8 +1,24 @@
-# Match Selection
+# Creating a Lobby
 
-# Joining a Lobby
+Alex wants to play a game of Catan with their friends. While logged into the ChiGame website, Alex navigates to the “Create a Lobby” tab. Here, they find a form which asks for the game they want to play. Upon selecting Catan, a series of other fields appear, specific to Catan, allowing Alex to tweak the match to their preferences. These fields have default values and Alex only adds 30 seconds to the turn timer. There is an optionally null field at the bottom of the form which asks Alex to specify any friends they would like an automatically generated invite to. 
+# Finding/Joining a Lobby
 
-# Match Instantiation
+Sam wants to play a game of Catan while sitting in class. Sam decides that they will just join a random group of players (all of Sam’s friends are paying attention). Sam navigates to the “Live Lobbies” tab of the ChiGame website, where they find a view that aggregates all the live lobbies on the website currently. Sam can see a list of lobby names; moreover, (1) the lobby’s game, (2) the number of players in the lobby, and (3) the time until the match starts  are featured centrally. Sam searches this page for lobbies with “advanced” in their name. Sam then filters the listings so that only lobbies for Catan appear on the page. Finally, Sam sorts the lobby in order of the number of players in the lobby.
+
+Alex finds a lobby for Codenames that they want to know more about. After clicking on the lobby name, Alex is directed to a page for the lobby, where they see their two friends who are in the lobby, of the three users in the lobby (Alex can’t see the third user’s information). Alex also sees that the turn timers for the instance of Codenames played in this lobby are set to 15 seconds; although it is the only game parameter that has been tweaked, Alex closes the window to find another lobby.
+
+Joan receives an invite link to a lobby from a friend. After clicking on the link, they are brought to the detailed view of the lobby. The lobby is neither full, nor has the match start timer run out. Joan is already logged-in, and so they click the “Join Lobby” button on the screen. A window appears, confirming that Joan is in the lobby, prompting Joan to share the lobby link with other people.
+
+Alex is not logged-in; when he goes to click a “Join Lobby” button on a lobby details page, he is redirected to the login page.
+
+# In the Lobby/Match Instantiation
+Sam joins a lobby, but wants to poke around the ChiGame website. After they close out of the lobby detail window, Sam notices that there is a banner across the top of the site, informing them that they are currently in a lobby, with the lobby’s name and the lobby’s time-to-start. Sam, upon clicking on the banner, is returned to the relevant lobby details page. 
+
+Joan created a lobby for checkers with their friend, but realizes that they have dinner obligations and will not have time for the match. From the lobby details page, Joan sees that where the “Join Lobby” button is normally is a “Leave Lobby” button. After clicking on it, Joan sees that they are no longer in the lobby, but that the lobby still exists. Joan’s friend then leaves–the last person in the lobby–at which point the lobby no longer appears on the lobby aggregation page. 
+
+Alex is in a lobby when it fills up. Even though there is another 40 seconds on the lobby’s time-to-start timer, Alex is redirected to the match. 
+
+Sam is in a lobby when the time-to-start timer for the match runs out. The lobby isn’t empty, but the number of users is less than the minimum needed for the game Sam wants to play. Sam is on the lobby details page when he is redirected to the lobby aggregation page. 
 
 # Match Ending Procedures
 
