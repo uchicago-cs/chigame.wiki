@@ -37,30 +37,17 @@ As a registered user, I want to create a tournament so that I can invite players
 
 # User stories for a tournament in progress
 
-- As a participant, I want to receive a notification when my match in the tournament is about to begin, so that I can be prepared and join promptly.
+- Sam has just registered for a tournament. Before registering, Sam was able to see the rules and format of the tournament, scenarios for dealing with draws/ties in a match, and what game the tournament was for. After he registered, he is able to see detailed information on the tournament structure, such as the general setup of the tournament bracket. When his opponent has been decided, he receives a notification letting him know that it's time to join the match. 
 
-- As a participant, I want clear instructions on how the matches are determined, including who my opponent is and which side I'll be playing (e.g., left or right side of the bracket).
+- Sam joins the match and plays against his opponent. He is able to communicate with his opponent through a live chat, which he does by wishing his opponent luck. After Sam wins, Sam is met with a congratulatory message celebrating his win. He leaves the match lobby and returns to the tournament bracket view, where he can see an updated tournament bracket showing that he advanced to the next round. He can also look at the other participants in the tournament to get a better idea of who he might play against in the future. 
 
-- As a participant, I want the system to update the bracket in real-time after each match, so that I can track my progress and see who my potential future opponents are.
+- While Sam waits for his next opponent, he clicks on the tournament match he just played and is able to get some match statistics (scores, time played, live chat) to see what he could have done differently.  
 
-- As a participant, I want to be notified immediately after the match is over, indicating whether I won or lost, and what the next steps are in the tournament.
+- After Sam views his stats from the last game, he clicks on a match in progress and is able to spectate a game as it is being played. He can communicate with other spectators if he wants to through a chat feature that the current participants of a match can't see. He is brought back to the tournament bracket view after the game concludes. The same is true for Olivia, Sam's opponent that lost.
 
-- As a participant, I want the option to review match statistics, such as scores, time played, and any other relevant metrics, after the match concludes.
+- Sam plays his second match in the tournament and gets disconnected from the match due to his Wifi cutting out. Once his Wifi returns and he enters the match again, he is able to contact an administrator or tournament organizer to explain what happened. The tournament organizer can decide to either eliminate Sam from the tournament or restart the match from the beginning. Luckily for Sam, the tournament organizer chooses the latter, leading to Sam's second win in the tournament. 
 
-- As a participant, I want the ability to engage in live chat with my opponent and spectators during the match, fostering a sense of community and sportsmanship.
-
-- As a participant, I want to see a clear visual representation of the tournament bracket, showing both my progress and the overall state of the tournament.
-
-- As a participant, I want to understand the rules and format of the tournament (e.g., double elimination, single elimination) before it begins, ensuring a fair and competitive environment.
-
-- As a participant, I want to have the option to spectate other ongoing matches within the tournament, providing an opportunity to learn from other players and observe different strategies.
-
-- As a participant, I want to receive a congratulatory message or acknowledgment when I advance to the next round, celebrating my progress in the tournament.
-
-- As a participant, I want the option to communicate with tournament organizers or administrators in case of disputes, technical issues, or other concerns during the tournament.
-
-- As a participant, I want the system to provide clear guidelines on tiebreakers or sudden death scenarios, ensuring a fair resolution in case of a match draw.
-
+- Sam continues playing in the tournament until he reaches the final round. Somehow, this final round results in a draw (perhaps due to the game they play allowing for draws). The tournament organizers follow the rules for draws they established when creating the tournament, and Sam ultimately wins the whole tournament.
 
 # User stories for displaying a tournament
 
