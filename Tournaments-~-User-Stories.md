@@ -62,7 +62,7 @@ As a registered user, I want to create a tournament so that I can invite players
 - As a participant, I want the system to provide clear guidelines on tiebreakers or sudden death scenarios, ensuring a fair resolution in case of a match draw.
 
 
-## User stories for displaying a tournament
+# User stories for displaying a tournament
 
 - Double-elimination
 
