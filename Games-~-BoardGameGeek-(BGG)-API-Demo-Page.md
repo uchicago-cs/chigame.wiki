@@ -1,4 +1,6 @@
-Related issue [here](https://github.com/uchicago-cs/chigame/issues/46). This is code to designed integrated into the Create Game Page in the future. We decided to put it here in order to avoid dangling branches.
+Related issue [here](https://github.com/uchicago-cs/chigame/issues/46). This code implements both two API calls from BGG: 1) Gets all games that match an exact query and 2) Gets game details for those games. See [here](https://github.com/uchicago-cs/chigame/wiki/Games-~-BoardGameGeek-(BGG)-API) for our BGG documentation.
+
+This is code to designed integrated into the Create Game Page in the future. We decided to put it here in order to avoid dangling branches.
 
 src/chigame/games/forms.py
 ```python
