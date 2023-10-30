@@ -6,8 +6,8 @@
 
 * Games
   * [User Stories](./Games-~-User-Stories)
-  * [BoardGameGeek (BGG) API](./Games-~-BoardGameGeek-(BGG)-API)
-
+  * [BoardGameGeek API Documentation](./Games-~-BoardGameGeek-(BGG)-API)
+  * [BoardGameGeek API Demo Page](Games-~-BoardGameGeek-(BGG)-API-Demo-Page)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
