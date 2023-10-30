@@ -1,7 +1,41 @@
-## User stories for creating a tournament
+# User stories for creating a tournament
+As a registered user, I want to create a tournament so that I can invite players and organize competitive matches.
 
+**Actors**: Registered user
 
-## User stories for a tournament in progress
+**Preconditions**: 
+- The user is logged into the website.
+- The user is in good standing (not banned or suspended).
+
+**Main Success Scenario**:
+
+1. The user navigates to the "Tournaments" section of the website.
+2. The user clicks on the "Create Tournament" button.
+3. The website displays a tournament creation form.
+4. The user provides a name for the tournament.
+5. The user selects the game to be played from a dropdown list of supported games.
+6. The user specifies the start and end dates of the tournament.
+7. The user can optionally set a maximum number of players or teams.
+8. The user can optionally provide a description or any other rules/details for the tournament.
+9. The user clicks on the "Submit" button.
+10. The website validates the provided data:
+    - If there are errors (e.g., missing fields, invalid dates), the website displays an error message prompting the user to correct the issues.
+    - If the data is valid, the website saves the tournament details and confirms the creation to the user.
+11. The user is redirected to the newly created tournament page, where they can invite players, set up matches, and view tournament details.
+
+**Alternative Flows**:
+
+- 4a. If the user tries to use a tournament name that already exists, the system prompts them to choose another name.
+- 5a. If the desired game isn't on the list, the user may need to request it be added by administrators or choose a different game.
+- 9a. The user can click on the "Cancel" button to discard the tournament creation process at any step.
+
+**Postconditions**:
+
+- The tournament is successfully created.
+- The user can manage and monitor the tournament through its dedicated page.
+- Other registered users can view and potentially join the tournament, based on the settings the creator has set.
+
+# User stories for a tournament in progress
 
 - As a participant, I want to receive a notification when my match in the tournament is about to begin, so that I can be prepared and join promptly.
 
