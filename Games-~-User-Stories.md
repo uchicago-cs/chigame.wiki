@@ -16,11 +16,12 @@
 - continuing...
 - After exploring the *Perudo* page, Alex decides to rate the game since he had enjoyed playing it with his friends. He notices a rating section just below the game's title. There is a star system ranging from 1 to 5. Alex hovers over the stars, and as he does so, the stars light up to indicate the potential rating. He clicks on the fourth star, giving the game a rating of 4 out of 5.
 - Just below the rating system, he spots a button that says *Write a Review*. Curious, Alex clicks on it. A pop-up window appears with a text box prompting Alex to share his thoughts about the game. He types in his feedback and experience, mentioning how much fun he had playing the game during a recent get-together. Satisfied with his review, Alex clicks on the *Submit* button.
-- As he continues to explore, Alex finds an option that says *Add to List*. He clicks on it and a dropdown appears, showing him options like *Favorites,* *Want to Play,* and *Played Games.* There is also an option to create a new custom list. Alex decides to add *Perudo* to his *Favorites* and also creates a new custom list titled *Games for Parties*. He adds *Perudo* to this list as well.
+- As he continues to explore, Alex finds an option that says *Add to List*. He clicks on it and a dropdown appears, showing him options like *Favorites,* *Want to Play,* and *Played Games.* There is also an option to create a new custom list. Alex decides to add *Perudo* to his *Favorites* and also creates a new custom list titled *Games for Parties*. He adds *Perudo* to this list as well. 
 - Alex can view his lists, and choose to add, remove, or reorder games from his custom lists on his *Lists* page.
-- Alex has the ability adjust the visibility of his lists. The possible options are *Private*, *Unlisted*, or *Public*.
+- Alex has the ability adjust the visibility of his lists. The possible options are *Private*, *Unlisted*, or *Public*. By default, lists are *Public*. He sets the visibility of *Games for Parties* to *Unlisted*.
 - Alex sends a link to his *Games for Parties* list to his friend, Emily. 
-- Emily clicks on the link and is able to view the list. She navigates to Alex's page and is able to view all his other public lists.
+- Emily clicks on the link and is able to view the list. She navigates to Alex's page and is able to view all his public lists.
+- If Alex had set the visibility to *Private*, Emily would have gotten a *404 Error* when viewing the link
 
 ### Staff user
 
