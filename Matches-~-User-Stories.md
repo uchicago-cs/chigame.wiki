@@ -61,11 +61,11 @@ Sylvie, Simon, Red, and Yves start another match for Root. They choose to play o
 ## Blood on the Clocktower (5-20 players)
 Ben, Sully, Adam, Laurie, Blair, Brooke, Holly, Isaac, Dom, Carley, and Angela start a match for Blood on the Clocktower. Blood on the Clocktower can be played with as few as five players and as many as twenty. Ben is the storyteller (that is, he runs the game) and is playing the Sentinel, a Fabled role (a storyteller role which cannot win or lose). Carley, Sully, and Holly are evil and Adam, Laurie, Blair, Brooke, Isaac, Dom, and Angela are good. Carley is the demon and Sully and Holly are her minions. Brooke is an Outsider. Adam is the Farmer, Laurie is the Poppy Grower, Blair is the Balloonist, Brooke is the Snitch, Isaac is the Fisherman, Dom is the King, and Angela is the General. The demon bluffs are Sailor, Pixie, and Choirboy. The last players left alive are Carley, Holly, and Laurie, so evil wins. After the match, Sully checks the match statistics. He sees the date and time the match was played, who he played Blood on the Clocktower with and what their roles were, that the evil players (including him) won, and the good players lost. Sully can also see the starting layout (or the “script”) for the game. Ben also checks the match statistics. He sees that he was the Storyteller (and therefore neither won nor lost).
 
-## Gloomhaven (1-4 players)
+## Gloomhaven (1-4 players) (LEGACY GAME)
 Stella, Christos, and Emma have decided to start a Gloomhaven campaign. Gloomhaven is a long-running legacy game, in which multiple groups can play within the same world and the actions of each group will affect the state of the world. [...]
 TBC
 
-## Magic: The Gathering (multiformat)
+## Magic: The Gathering (Multiformat)
 TBA
 
 ## Warhammer 40K (2 players)
