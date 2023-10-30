@@ -3,6 +3,30 @@
 
 ## User stories for a tournament in progress
 
+- As a participant, I want to receive a notification when my match in the tournament is about to begin, so that I can be prepared and join promptly.
+
+- As a participant, I want clear instructions on how the matches are determined, including who my opponent is and which side I'll be playing (e.g., left or right side of the bracket).
+
+- As a participant, I want the system to update the bracket in real-time after each match, so that I can track my progress and see who my potential future opponents are.
+
+- As a participant, I want to be notified immediately after the match is over, indicating whether I won or lost, and what the next steps are in the tournament.
+
+- As a participant, I want the option to review match statistics, such as scores, time played, and any other relevant metrics, after the match concludes.
+
+- As a participant, I want the ability to engage in live chat with my opponent and spectators during the match, fostering a sense of community and sportsmanship.
+
+- As a participant, I want to see a clear visual representation of the tournament bracket, showing both my progress and the overall state of the tournament.
+
+- As a participant, I want to understand the rules and format of the tournament (e.g., double elimination, single elimination) before it begins, ensuring a fair and competitive environment.
+
+- As a participant, I want to have the option to spectate other ongoing matches within the tournament, providing an opportunity to learn from other players and observe different strategies.
+
+- As a participant, I want to receive a congratulatory message or acknowledgment when I advance to the next round, celebrating my progress in the tournament.
+
+- As a participant, I want the option to communicate with tournament organizers or administrators in case of disputes, technical issues, or other concerns during the tournament.
+
+- As a participant, I want the system to provide clear guidelines on tiebreakers or sudden death scenarios, ensuring a fair resolution in case of a match draw.
+
 
 ## User stories for displaying a tournament
 
