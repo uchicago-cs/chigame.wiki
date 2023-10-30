@@ -25,7 +25,7 @@ Sam is in a lobby when the time-to-start timer for the match runs out. The lobby
 Dan is spectating a lobby when the time-to-start timer for the match runs out. The lobby is full, and the match starts for the actively-involved players in the lobby. Dan receives a prompt on screen that asks whether he would like to spectate the current match. Dan clicks "Yes", which redirects Dan to the match, with a "spectator status" displayed at the top of his screen.
 
 # Match Ending Procedures
-##If we allow multiple (sequential) matches in one lobby:
+**If we allow multiple (sequential) matches in one lobby:**
 Alex wins his match. After displaying a victory message, his screen gives him a "Return to Lobby" button, with a 60-second countdown. Alex clicks on the button, and even though there's another 50 seconds left in the countdown, Alex is redirected to the lobby. The detailed view of the lobby now displays a 1 under the "number of wins" next to Alex's name. Alex can also see that their friend has a 0 under the "number of wins" next to their name. A section on the side of the screen displays the following information:
 - Number of Matches Played: 1
 - Player Rankings
@@ -34,10 +34,10 @@ Alex wins his match. After displaying a victory message, his screen gives him a 
 
 Nat, who is in Alex's lobby messages Alex saying "Up for another round?". Alex responds "yeah" and clicks on "Start Round." Nat does not see this button on their screen because Nat does not have host privileges to this lobby. Both Alex and Nat are redirected to the match. 
 
-##If only 1 match is allowed in 1 lobby:
+**If only 1 match is allowed in per lobby:**
 Alex wins his match against Nat. After displaying a victory message, his screen gives him a "Exit Lobby" button, with a 60-second countdown. Alex does not click on the button, and the 60-second timer runs out. Alex is redirected to the lobby aggregate page.
 
-##In both cases:
+**In both cases:**
 After exiting the lobby entirely, Alex wants to check his match statistics. Alex clicks on his user profile and navigates to "Match Statistics". Going to this page displays the match information (refer to next section for more detailed info). Alex can choose to organize the statistics by `Date/Time` or by `Game`.
 
 # Match Outcomes and Info Tracking
