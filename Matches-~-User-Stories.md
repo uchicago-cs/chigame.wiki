@@ -11,6 +11,8 @@ Joan receives an invite link to a lobby from a friend. After clicking on the lin
 
 Alex is not logged-in; when he goes to click a “Join Lobby” button on a lobby details page, he is redirected to the login page.
 
+Dan wants to spectate a lobby and its match(es). Dan uses the same steps as Sam to find a lobby that they are interested in. After clicking on the lobby name, Dan is directed to a detailed view of the lobby. The lobby is full, but the match start timer has not run out. Dan is logged in, so clicking the "Spectate Lobby" button on the screen takes him into the lobby, prompting Dan to share the lobby link with other people. There is a status banner at the top of his page, indicating that he is a spectator.
+
 # In the Lobby/Match Instantiation
 Sam joins a lobby, but wants to poke around the ChiGame website. After they close out of the lobby detail window, Sam notices that there is a banner across the top of the site, informing them that they are currently in a lobby, with the lobby’s name and the lobby’s time-to-start. Sam, upon clicking on the banner, is returned to the relevant lobby details page. 
 
@@ -19,6 +21,8 @@ Joan created a lobby for checkers with their friend, but realizes that they have
 Alex is in a lobby when it fills up. Even though there is another 40 seconds on the lobby’s time-to-start timer, Alex is redirected to the match. 
 
 Sam is in a lobby when the time-to-start timer for the match runs out. The lobby isn’t empty, but the number of users is less than the minimum needed for the game Sam wants to play. Sam is on the lobby details page when he is redirected to the lobby aggregation page. 
+
+Dan is spectating a lobby when the time-to-start timer for the match runs out. The lobby is full, and the match starts for the actively-involved players in the lobby. Dan receives a prompt on screen that asks whether he would like to spectate the current match. Dan clicks "Yes", which redirects Dan to the match, with a "spectator status" displayed at the top of his screen.
 
 # Match Ending Procedures
 
