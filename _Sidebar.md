@@ -14,3 +14,6 @@
 
 * API
   * [User Stories](./API-~-User-Stories)
+
+* Forums
+  * [User Stories](./Forums-~-User-Stories)
