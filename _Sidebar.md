@@ -16,4 +16,5 @@
   * [User Stories](./API-~-User-Stories)
 
 * Forums
+  * [Entity Relationship Diagram (ERD)] (./Forums-~-Entity-Relationship-Diagram-(ERD))
   * [User Stories](./Forums-~-User-Stories)
