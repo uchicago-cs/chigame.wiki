@@ -3,7 +3,7 @@
 * Tournaments
   * [Potential Tournament Types](./Tournaments-~-Potential-Tournament-Types)
   * [User Stories](./Tournaments-~-User-Stories)
-
+  * [ERD](./Tournament-~-Entity-Relationship-Diagram)
 * Games
   * [User Stories](./Games-~-User-Stories)
   * [BoardGameGeek API Documentation](./Games-~-BoardGameGeek-(BGG)-API)
