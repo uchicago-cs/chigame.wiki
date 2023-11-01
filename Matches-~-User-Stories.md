@@ -29,7 +29,7 @@ Alex wins his match against Nat. After displaying a victory message, his screen 
 
 After exiting the lobby entirely, Alex wants to check his match statistics. Alex clicks on his user profile and navigates to "Match Statistics". Going to this page displays the match information (refer to next section for more detailed info). Alex can choose to organize the statistics by `Date/Time` or by `Game`.
 
-# Match Outcomes and Info Tracking
+# Match Outcomes
 ## Chess (2 player)
 Alexa and Simon start a match for Chess, which must have exactly two players. Alexa plays white and Simon plays black. Alexa wins and Simon loses. After the match, Alexa checks the match statistics. She sees the date and time the match was played, that she played Chess with Simon, that she played white and Simon played black, and that she won. She can also view a live replay of the match, showing the moves she and Simon made each turn. 
 
