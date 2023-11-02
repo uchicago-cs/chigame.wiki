@@ -26,7 +26,6 @@ As a registered user, I want to create a tournament so that I can invite players
 **Alternative Flows**:
 
 - 4a. If the user tries to use a tournament name that already exists, the system prompts them to choose another name.
-- 5a. If the desired game isn't on the list, the user may need to request it be added by administrators or choose a different game.
 - 9a. The user can click on the "Cancel" button to discard the tournament creation process at any step.
 
 **Postconditions**:
@@ -45,7 +44,7 @@ As a registered user, I want to create a tournament so that I can invite players
 
 - After Sam views his stats from the last game, he clicks on a match in progress and is able to spectate a game as it is being played. He can communicate with other spectators if he wants to through a chat feature that the current participants of a match can't see. He is brought back to the tournament bracket view after the game concludes. The same is true for Olivia, Sam's opponent that lost.
 
-- Sam plays his second match in the tournament and gets disconnected from the match due to his Wifi cutting out. Once his Wifi returns and he enters the match again, he is able to contact an administrator or tournament organizer to explain what happened. The tournament organizer can decide to either eliminate Sam from the tournament or restart the match from the beginning. Luckily for Sam, the tournament organizer chooses the latter, leading to Sam's second win in the tournament. 
+- Sam plays his second match in the tournament and gets disconnected from the match due to his Wifi cutting out. The tournament organizer can decide to either eliminate Sam from the tournament or restart the match from the beginning. Luckily for Sam, the tournament organizer chooses the latter, leading to Sam's second win in the tournament. 
 
 - Sam continues playing in the tournament until he reaches the final round. Somehow, this final round results in a draw (perhaps due to the game they play allowing for draws). The tournament organizers follow the rules for draws they established when creating the tournament, and Sam ultimately wins the whole tournament.
 
