@@ -9,7 +9,7 @@ Entities:
     - Attributes: TournamentID, Name, Game, StartDate, EndDate, MaxPlayers, Description, Rules, DrawRule
 
 3. **Match** - Represents individual matches within a tournament.
-    - Attributes: MatchID, MatchStatus (ongoing, completed, draw), MatchStartDate, MatchEndDate
+    - Attributes: MatchID, MatchStatus (ongoing, completed, draw), MatchStartDate, MatchEndDate, MatchDuration, Score
 
 4. **Game** - Represents the games that can be played in the tournaments.
     - Attributes: GameID, GameName
@@ -21,10 +21,7 @@ Entities:
     - Attributes: ChatID
 
 7. **Message** - Represents the individual message which populates the Chat entity.
-    - Attributes: MessageID, ChatID, Content, Timestamp
-
-8. **Statistic** - Represents statistics from a match.
-    - Attributes: StatisticID, ScorePlayer1, ScorePlayer2, TimePlayed
+    - Attributes: MessageID, Content, Timestamp
 
 Relationships:
 
@@ -37,4 +34,5 @@ Relationships:
 7. A **Match** has only one **Messages**. (One-to-One)
 8. A **Match** has one **Statistic**. (One-to-One)
 9. A **Chat** has many **Message**. (One-to-Many)
-10. A **Match has a winner **User**. (Many-to-One)
+10. A **Match** has a winner **User**. (Many-to-One)
+11. A **Tournament** has a winner **User**. (Many-to-One)
