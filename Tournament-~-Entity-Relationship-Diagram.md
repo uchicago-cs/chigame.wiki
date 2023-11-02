@@ -15,12 +15,15 @@ Entities:
     - Attributes: GameID, GameName
 
 5. **Notification** - Represents the notifications sent to users about their matches.
-    - Attributes: NotificationID, UserID (Foreign Key to User), Message, Timestamp, Visibility
+    - Attributes: NotificationID, UserID (Foreign Key to User), Content, Timestamp, Visibility
 
 6. **Chat** - Represents the live chat feature for both players and spectators.
-    - Attributes: ChatID, MatchID (Foreign Key to Match), Message, SenderID (Foreign Key to User), Timestamp
+    - Attributes: ChatID, MatchID (Foreign Key to Match)
 
-7. **Statistic** - Represents statistics from a match.
+7. **Message** - Represents the individual message which populates the Chat entity.
+    - Attributes: MessageID, ChatID, Content, SenderID (Foreign Key to User), Timestamp
+
+8. **Statistic** - Represents statistics from a match.
     - Attributes: StatisticID, MatchID (Foreign Key to Match), ScorePlayer1, ScorePlayer2, TimePlayed
 
 Relationships:
@@ -31,5 +34,5 @@ Relationships:
 4. A **Tournament** is associated with one **Game**. (Many-to-One)
 5. A **User** can join many **Tournaments** (Many-to-Many)
 6. A **User** receives multiple **Notifications**. (Many-to-Many)
-7. A **Match** has only one **Chat**. (One-to-One)
+7. A **Match** has only one **Messages**. (One-to-One)
 8. A **Match** has one **Statistic**. (One-to-One)
