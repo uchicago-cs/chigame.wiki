@@ -28,11 +28,12 @@ Entities:
 
 Relationships:
 
-1. A **User** can create multiple **Tournaments**. (One-to-Many)
+1. A **User** can create multiple **Tournaments**. (Many-to-Many)
 2. A **Tournament** consists of multiple **Matches**. (One-to-Many)
-3. A **Match** involves two **Users**. (Many-to-Two)
+3. A **Match** involves multiple **Users**. (Many-to-Many)
 4. A **Tournament** is associated with one **Game**. (Many-to-One)
 5. A **User** can join many **Tournaments** (Many-to-Many)
 6. A **User** receives multiple **Notifications**. (Many-to-Many)
 7. A **Match** has only one **Messages**. (One-to-One)
 8. A **Match** has one **Statistic**. (One-to-One)
+9. A **Chat** has many **Message**. (One-to-Many).
