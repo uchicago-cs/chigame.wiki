@@ -18,7 +18,7 @@ Entities:
     - Attributes: NotificationID, UserID (Foreign Key to User), Message, Timestamp, Visibility
 
 6. **Chat** - Represents the live chat feature for both players and spectators.
-    - Attributes: ChatID, MatchID (Foreign Key to Match), Message, SenderID (Foreign Key to User), Timestamp, RecipientType (player/spectator)
+    - Attributes: ChatID, MatchID (Foreign Key to Match), Message, SenderID (Foreign Key to User), Timestamp
 
 7. **Statistic** - Represents statistics from a match.
     - Attributes: StatisticID, MatchID (Foreign Key to Match), ScorePlayer1, ScorePlayer2, TimePlayed
