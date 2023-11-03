@@ -34,3 +34,12 @@ This section of the page presents user stories for the limited functionality of 
 4. Jordan, on another visit, notices a captivating "Game Theories" thread but sees a lock icon, indicating some threads may have restrictions for unregistered users.
 5. Jamie wishes to be notified of new replies in a popular ChiGame thread but sees a reminder that thread subscription is only for registered members.
 6. Alex, after reading a heated ChiGame debate, wishes to report a possibly rule-breaking comment but can't access the "Report" function without an account.
+
+## User Stories for Groups 
+
+1. DJ is a registered user. He creates a new group called “The FooBarbarians” and invites his friends to join. As a group admin, he is given the option to activate a private subforum for the group. Upon doing so, the private subforum is created automatically and the members of the group are granted access and notified of its activation.
+2. Rachel is a registered user interested in following a game tournament. When viewing the overview page of the tournament on the main chigame platform, there is a "discussion" link that takes her to the tournament’s subforum where she can create a post in a new thread or reply to someone else’s post an existing thread.
+3. When Rachel clicks on one of the matches displayed in the tournament, she is given the option click on a discussion link related specifically to that match which takes her to a thread associated with the match in the tournament’s subforum.
+4. Max, a chigame admin, creates an official tournament. When he does so, a corresponding subforum is automatically created and associated with the tournament. Now, each time a match is scheduled in the tournament, a thread is automatically created and associated with the match.
+5. A new game called is added to the chigame platform by a chigame admin. This event causes a subforum to be automatically created for the game in the “Games” category of the forum. Registered users can now create new threads discussing a variety of topics related to the game.
+6. Max, a forum admin, notices that users have been using the “General” subforum to ask for help with technical issues a lot lately. To help other types of topics to remain visible to users in “General”, while also enabling them to more easily find help for their technical issues, he creates a new public subforum called “Technical Help” to contain this type of discussion.
