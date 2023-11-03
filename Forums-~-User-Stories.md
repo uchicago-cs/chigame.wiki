@@ -45,3 +45,14 @@ This section of the page presents user stories for the limited functionality of 
 4. Max, a chigame admin, creates an official tournament. When he does so, a corresponding subforum is automatically created and associated with the tournament. Now, each time a match is scheduled in the tournament, a thread is automatically created and associated with the match.
 5. A new game called is added to the chigame platform by a chigame admin. This event causes a subforum to be automatically created for the game in the “Games” category of the forum. Registered users can now create new threads discussing a variety of topics related to the game.
 6. Max, a forum admin, notices that users have been using the “General” subforum to ask for help with technical issues a lot lately. To help other types of topics to remain visible to users in “General”, while also enabling them to more easily find help for their technical issues, he creates a new public subforum called “Technical Help” to contain this type of discussion.
+
+
+## User Stories for Admins
+1. Sarah organizes the forums by most recent report. Not satisfied with this, she removes the filter and re-sorts the forums by highest post rate in the last 24 hours. She does a similar process with sorting criteria based on the largest total posts on the forum, to prioritize her moderation efforts accordingly.
+2. Sarah clicks on a thread and sees a list of participants and a list of community violations within that thread, to take appropriate moderation actions.
+3. When Sarah decides to delete a problematic thread, she is prompted with a confirmation before the thread is deleted to ensure accurate moderation.
+4. When Sarah decides to delete a derogatory comment, she is prompted with a confirmation before the comment is deleted, to maintain a respectful discussion environment.
+5. Sarah clicks on a user's profile and is taken to a page with two lists: one showing all the comments on every forum they've commented on, and another listing community guideline violations and details about those violations, for a comprehensive understanding of the user's activity and behavior.
+6. After reviewing a user's account, Sarah bans the user from a thread due to disrespectful behavior, she is prompted with a confirmation before the ban is enacted to ensure accurate moderation.
+7. Sarah receives notifications for new reports, mentions, or other important events within the forum, to respond in a timely manner.
+8. When visiting any forum page, Sarah sees analytics and performance metrics for that forum, to monitor and improve the forum's health and engagement over time.
