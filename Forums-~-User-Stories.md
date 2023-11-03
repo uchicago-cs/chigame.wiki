@@ -9,6 +9,8 @@ Registered User: An individual authenticated with an account in the ChiGame syst
 
 Unregistered User: An individual that is not authenticated with an account
 
+Admin User: An individual will higher levels of authorization then a normal user
+
 ## User Stories for Unregistered Users 
 
 This section of the page presents user stories for the registered users.
