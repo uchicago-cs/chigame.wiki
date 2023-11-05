@@ -21,7 +21,7 @@ This page outlines a set of standardized terminology to be used when describing 
 ### Forum Moderator
   - A community member tasked with policing the forums. This user has permissions to do things like lock, delete, and pin posts; and ban or suspend users from the forum.
 
-# Some additional terms that are relevant but reside primarily outside of the scope of the forum itself:
+# Some additional terms that may come up when discussing the forum but reside primarily outside of the scope of the forum itself:
 ### Chigame Admin
   - An admin of the chigame platform broadly, the highest permission level. Should be a staff member / developer.
 ### Registered User
