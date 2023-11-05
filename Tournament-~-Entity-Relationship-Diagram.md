@@ -31,7 +31,7 @@ Relationships:
 4. A **Tournament** is associated with one **Game**. (Many-to-One)
 5. A **User** can join many **Tournaments** (Many-to-Many)
 6. A **User** receives multiple **Notifications**. (Many-to-Many)
-7. A **Match** has only one **Messages**. (One-to-One)
+7. A **Match** has only one **Chat**. (One-to-One)
 8. A **Match** has one **Statistic**. (One-to-One)
 9. A **Chat** has many **Message**. (One-to-Many)
 10. A **Match** has a winner **User**. (Many-to-One)
