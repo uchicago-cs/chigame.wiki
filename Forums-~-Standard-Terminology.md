@@ -8,14 +8,12 @@ This page outlines a set of standardized terminology to be used when describing 
   - A collection of subforums., i.e. the Games or General category.
 ### Subforum
   - A collection of threads, i.e. the Game X subforum in the Games category or the Technical Help subforum in the General category.
-  - Previously referred to as a **Community** in the ERD and a **Forum** elsewhere, these are also options worth considering, although I think **subforum** is probably the clearest.
+  - Previously referred to as a **Community** in the ERD and a **Forum** or a **Topic** elsewhere, these were also options that were considered. However, **subforum** was determined to be the most unambiguous.
 ### Thread
   - A collection of posts/comments, i.e. a user creates a thread to discuss the latest update to Game X in the Game X subforum.
-  - Has also been referred to as a **discussion** or **discussion thread**.
+  - Previously referred to in some cases as a **discussion** or **discussion thread**.
 ### Post
   - An individual message within a thread, i.e. another user replies to the original post in a thread with a post of their own.
-  - Has also been referred to as a **comment** or **reply**, which I think it’s still worth using these in user stories and conversation provided we make the following distinction and standardize on post at a technical level.
-  - As an alternative, **comment** may be worth considering because **post** may have the potential to be confused with a POST request in the code.
 ### Comment/Reply
   - Same as post, but exclusive of the original post at the beginning of the thread.
 ### Forum Admin
