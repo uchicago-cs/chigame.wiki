@@ -35,3 +35,4 @@ Relationships:
 8. A **Chat** has many **Message**. (One-to-Many)
 9. A **Match** has a winner **User**. (Many-to-One)
 10. A **Tournament** has multiple winner **User**. (Many-to-Many)
+11. A **User** can send multiple **Message**s. (One-to-Many)
