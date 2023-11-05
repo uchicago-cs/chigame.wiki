@@ -15,7 +15,7 @@ This page outlines a set of standardized terminology to be used when describing 
 ### Post
   - An individual message within a thread, i.e. another user replies to the original post in a thread with a post of their own.
 ### Comment/Reply
-  - Same as post, but exclusive of the original post at the beginning of the thread.
+  - Same as post, but exclusive of the original post at the beginning of a thread.
 ### Forum Admin
   - An admin of the forum only (may also be chigame admin), this user has all of the permissions of a forum moderator, as well as the ability to add and delete categories and subforums. Preferably a staff member, although not necessarily a developer.
 ### Forum Moderator
