@@ -1,4 +1,4 @@
-This page outlines a set of standardized terminology to be used when describing the forum across our user stories, the ERD, and any other documentation Please refer to and align your terminology with this page whenever writing or reviewing any such documentation.
+This page outlines a set of standardized terminology to be used when describing the forum across user stories, the ERD, and any other documentation Please refer to and align your terminology with this page whenever writing or reviewing any such documentation.
 
 NOTE: If it is found necessary to add to or revise this information in the future, by all means open an issue and do so. But, be aware that it will then become necessary to also update any existing documentation to align with the newly revised standards.
 
