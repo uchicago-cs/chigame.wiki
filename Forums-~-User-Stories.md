@@ -24,7 +24,7 @@ This section of the page presents user stories for the limited functionality of 
 
 1. Jaime visits a ChiGame forum and, intrigued by a thread debating a trending game, and intending to reply is met with "Please sign in to comment" prompt to be able to submit a reply.
 2. Jordan, a frequent ChiGame forum reader, bookmarks intriguing threads for future reading, yet is aware they can't directly interact or post replies.
-3. Alex discovers the "User Reviews" section on ChiGame. They read multiple reviews, and really like this one particular review. They wish to upvote the comment, but cannot because they are a registered user.
+3. Alex discovers the "User Reviews" section on ChiGame. They read multiple reviews, and really like this one particular review. They wish to upvote the comment, but cannot because they are an unregistered user.
 4. Jordan, on another visit, notices a captivating "Game Theories" thread but sees a lock icon, indicating some threads may have restrictions for unregistered users.
 5. Jamie wishes to be notified of new replies in a popular ChiGame thread but sees a reminder that thread subscription is only for registered members.
 6. Alex, after reading a heated ChiGame debate, wishes to report a possibly rule-breaking comment but can't access the "Report" function without an account.
