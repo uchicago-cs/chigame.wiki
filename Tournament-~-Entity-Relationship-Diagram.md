@@ -35,4 +35,4 @@ Relationships:
 8. A **Match** has one **Statistic**. (One-to-One)
 9. A **Chat** has many **Message**. (One-to-Many)
 10. A **Match** has a winner **User**. (Many-to-One)
-11. A **Tournament** has a winner **User**. (Many-to-One)
+11. A **Tournament** has multiple winner **User**. (Many-to-Many)
