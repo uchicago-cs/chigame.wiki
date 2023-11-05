@@ -2,7 +2,7 @@ This page outlines a set of standardized terminology to be used when describing 
 
 **NOTE:** _If it is found necessary to add to or revise this information in the future, by all means open an issue and do so. However, be aware that it may then become necessary to update any existing documentation to align with the newly revised standards._
 
-- **The Forum**
+### The Forum
   - The chigame forum as a whole.
 - **Category**
   - A collection of subforums., i.e. the Games or General category.
