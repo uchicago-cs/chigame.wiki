@@ -1,6 +1,6 @@
 This page outlines a set of standardized terminology to be used when describing the forum across user stories, the ERD, and any other documentation. Please refer to and align your terminology with this page whenever writing or reviewing any such documentation. Furthermore, every effort should be made to align the forum's codebase with these standards wherever possible.
 
-NOTE: If it is found necessary to add to or revise this information in the future, by all means open an issue and do so. However, be aware that it may then become necessary to update any existing documentation to align with the newly revised standards.
+**NOTE:** _If it is found necessary to add to or revise this information in the future, by all means open an issue and do so. However, be aware that it may then become necessary to update any existing documentation to align with the newly revised standards._
 
 - **The Forum**
   - The chigame forum as a whole.
