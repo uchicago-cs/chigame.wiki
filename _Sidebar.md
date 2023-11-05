@@ -16,5 +16,6 @@
   * [User Stories](./API-~-User-Stories)
 
 * Forums
+  * [Standard Terminology](./Forums-~-Standard-Terminology)
   * [Entity Relationship Diagram (ERD)](./Forums-~-Entity-Relationship-Diagram-(ERD))
   * [User Stories](./Forums-~-User-Stories)
