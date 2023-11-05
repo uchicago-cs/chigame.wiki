@@ -6,7 +6,7 @@ Entities:
     - Attributes: Username, Participation (player/spectator), Email, Password, Status (active/suspended)
 
 2. **Tournament** - Represents the single-elimination tournament.
-    - Attributes: TournamentID, Name, Game, StartDate, EndDate, MaxPlayers, Description, Rules, DrawRule
+    - Attributes: TournamentID, Name, StartDate, EndDate, MaxPlayers, Description, Rules, DrawRule
 
 3. **Match** - Represents individual matches within a tournament.
     - Attributes: MatchID, MatchStatus (ongoing, completed, draw), MatchStartDate, MatchEndDate, MatchDuration, Score
