@@ -11,7 +11,7 @@ This page outlines a set of standardized terminology to be used when describing 
   - Previously referred to as a **Community** in the ERD and a **Forum** elsewhere, these were also options that were considered. However, **subforum** was determined to be the most unambiguous.
 ### Thread
   - A collection of posts/comments, i.e. a user creates a thread to discuss the latest update to Game X in the Game X subforum.
-  - Has previously been referred to as a **Discussion** or **Topic****.
+  - Has previously been referred to as a **Discussion** or **Topic**.
 ### Post
   - An individual message within a thread, i.e. another user replies to the original post in a thread with a post of their own.
 ### Comment/Reply
