@@ -20,4 +20,4 @@ Attributes:
 # Relationships
 
 - Player and Match 
-	- Players (N) **play** Matches (M)
+	- Players (N) \*\*play\*\* Matches (M)
