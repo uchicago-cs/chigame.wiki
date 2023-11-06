@@ -11,6 +11,7 @@
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
+  * [Tournament Integration](./Matches-~-Tournament-Integration)
 
 * API
   * [User Stories](./API-~-User-Stories)
