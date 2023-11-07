@@ -1,23 +1,25 @@
 # Entities
 
-## Player
-
-Attributes: 
-- player_id (integer) PRIMARY KEY
-- user (integer) FOREIGN KEY
-- match (integer) FOREIGN KEY
-- role (string) 
-- team (string)
-
 ## Match
 
 Attributes:
-- match_id (integer) PRIMARY KEY
-- game (integer) FOREIGN KEY
-- lobby (integer) FOREIGN KEY
+- match_id (integer) 
+- game (integer) 
+- lobby (integer) 
 - date_played (date)  
+
+## Player (User-Matches Throughtable)
+
+Attributes: 
+- player_id (integer) 
+- user (integer) 
+- match (integer) 
+- team (nullable string)
+- role (nullable string) 
+- outcome (string, one of "win", "lose", "draw", "withdrawal")
+- victory_type (nullable string)
 
 # Relationships
 
-- Player and Match 
-	- Players (N) \*\*play\*\* Matches (M)
+- User and Match 
+	- Users (N) **play** Matches (M)
