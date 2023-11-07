@@ -8,7 +8,7 @@ Attributes:
 - lobby (integer) 
 - date_played (date)  
 
-## Player (User-Matches Throughtable)
+## Player (User-Match Throughtable)
 
 Attributes: 
 - player_id (integer) 
