@@ -22,4 +22,4 @@ Attributes:
 # Relationships
 
 - User and Match 
-	- Users (N) **play** Matches (M)
+	- Users (N) \*\*play\*\* Matches (M)
