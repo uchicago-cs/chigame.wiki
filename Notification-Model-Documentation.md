@@ -6,10 +6,10 @@ A Notification represents a notification to a user. It includes information abou
 - first_sent (models.DateTimeField): The date and time when the notification was first sent.
 - last_sent (models.DateTimeField): The date and time when the notification was last sent (i.e. a user resend a friendship invitation).
 - type: The type of notification. Possible values are:
-** FRIEND_REQUEST
-** REMINDER
-** UPCOMING_MATCH
-** MATCH_PROPOSAL
+        *  FRIEND_REQUEST
+        *  REMINDER
+        *  UPCOMING_MATCH
+        *  MATCH_PROPOSAL
 these types will grow to include more types of invitations according to the needs of ChiGame 
 
 - read (models.BooleanField): Indicates whether the notification has been read by the user. This is by default false.
