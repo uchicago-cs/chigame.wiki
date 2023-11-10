@@ -11,6 +11,7 @@ type: The type of notification. Possible values are:
 * UPCOMING_MATCH
 * MATCH_PROPOSAL
 these types will grow to include more types of invitations according to the needs of ChiGame 
+
 read (models.BooleanField): Indicates whether the notification has been read by the user. This is by default false.
 visible (models.BooleanField): Indicates whether the notification is visible (This is by default True until the receiver marks the Notification deleted and it never gets deleted from the database, but only becomes invisible. 
 actor_content_type(models.ForeignKey(ContentType)): The model of the sender. Also, the ContentType of the actor (sender).
