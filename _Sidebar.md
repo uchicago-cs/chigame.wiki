@@ -23,4 +23,4 @@
   * [User Stories](./Forums-~-User-Stories)
 
 * Users & Friending
-  * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentationn)
+  * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
