@@ -12,6 +12,20 @@
 - Alex notices a button to play the game and decides he will play the game later.
 - Alex comes back to the site wanting to play *Perudo*. This time, he is able to quickly find the game by using a search bar.
 
+### Searching Games and Users
+- Jeff came to the site hoping to play Catan. 
+- He clicks on the searchbar in the navbar. The _Games_ category is underlined by default and _Users_ is not. He starts typing "c",..."ca",..."cat",... until a dropdown list of games whose title contains "cat" appears, sorted by relevance.
+- Catan is the first title listed in the dropdown. He clicks on the listing and it takes him to the Catan page, where he can view details about the game and start a match.
+- Jenny is curious about what strategy games are available to play on the site. 
+- She types "strategy" into the searchbar and clicks enter. 
+- She is redirected to a search results page. It displays a list of games, some of category strategy, some with "strategy" in their title, sorted by relevance. 
+- Jenny clicks on Risk and is taken to the Risk page.
+- Jeff is talking to a classmate who mentions they have an account on Chigame with the username "number1_chigamer". 
+- He goes the searchbar and clicks on _Users_, which now becomes underlined instead of _Games_. 
+- He types in the username "number1_chigamer", and a dropdown list of users appears. 
+- Jeff clicks on the little search icon next to the searchbar and is taken to a list of users, sorted by similarity to the search query.
+- "number1_chigamer" is the first user listed. Jeff clicks on the account and is taken to his classmate's user page.
+
 ### Rating, Viewing, and Favoriting Games
 - continuing...
 - After exploring the *Perudo* page, Alex decides to rate the game since he had enjoyed playing it with his friends. He notices a rating section just below the game's title. There is a star system ranging from 1 to 5. Alex hovers over the stars, and as he does so, the stars light up to indicate the potential rating. He clicks on the fourth star, giving the game a rating of 4 out of 5.
