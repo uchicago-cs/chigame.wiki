@@ -16,7 +16,7 @@ Attributes:
 - match (integer) 
 - team (nullable string)
 - role (nullable string) 
-- outcome (string, one of "win", "lose", "draw", "withdrawal")
+- outcome (nullable string, one of "win", "lose", "draw", "withdrawal")
 - victory_type (nullable string)
 
 # Relationships
