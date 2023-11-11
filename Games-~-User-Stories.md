@@ -25,6 +25,11 @@
 - He types in the username "number1_chigamer", and a dropdown list of users appears. 
 - Jeff clicks on the little search icon next to the searchbar and is taken to a list of users, sorted by similarity to the search query.
 - "number1_chigamer" is the first user listed. Jeff clicks on the account and is taken to his classmate's user page.
+- Still clicked on _Users_, Jeff misspells the username of another friend who is registered on chigame, typing 'numxbr2_chigamr' in the searchbar
+- Jeff sees an empty dropdown list appear, as there are no users on chigame with this username.
+- Jeff clicks the small search icon next to the searchbar and is taken to a list of users that is populated with users that have similar usernames to the spelling of the username that Jeff entered into the searchbar.
+- Bob especially likes games created by a particular user on chigame and wants to find more games created by that user.
+- Bob types that user's username into the search bar (while using the _Games_ category in the searchbar) and clicks the small search icon next to searchbar. Bob now sees a list of games that were created by this user.
 
 ### Rating, Viewing, and Favoriting Games
 - continuing...
