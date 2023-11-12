@@ -5,6 +5,12 @@
 # PATCH User Endpoint:
 -Existing user Von wants to edit his information such as profile picture or email, and can do so in the "Update Profile" settings of the home page for a signed-in Chigame page.
 
+# POST Friends:
+-Existing user Devi accepts a "Friend" invite from another user Allen. Allen's and Devi's "Friends" are updated accordingly, where they are now linked with their respective User IDs in the Friend's database.
+
+# GET Friends:
+- Existing user Java selects a user profile that sends GET requests for all of that user's friends, which are all retrieved with the filter to all users linked by ID.
+
 
 #  POST Tournament Endpoint:
 -Admin user Charlie wants to create a public tournament with a max cap of 32 players for a Checkers game. He specifies the number of players, the game ID for Checkers from the game library, tournament style, and visibility (public vs. private) in the POST request to the tournaments database.
