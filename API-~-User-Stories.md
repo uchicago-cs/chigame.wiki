@@ -32,3 +32,9 @@ As a game enthusiast, Shannon want to retrieve detailed information about the re
 - The GET API endpoint at /api/games successfully retrieves information about the game "Upturn."
 - She can view the cover image, rules, description, complexity, genre, mechanics, minimum and maximum players, age restriction, and estimated playtime for the game.
 - The retrieved data includes the auto-incremented Board Game Geek ID assigned to the game by Django.
+
+# GET Match Endpoint:
+As a ChiGame user, Ronald wants to access detailed information about a specific match. When navigating to the "Get Match" endpoint at /api/matches/{match_id}, he expects to receive comprehensive data such as the date and time the match was played, the game being played, the participants, their roles or factions, the turn order, and any specific details related to the game's mechanics.
+
+- The GET endpoint at /api/matches/{match_id} successfully retrieves match information.
+- The response includes relevant details such as date and time, game name, participants, roles or factions, turn order, and any other pertinent data related to the specific match.
