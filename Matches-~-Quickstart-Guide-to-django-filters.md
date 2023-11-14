@@ -64,7 +64,7 @@ def lobby_list(request):
 
 ****Handling Multiple Filters****
 
-Filters are combined using AND logic by default, which is what results from `LobbyFilter(request.Get, queryset=queryset)`. We can adjust this behavior if needed. For example, `LobbyFilter(request.Get, queryset=queryset, conjoined=False)` combines filters using OR logiv
+Filters are combined using AND logic by default, which is what results from `LobbyFilter(request.Get, queryset=queryset)`. We can adjust this behavior if needed. For example, `LobbyFilter(request.Get, queryset=queryset, conjoined=False)` combines filters using OR logic.
 
 ***Adding Filters to your HTML template***
 
