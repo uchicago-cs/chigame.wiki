@@ -38,3 +38,11 @@ As a ChiGame user, Ronald wants to access detailed information about a specific 
 
 - The GET endpoint at /api/matches/{match_id} successfully retrieves match information.
 - The response includes relevant details such as date and time, game name, participants, roles or factions, turn order, and any other pertinent data related to the specific match.
+
+# POST Match Endpoint:
+As a ChiGame user, Ronald wants to record the outcome of a completed match and contribute to the platform's match statistics. When posting match results to the endpoint at /api/matches, he is expected to provide essential details such as the game played, participants, their roles or factions, and the specific outcomes, whether it's a victory, defeat, or any other relevant result. Additionally, he wants the platform to update relevant statistics, such as win/loss records and achievements.
+
+- The POST endpoint at /api/matches successfully records match outcomes.
+- The request includes necessary information like game name, participants, roles or factions, and the specific results of the match.
+- The platform updates relevant statistics, such as win/loss records and achievements, based on the posted match outcome.
+- Users can view the updated match information in their profiles or other relevant sections of the platform.
