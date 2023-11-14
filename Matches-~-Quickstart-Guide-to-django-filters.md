@@ -1,4 +1,4 @@
-_A guide on using django-filters with django-tables2. This is a guide on how to add a search bar and filters to a django project, using the library django-filter. For a full guide, find documentation [here](https://django-filter.readthedocs.io/en/stable/index.html). It is worth noting that adding filters to a django-tables2 table looks much like adding the table in the first place._
+_A guide on using django-filters with django-tables2. This is a guide on how to add a search bar and filters to a django project, using the library django-filter. For a full guide, find documentation [here](https://django-filter.readthedocs.io/en/stable/index.html). It is worth noting that creating filters using django-filters looks much like creating a table using django-tables2._
 
 You can install the library using django-filters `pip install django-filters`.
 Note: If you are reading this after Fall 2023, django-filters is already in Chigame’s requirements.txt.
