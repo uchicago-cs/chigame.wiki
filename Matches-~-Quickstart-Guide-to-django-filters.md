@@ -15,14 +15,16 @@ class LobbyFilter(django_filters.FilterSet):
    class Meta:
       model = Lobby
       fields = {
-         ‘game’ : [‘icontains’],
-         ‘max_players’ : [‘lt’,’gt’],
+         ‘game’ : [‘icontains’],    # 'icontains' is for case-sensitive containment
+         ‘max_players’ : [‘lt’,’gt’],    # less than and greater than
       }
 ```
 
 `Meta.fields` is the parameter of interest. Here, `‘game’` is an attribute of the Lobby model, and the corresponding list are the lookup expressions which we want to have for that attribute. These lookup expressions are your filters; you may find a list of them [here](https://docs.djangoproject.com/en/4.2/ref/models/querysets/#field-lookups). Note that you can have multiple filters on one attribute of a model. 
 
 Note that Meta.fields is the shortest way to declare a filter, but methods with greater customizability can be found [here](https://django-filter.readthedocs.io/en/stable/guide/usage.html#the-filter). 
+
+The order of filters in the `fields` dictionary affects the order of filters in the generated form. Keep this in mind in case you want to arrange filters in a logical or meaningful order.
 
 
 
@@ -60,17 +62,23 @@ def lobby_list(request):
     return render(request,”games/lobby_list.html”, {'table': table, 'filter': filter})
 ```
 
+****Handling Multiple Filters****
+
+Filters are combined using AND logic by default, which is what results from `LobbyFilter(request.Get, queryset=queryset)`. We can adjust this behavior if needed. For example, `LobbyFilter(request.Get, queryset=queryset, conjoined=False)` combines filters using OR logiv
 
 ***Adding Filters to your HTML template***
 
-It remains to make the filters accessible from the actual webpage on which our `django-tables2` table displays. We need to add a form here, which will be populated by our filters, as well as a submission button to have our chosen filters take their effect. To continue with our example: the filters have been passed to our `games/lobby_list.html` page as context under the name filter. We add the following html `<form>` above our table (although, it doesn’t matter where this form is added in the html):
+It remains to make the filters accessible from the actual webpage on which our `django-tables2` table displays. We need to add a form here, which will be populated by our filters, as well as a submission button to have our chosen filters take their effect. We may also like to add a "clear filters" button to clear all filters, where `"?"` allows us to return to the same URL without the queryset. To continue with our example: the filters have been passed to our `games/lobby_list.html` page as context under the name filter. We add the following html `<form>` above our table (although, it doesn’t matter where this form is added in the html):
 
 ```
  <form method="get">
     {{ filter.form.as_p }}
     <button type="submit">Search</button>
+    <a href="?">Clear Filters</a>
   </form>
   {% render_table table %}
 ```
+
+In case we need to debug, django-filters automatically performs validation, and error messages can be accessed through `{{ filter.form.errors }}`
 
 We now have advanced filtering capabilities on our lobbies table.
