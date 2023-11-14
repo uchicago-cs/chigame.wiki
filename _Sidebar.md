@@ -4,6 +4,7 @@
   * [Potential Tournament Types](./Tournaments-~-Potential-Tournament-Types)
   * [User Stories](./Tournaments-~-User-Stories)
   * [ERD](./Tournament-~-Entity-Relationship-Diagram)
+  * [Tables.md](./[Tournaments ~ Tables.md]
   * [Limitations for Users Creating Tournaments](./Tournaments-~-Limitations-for-Users-Creating-Tournaments)
 * Games
   * [User Stories](./Games-~-User-Stories)
