@@ -6,7 +6,7 @@
   * [ERD](./Tournament-~-Entity-Relationship-Diagram)
   * [Tournaments ~ Tables.md](https://github.com/uchicago-cs/chigame/wiki/Tournaments-~-Tables.md)
   * [Limitations for Users Creating Tournaments](./Tournaments-~-Limitations-for-Users-Creating-Tournaments)
-  * [Implementing Live Chat in Tournament](https://github.com/uchicago-cs/chigame/wiki/Implementing-the-live-chat-in-tournament)
+  * [Implementing Live Chat in Tournament](./Tournaments-~-Implementing-the-Live-Chat-in-Tournaments)
 
 * Games
   * [User Stories](./Games-~-User-Stories)
