@@ -1,6 +1,14 @@
+Below is code to scrape the BGG site for information on categories and mechanics and to create corresponding fixtures. 
+The output of running this script will be a file called `mechanics_categories_fixtures.json`. This file should be placed in `/src/chigame/games/fixtures`. 
+
+Relevant Links
+1. Corresponding [issue](https://github.com/uchicago-cs/chigame/issues/235)
+2. Corresponding PR (forthcoming)
+
+```python
 # For Jupyter Notebook use
-!pip install requests
-!pip install beautifulsoup4
+# !pip install requests
+# !pip install beautifulsoup4
 
 import json
 import requests
@@ -93,15 +101,13 @@ mechanics_fixtures = create_fixtures(
     base_url, "browse/boardgamemechanic", "games.mechanic"
 )
 
-# Save to JSON file
-with open("mechanics_categories_fixtures.json", "w") as f:
-    json.dump(mechanics_fixtures, f, indent=4)
-
 # Create fixtures for Categories
 categories_fixtures = create_fixtures(
-    base_url, "browse/boardgamecategory", "games.cateogory"
+    base_url, "browse/boardgamecategory", "games.category"
 )
 
 # Save to JSON file
 with open("mechanics_categories_fixtures.json", "w") as f:
+    json.dump(mechanics_fixtures, f, indent=4)
     json.dump(categories_fixtures, f, indent=4)
+```
