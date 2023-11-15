@@ -106,8 +106,10 @@ categories_fixtures = create_fixtures(
     base_url, "browse/boardgamecategory", "games.category"
 )
 
+## Combine mechanics and categories fixtures
+combined_fixtures = mechanics_fixtures + categories_fixtures
+
 # Save to JSON file
 with open("mechanics_categories_fixtures.json", "w") as f:
-    json.dump(mechanics_fixtures, f, indent=4)
-    json.dump(categories_fixtures, f, indent=4)
+    json.dump(combined_fixtures, f, indent=4)
 ```
