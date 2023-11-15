@@ -1,11 +1,6 @@
-Below is code associated with [this issue](https://github.com/uchicago-cs/chigame/issues/235). It is in the wiki as to avoid dangling branches.
-
-```python
-
-# For Jupiter Notebook use
-# !pip instll json
-# !pip install requests
-# !pip install beautifulsoup4
+# For Jupyter Notebook use
+!pip install requests
+!pip install beautifulsoup4
 
 import json
 import requests
@@ -61,15 +56,18 @@ def extract_info(url):
 
 
 def create_fixtures(base_url, path, model_name):
+    count = 0
     index_url = f"{base_url}/{path}"
     items = extract_categories_or_mechanics(index_url)
     fixtures = []
 
     for name, relative_url in items.items():
+        count += 1
         full_url = f"{base_url}{relative_url}"
         img_src, description = extract_info(full_url)
         fixture = {
             "model": model_name,
+            "pk": count,
             "fields": {"name": name, "description": description, "image": img_src},
         }
         fixtures.append(fixture)
@@ -96,7 +94,7 @@ mechanics_fixtures = create_fixtures(
 )
 
 # Save to JSON file
-with open("mechanics_fixtures.json", "w") as f:
+with open("mechanics_categories_fixtures.json", "w") as f:
     json.dump(mechanics_fixtures, f, indent=4)
 
 # Create fixtures for Categories
@@ -105,6 +103,5 @@ categories_fixtures = create_fixtures(
 )
 
 # Save to JSON file
-with open("categories_fixtures.json", "w") as f:
+with open("mechanics_categories_fixtures.json", "w") as f:
     json.dump(categories_fixtures, f, indent=4)
-```
