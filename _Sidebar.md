@@ -12,6 +12,7 @@
   * [User Stories](./Games-~-User-Stories)
   * [BoardGameGeek API Documentation](./Games-~-BoardGameGeek-(BGG)-API)
   * [BoardGameGeek API Demo Page](Games-~-BoardGameGeek-(BGG)-API-Demo-Page)
+  * [Scraping BGG Categories and Mechanics](Games-~-Scraping-Categories-and-Mechanics-from-BGG)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
