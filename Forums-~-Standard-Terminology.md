@@ -5,19 +5,19 @@ This page outlines a set of standardized terminology to be used when describing 
 ### The Forum
   - The chigame forum as a whole.
 ### Category
-  - A collection of subforums., i.e. the _Games_ or _General_ category.
-### Subforum
-  - A collection of threads, i.e. the _Game X_ subforum in the _Games_ category or the _Technical Help_ subforum in the _General_ category.
-  - Previously referred to as a **Community** in the ERD and a **Forum** elsewhere, these were also options that were considered. However, **subforum** was determined to be the most unambiguous.
-### Thread
-  - A collection of posts/comments, i.e. a user creates a thread to discuss the latest update to _Game X_ in the _Game X_ subforum.
-  - Has previously been referred to as a **Discussion** or **Topic**.
+  - A collection of forums, i.e. the _Games_ or _General_ category.
+### Forum
+  - A collection of topics, i.e. the _Game X_ forum in the _Games_ category or the _Technical Help_ forum in the _General_ category.
+  - Has previously been referred to as a **Community** or a **Subforum**.
+### Topic
+  - A collection of posts/comments representing a conversation, i.e. a user creates a topic to discuss the latest update to _Game X_ in the _Game X_ forum.
+  - Has previously been referred to as a **Discussion** or a **Thread**.
 ### Post
-  - An individual message within a thread, i.e. another user replies to the original post in a thread with a post of their own.
+  - An individual message within a topic, i.e. another user replies to the original post in a topic with a post of their own.
 ### Comment/Reply
-  - Same as post, but exclusive of the original post at the beginning of a thread.
+  - Same as post, but exclusive of the original post at the beginning of a topic.
 ### Forum Admin
-  - An admin of the forum only (may also be chigame admin), this user has all of the permissions of a forum moderator, as well as the ability to add and delete categories and subforums. Preferably a staff member, although not necessarily a developer.
+  - An admin of the forum only (may also be chigame admin), this user has all of the permissions of a forum moderator, as well as the ability to add and delete categories and forums. Preferably a staff member, although not necessarily a developer.
 ### Forum Moderator
   - A community member tasked with policing the forums. This user has permissions to do things like lock, delete, and pin posts; and ban or suspend users from the forum.
 
@@ -27,8 +27,8 @@ This page outlines a set of standardized terminology to be used when describing 
 ### Registered User
   - An authenticated user of the chigame platform broadly. Authentication and general account settings are managed outside of the forum but users may additionally have forum specific roles, permissions, statistics, and public profiles.
 ### Unregistered User
-  - An unauthenticated user of the chigame platform broadly. Only has access to view public areas of the forum and cannot create threads or posts.
+  - An unauthenticated user of the chigame platform broadly. Only has access to view public areas of the forum and cannot create topics or posts.
 ### Group
-  - A group of users on the chigame platform broadly, these are managed outside of the forum but may have access to their own subforums and other forum functionality.
+  - A group of users on the chigame platform broadly, these are managed outside of the forum but may have access to their own forums and other forum functionality.
 ### Group Admin
   - A group owner, able to add or remove users from the group, modify group settings, schedule group events, etc.
