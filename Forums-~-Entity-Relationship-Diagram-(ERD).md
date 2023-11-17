@@ -1,5 +1,5 @@
-![chigame-forum-ERD-v1 1](https://github.com/uchicago-cs/chigame/assets/59244307/19ffeb48-79a4-447a-b88f-30cdff6bec3b)
-Forums Entity Relationship Diagram (ERD) v1.1
+![chigame-forum-ERD-v1 2](https://github.com/uchicago-cs/chigame/assets/59244307/c4358a98-4a6f-4ce1-9401-ad2301fbe73c)
+Forums Entity Relationship Diagram (ERD) v1.2
 
 # Entities
 
@@ -11,7 +11,7 @@ Attributes:
 - last name (string)
 - email (string)
 
-## Thread
+## Topic
 
 Attributes:
 - title (string)
@@ -23,7 +23,7 @@ Attributes:
 - text (string)
 - timestamp (datetime)
 
-## Subforum
+## Forum
 
 Attributes:
 - title (string)
@@ -31,15 +31,15 @@ Attributes:
 
 # Relationships
 
-- User and Thread
-  - A user (1) **makes** many threads (N)
+- User and Topic
+  - A user (1) **makes** many topics (N)
 
 - User and Post
   - A user (1) **makes** many posts (N)
   - Many users (N) **like** many posts (M)
 
-- Thread and Post
-  - Many posts (N) are made **in** a thread (1)
+- Topic and Post
+  - Many posts (N) are made **in** a topic (1)
 
-- Thread and Community
-  - A community (1) **has** many threads (N)
+- Topic and Forum
+  - A forum (1) **has** many topics (N)
