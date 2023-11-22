@@ -26,7 +26,7 @@
 * Forums
   * [Entity Relationship Diagram (ERD)](./Forums-~-Entity-Relationship-Diagram-(ERD))
   * [User Stories](./Forums-~-User-Stories)
-  * [Glossary](./Forums-~-Standard-Terminology)
+  * [Standard Terminology (Glossary)](./Forums-~-Standard-Terminology)
 
 * Users & Friending
   * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
