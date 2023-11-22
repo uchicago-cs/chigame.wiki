@@ -48,3 +48,10 @@ This section of the page presents user stories for the limited functionality of 
 6. After reviewing a user's account, Sarah bans the user from a topic due to disrespectful behavior, she is prompted with a confirmation before the ban is enacted to ensure accurate moderation.
 7. Sarah receives notifications for new reports, mentions, or other important events within the forum, to respond in a timely manner.
 8. When visiting any forum page, Sarah sees analytics and performance metrics for that forum, to monitor and improve the forum's health and engagement over time.
+
+
+## User Stories For How Users Use Categories 
+1. Sam is a new user on WatchBuddies. They want to explore different topics of interest. On the forum's homepage, they can see a list of available categories to browse through.
+2. Alex is a regular forum user who enjoys discussing various topics. After clicking on a category, they can view a list of discussions within that specific category.
+3. Emily wants to narrow down her search for relevant discussions. She clicks on a category of interest and sees a filter option to sort discussions within that category by various criteria such as date, popularity, or relevance.
+4. David is interested in a specific category and wants to be notified of new discussions. He subscribes to that category to receive email notifications whenever new discussions are posted within it.
