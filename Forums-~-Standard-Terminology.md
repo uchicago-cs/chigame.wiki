@@ -1,1 +1,0 @@
-This page has moved to: [Glossary](https://github.com/uchicago-cs/chigame/wiki/Forums-~-Glossary)
