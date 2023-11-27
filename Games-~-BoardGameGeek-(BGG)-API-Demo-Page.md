@@ -1,3 +1,5 @@
+## _The code in this wiki page has been integrated in the codebase. Some issues link to this page and BGG autofilling is still being developed so we will keep it around for a bit longer._
+
 Related: 
 1. Issue [here](https://github.com/uchicago-cs/chigame/issues/46)
 2. Wiki page with BGG API documentation [here](https://github.com/uchicago-cs/chigame/wiki/Games-~-BoardGameGeek-(BGG)-API)
