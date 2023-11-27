@@ -46,3 +46,10 @@ As a ChiGame user, Ronald wants to record the outcome of a completed match and c
 - The request includes necessary information like game name, participants, roles or factions, and the specific results of the match.
 - The platform updates relevant statistics, such as win/loss records and achievements, based on the posted match outcome.
 - Users can view the updated match information in their profiles or other relevant sections of the platform.
+
+# Anonymous Internet Devices Experience:
+
+1. Taylor's internet-enabled device sends a request to the Chigame API to retrieve data on games and user interactions.
+2. The device receives and stores this information in its local database, categorizing data by game titles and user demographics.
+3. The device deploys bots to play hundreds of games on Chigame, generating performance and gameplay data.
+4. Taylor uses the collected data for comprehensive analysis to understand user behavior and game popularity, and to identify areas for enhancement.
