@@ -55,3 +55,11 @@ This section of the page presents user stories for the limited functionality of 
 2. Alex is a regular forum user who enjoys discussing various topics. After clicking on a category, they can view a list of discussions within that specific category.
 3. Emily wants to narrow down her search for relevant discussions. She clicks on a category of interest and sees a filter option to sort discussions within that category by various criteria such as date, popularity, or relevance.
 4. David is interested in a specific category and wants to be notified of new discussions. He subscribes to that category to receive email notifications whenever new discussions are posted within it.
+
+## User Stories For How Admins Use Categories 
+1. Jordan is an administrator on WatchBuddies. They need to create a new category for an emerging topic of interest. They access the admin panel, create the category, set its permissions, and add a description to guide users on what types of discussions belong in it.
+2. Mia is an admin who notices a rise in off-topic posts in a specific category. She accesses the category settings to update the rules and guidelines, ensuring that users are clear about the category's purpose. She also moves misplaced discussions to the appropriate categories.
+3. Carlos's Story:
+Carlos is an admin who reviews the forum's category structure. He uses the built-in analytics interface in the Machina admin panel to analyze user engagement across various categories. This data helps him identify popular and underutilized categories. Based on this analysis, he decides to merge some categories and promote others on the homepage.
+4. Tina is an admin who integrates external analytics tools with Machina to monitor activity within each category. She focuses on understanding user behavior and preferences. By analyzing the data gathered from these tools, she identifies trends and patterns. These insights help in making informed decisions about introducing new categories or modifying existing ones.
+
