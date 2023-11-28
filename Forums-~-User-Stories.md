@@ -61,5 +61,5 @@ This section of the page presents user stories for the limited functionality of 
 2. Mia is an admin who notices a rise in off-topic posts in a specific category. She accesses the category settings to update the rules and guidelines, ensuring that users are clear about the category's purpose. She also moves misplaced discussions to the appropriate categories.
 3. Carlos's Story:
 Carlos is an admin who reviews the forum's category structure. He uses the built-in analytics interface in the Machina admin panel to analyze user engagement across various categories. This data helps him identify popular and underutilized categories. Based on this analysis, he decides to merge some categories and promote others on the homepage.
-4. Tina is an admin who integrates external analytics tools with Machina to monitor activity within each category. She focuses on understanding user behavior and preferences. By analyzing the data gathered from these tools, she identifies trends and patterns. These insights help in making informed decisions about introducing new categories or modifying existing ones.
+
 
