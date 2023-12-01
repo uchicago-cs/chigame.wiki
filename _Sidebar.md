@@ -14,6 +14,7 @@
   * [BoardGameGeek API Demo Page](./Games-~-BoardGameGeek-(BGG)-API-Demo-Page)
   * [Creating Fixtures Using BoardGameGeek API](./Games-~-Creating-Fixtures-Using-BoardGameGeek-API)
   * [Scraping BGG Categories and Mechanics](./Games-~-Scraping-Categories-and-Mechanics-from-BGG)
+  * [Game Name Autocompletion](./Games-~-Game-Name-Autocompletion)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
