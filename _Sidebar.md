@@ -24,7 +24,7 @@
 
 * API
   * [User Stories](./API-~-User-Stories)
-  * [JWT Documentation (./API-~-JWT-Documentation)
+  * [JWT Documentation] (./API-~-JWT-Documentation)
 
 * Forums
   * [Standard Terminology (Glossary)](./Forums-~-Standard-Terminology)
