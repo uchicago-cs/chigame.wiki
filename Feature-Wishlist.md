@@ -57,7 +57,9 @@ This is not really a component that could be assigned to a team, but rather a li
   - Add a README file
   - Create a documentation site that explains how to set up and run ChiGame, how to use it, etc.
   - Create a [Contributor's Guide](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors)
-- Tests: One can never have enough tests. If you're looking for more tasks to work on, writing tests is always an easy way to rake in more task points.
+- **ChiGame Test Data**: If you clone the ChiGame repository and run ChiGame, it contains no games, users, etc. It would be nice to have some test data that can be loaded into ChiGame to show what the site looks like with active users, games, etc.
+- **Making ChiGame Deployable**: Eventually, we'd like to have a reference instance of ChiGame running on a cloud provider. This would involve adding the necessary configuration files to deploy it to a platform like GCP, Heroku, Azure, etc. and testing that it works correctly when deployed to one of those platforms.
+- **Tests**: One can never have enough tests. If you're looking for more tasks to work on, writing tests is always an easy way to rake in more task points.
 
 
 
