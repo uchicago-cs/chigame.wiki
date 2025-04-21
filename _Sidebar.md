@@ -45,4 +45,4 @@
   * [User Stories](./Live-Chat-~-User-Stories)
 
 * Adding Games
-  * [Adding Games](./Adding-Games-~-Checkers-User-Stories)
+  * [Checkers User Stories](./Adding-Games-~-Checkers-User-Stories)
