@@ -66,3 +66,51 @@
 * If two players keep playing each other over and over just to boost scores, Board Game Arena can detect that and adjust or remove points.
 
 * Some game types (like custom or short matches) might not count toward rankings, to keep things fair.
+
+
+= Steam Leaderboards (via Steamworks)
+(1) Game Developers Define Leaderboards
+* Steam provides a leaderboard service, but each game developer sets up their own:
+
+* They choose what to rank (score? time? kills?).
+
+* They name the leaderboard (e.g. "Daily Wins", "Hard Mode Speedrun").
+
+* They decide if it's global or scoped to smaller groups (friends, country, etc).
+
+(2) Leaderboard Entries Are Player-Score Pairs
+* Each entry is just:
+
+* Player ID
+
+* Score
+
+* Optional extra data (e.g., replay ID, metadata)
+
+* The score is always a number — high score or low score wins, depending on how the developer configures it.
+
+(3) Multiple Leaderboards Per Game
+* A single game can have many leaderboards:
+
+* One for fastest time in a level
+
+* One for highest score
+
+* One for total kills
+
+* Players can appear on many boards at once, with different scores.
+
+(4) Scopes: Global vs Friends
+* Players can view:
+
+* Global leaderboard (everyone)
+
+* Friends leaderboard (just Steam friends)
+
+
+(5) Leaderboard Reset Options
+* Steam lets devs:
+
+* Create permanent leaderboards (e.g. all-time score).
+
+* Reset leaderboards on a schedule (e.g. weekly or seasonally).
