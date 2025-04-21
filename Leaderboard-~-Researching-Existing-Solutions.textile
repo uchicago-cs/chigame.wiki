@@ -8,9 +8,9 @@
 2. Player Score Changes Based on Opponents
 * Board Game Arena uses a scoring system similar to how chess rankings work. When you win or lose, your score changes based on:
 
-* * Whether your opponents had higher or lower scores than you.
+bq. * Whether your opponents had higher or lower scores than you.
 
-* * How many players were in the match.
+bq. * How many players were in the match.
 
 * If you beat strong players, your score goes up more. If you lose to a weak player, your score drops more.
 
