@@ -3,10 +3,10 @@
 These user stories were originally written down in a [Google Doc](https://docs.google.com/document/d/1M1l3ybvq0oZ-2KDTsYnkl9JGwmqgoJtCh7beRJoWp0s/edit?usp=sharing)
 
 ## LEADERBOARDS IN GENERAL
-* Alex is looking at a leaderboard. On the page, they see the top 15 players, their(Alex’s) position, the 3 players above them and the 3 players below them. If there are less than 15 players on the leaderboard, they are just shown in full.
+* Alex is looking at a leaderboard. On the page, they see the top 15 players, and their position. If Alex is within the top 15 players, they will see all 15 players, with Alex being somewhere in the middle. 
 * Alex is able to see their entry as distinguished from the other players, having a slight highlight around their entry.
 * For each entry on the ordered leaderboard, it shows the player’s name, a small profile picture icon, the highest score they got—according to the metric the board is tracking, and their rank on the board. 
-* At the top of the page, Alex can see the total number of people who have been registered on this leaderboard, giving them a rough idea of where they are
+* At the top of the page, Alex can see the total number of people who have been registered on this leaderboard, giving them a rough idea of where they are.
 
 ## GAMESPECIFIC LEADERBOARDS
 * Alex just finished playing a game on ChiGame. They had 34,153 according to some metric from the game developer. Curious about how they did compared to others, they decided to click on a leaderboards tab for the specific game that they were playing. 
@@ -18,9 +18,8 @@ These user stories were originally written down in a [Google Doc](https://docs.g
 * Alex wants to see who has the highest metric in the world. They click a filtering dropdown menu with the following breakdown options:
 * * Worldwide, North America, South America, Europe, Africa, Asia, Oceania. 
 * Alex wants to break it down further. They decide to break down North America specifically to a country, the United States.
-* They want to look at a statewide leaderboard. They look at who is the best in Illinois.
 * Generally, the region breakdown is as follows: 
-* * Worldwide(default) -> Continent -> Country -> State/Province/Region
+* * Worldwide(default) -> Continent -> Country
 
 ## CUSTOM LEADERBOARDS 
 * Alex is friends with a few users on ChiGame. Alex wants to compare their scores. Alex sets up a custom leaderboard.. They get to choose the game and the specific metric that they are tracking from that game. In addition, they get to add people to the leaderboard. There is a button for adding all friends, but there is also a way to select specific friends. 
@@ -33,20 +32,12 @@ These user stories were originally written down in a [Google Doc](https://docs.g
 * Alex thinks that this is too extreme. They decide to make their name anonymous on the leaderboard. Others can still see their score, but they just don’t know who that player is.
 * This can be done for specific leaderboards or all leaderboards.
 
-## TIME SPECIFIC & VERSION LEADERBOARDS
-* Alex wants to track how they did before the game was updated to a new version, 4.0. They select an option to view the leaderboard for version 3.9 of the game.
-* Alex wants to track how they did for a specific weekend. They filter the leaderboard such that it is only looking at highscores from that weekend.
-* Alex did very well this month. He was #1 on the leaderboard for the month of July. He is July’s Champion for the game that he was playing.
-
 ## ADVANCED VIEWS, FILTERING, & STATISTICS
 * Alex wants to look at the leaderboard data in different ways. They can do the following filtering/breakdowns:
 * * Breakdown by region (see REGION FILTERING):
-* * * Worldwide(default) -> Continent -> Country -> State/Province/Region
+* * * Worldwide(default) -> Continent -> Country
 * * Breakdown by game (see GAMESPECIFIC LEADERBOARDS)
 * * * Picking a certain game to see the leaderboard for.
-* * Breakdown by time or version (see TIME SPECIFIC & VERSION LEADERBOARDS)
-* * * Leaderboards can be broken down by game version 
-* * * Leaderboards can be seen for specific windows of time
 * * Alex can also make the leaderboard as general as possible:
 * * * No specific game (so all games aggregated their metrics)
 * * * Worldwide region 
@@ -57,3 +48,20 @@ These user stories were originally written down in a [Google Doc](https://docs.g
 * Alex wants to track how long they’ve spent in the game and compare it to others. They look at the “time spent in game” leaderboard for the game that they are playing. 
 * Alex wants to track the sheer number of games they have played and compare it to others. They look at the “number of games played” leaderboard.
 * Alex wants to track the number of achievements obtained overall and compare it to others. They look at the “Achievements unlocked” leaderboard
+
+# Nice to Have / Lower Priority
+
+## TIME SPECIFIC & VERSION LEADERBOARDS
+* Alex wants to track how they did before the game was updated to a new version, 4.0. They select an option to view the leaderboard for version 3.9 of the game.
+* Alex wants to track how they did for a specific weekend. They filter the leaderboard such that it is only looking at highscores from that weekend.
+* Alex did very well this month. He was #1 on the leaderboard for the month of July. He is July’s Champion for the game that he was playing.
+* Breakdown by time or version (see TIME SPECIFIC & VERSION LEADERBOARDS)
+* * Leaderboards can be broken down by game version 
+* * Leaderboards can be seen for specific windows of time
+
+## REGION FILTERING (More specific)
+* Alex wants to look at a statewide leaderboard. They look at who is the best in Illinois.
+* Generally, the region breakdown is as follows:
+* * Worldwide(default) -> Continent -> Country -> State/Province/Region
+
+
