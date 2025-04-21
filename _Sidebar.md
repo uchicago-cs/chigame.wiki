@@ -43,3 +43,5 @@
 
 * Live Chat
   * [User Stories](./Live-Chat-~-User-Stories)
+
+* Adding Games
