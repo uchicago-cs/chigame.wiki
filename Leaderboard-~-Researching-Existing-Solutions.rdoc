@@ -60,13 +60,6 @@
 
 * This system helps new players have a chance to compete and prevents the same players from always staying at the top.
 
-(7) Fairness and Cheating Prevention
-* Only matches marked as rated count for the leaderboard.
-
-* If two players keep playing each other over and over just to boost scores, Board Game Arena can detect that and adjust or remove points.
-
-* Some game types (like custom or short matches) might not count toward rankings, to keep things fair.
-
 
 = Steam Leaderboards (via Steamworks)
 (1) Game Developers Define Leaderboards
