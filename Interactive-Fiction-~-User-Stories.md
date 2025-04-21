@@ -14,6 +14,8 @@
 - Sam enjoys design and notices when making a choice, some options are highlighted in red or are crossed out, indicating that certain options have consequences or are no longer possible for the player.
 
 
+
+
 **Creators of an Interactive Fiction Game:**
 
 *Alyssa, a narrative designer*
