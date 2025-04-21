@@ -11,19 +11,6 @@ The Leaderboard API will record and retrieve player rankings across games. At a 
 
 * **Achievement/Session Rankings**: Boards may also rank players by badges, milestones, or performance in individual matches.
 
-## Related Internal Modules and Infrastructure 
-Several parts of the existing ChiGame codebase will underpin the leaderboard functionality:
-
-* **Game Models**: Defines each game and its scoring conventions. Each game can register what constitutes a score or points. This will enable scores to be interpreted properly (e.g., a game might define that “points” or “wins” are the value to rank by).
-
-* **Match/Score Records**: The Matches module (and related models) records the outcome of games played. Every time a user plays a game, a match result or score entry is created (e.g., storing the user, game, score, date). These records feed into the leaderboards. (We may extend the match record model to include point values or statistics.)
-
-* **User Profiles & Stats**: The User module manages player accounts and could store overall stats. Leaderboard logic will link users to their scores, so user profiles can feature aggregated stats per game (for quick retrieval of a user’s total points, number of wins, etc.). 
-
-* **Achievements System**: (Planned) The Achievements feature​  is separate from leaderboards, but data from achievements could be used to create special leaderboards (e.g. “Most Achievements Unlocked” ranking). 
-
-* **Friends/Social Module**: ChiGame’s friending system (users following or friending each other) would enable the creation of friend-specific leaderboards. The Users & Friending module can filter or permit these custom boards (only show scores of a user’s friends, etc.).
-
 ## External resources
 
 * Django REST Framework: Since ChiGame is built with Django, DRF would be the go-to library for creating the Leaderboard API endpoints. DRF provides tools for serializing data (scores, user info) and handling requests, making it easier to expose leaderboard data in JSON. It also integrates well with Django’s ORM, so we can tie into existing models (Game, User, Match) to gather or update score data.
