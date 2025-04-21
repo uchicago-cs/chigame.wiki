@@ -26,6 +26,9 @@
   * [User Stories](./API-~-User-Stories)
   * [JWT Documentation](./API-~-JWT-Documentation)
 
+* Achievements
+  * [User Stories](./Achievements-~-User-Stories)
+
 * Forums
   * [Standard Terminology (Glossary)](./Forums-~-Standard-Terminology)
   * [Entity Relationship Diagram (ERD)](./Forums-~-Entity-Relationship-Diagram-(ERD))
