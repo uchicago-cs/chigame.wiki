@@ -28,6 +28,9 @@
 * Interactive Fiction
   * [User Stories](./Interactive-Fiction-~-User-Stories)
 
+* Knowledge Base
+  * [User Stories](./Knowledge-Base-~-User-Stories)
+
 * Live Chat
   * [User Stories](./Live-Chat-~-User-Stories)
 
@@ -47,3 +50,4 @@
 
 * Users & Friending
   * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
+
