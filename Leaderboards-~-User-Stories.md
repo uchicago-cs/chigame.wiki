@@ -79,12 +79,12 @@ Games Won is the default view metric, so all Chi Pong players will see the Games
 
 ## REGISTERING METRICS
 * Alex wants to register “Point Differential” as a metric so that Chi Pong players can view their average point differential (points scored - points conceded) on the Chi Pong leaderboard
-** He uses a point differential “Counter” (leaderboard API feature for creating metrics) to log the point differential for a player every time they finish a game, and he enables “Average” in the point differential Leaderboard Aggregation settings
-** Chi Pong players can now click on “Point Differential” in the Chi Pong Leaderboard and view their and the leaders’ Average Point Differential
+* * He uses a point differential “Counter” (leaderboard API feature for creating metrics) to log the point differential for a player every time they finish a game, and he enables “Average” in the point differential Leaderboard Aggregation settings
+* * Chi Pong players can now click on “Point Differential” in the Chi Pong Leaderboard and view their and the leaders’ Average Point Differential
 Alex makes Point Differential the default view metric
 * Alex wants to register “Shot Speed” as a metric so that Chi Pong players can see how their average shot speed AND their highest shot speed compare on the leaderboard
-** He uses a shot speed Counter to log the shot speed for a player at each shot, and he enables “Average” and “Max” in the shot speed Leaderboard Aggregation settings, also setting the default view to “Average”
-** Chi Pong players can now click on “Shot Speed” in the Chi Pong Leaderboard and see the average shot speed leaderboard (by default). They also have a button to view the highest shot speed leaderboard. 
+* * He uses a shot speed Counter to log the shot speed for a player at each shot, and he enables “Average” and “Max” in the shot speed Leaderboard Aggregation settings, also setting the default view to “Average”
+* * Chi Pong players can now click on “Shot Speed” in the Chi Pong Leaderboard and see the average shot speed leaderboard (by default). They also have a button to view the highest shot speed leaderboard. 
 
 ## SUMMARY OF DEV CAPABILITIES
 * Use a “Counter” to track in-game metrics
