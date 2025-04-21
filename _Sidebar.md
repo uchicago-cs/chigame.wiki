@@ -38,4 +38,4 @@
   * [User Stories](./Interactive-Fiction-~-User-Stories)
 
 * Live Chat
-  * [User Stories](./Live-Chat-~-User-Stories
+  * [User Stories](./Live-Chat-~-User-Stories)
