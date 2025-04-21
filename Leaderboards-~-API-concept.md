@@ -20,7 +20,7 @@ Several parts of the existing ChiGame codebase will underpin the leaderboard fun
 
 * **User Profiles & Stats**: The User module manages player accounts and could store overall stats. Leaderboard logic will link users to their scores, so user profiles can feature aggregated stats per game (for quick retrieval of a user’s total points, number of wins, etc.). 
 
-* **Achievements System**: (Planned) The Achievements feature​ [github-wiki-see.page](https://github-wiki-see.page/m/uchicago-cs/chigame/wiki/Feature-Wishlist#:~:text=Achievements) is separate from leaderboards, but data from achievements could be used to create special leaderboards (e.g. “Most Achievements Unlocked” ranking). 
+* **Achievements System**: (Planned) The Achievements feature​  is separate from leaderboards, but data from achievements could be used to create special leaderboards (e.g. “Most Achievements Unlocked” ranking). 
 
 * **Friends/Social Module**: ChiGame’s friending system (users following or friending each other) would enable the creation of friend-specific leaderboards. The Users & Friending module can filter or permit these custom boards (only show scores of a user’s friends, etc.).
 
