@@ -1,35 +1,35 @@
 1. Each Game Has Its Own Rankings
-Instead of having one big scoreboard for all games, Board Game Arena creates a separate leaderboard for each individual game.
+* Instead of having one big scoreboard for all games, Board Game Arena creates a separate leaderboard for each individual game.
 
-You are only ranked in a game after you’ve played a minimum number of rated matches (usually five or more), to make sure the rankings are based on enough data.
+* You are only ranked in a game after you’ve played a minimum number of rated matches (usually five or more), to make sure the rankings are based on enough data.
 
-This prevents players from jumping to the top just by winning once or twice.
+* This prevents players from jumping to the top just by winning once or twice.
 
 2. Player Score Changes Based on Opponents
-Board Game Arena uses a scoring system similar to how chess rankings work. When you win or lose, your score changes based on:
+* Board Game Arena uses a scoring system similar to how chess rankings work. When you win or lose, your score changes based on:
 
-- Whether your opponents had higher or lower scores than you.
+* * Whether your opponents had higher or lower scores than you.
 
-- How many players were in the match.
+* * How many players were in the match.
 
-If you beat strong players, your score goes up more. If you lose to a weak player, your score drops more.
+* If you beat strong players, your score goes up more. If you lose to a weak player, your score drops more.
 
-This score is calculated separately for every game you play.
+* This score is calculated separately for every game you play.
 
 3. Color Badges to Show Skill
-Players get colored badges next to their name to show their skill level in a specific game:
+* Players get colored badges next to their name to show their skill level in a specific game:
 
-Green: Beginner
+* * Green: Beginner
 
-Yellow: Intermediate
+* * Yellow: Intermediate
 
-Blue: Good player
+* * Blue: Good player
 
-Purple: Very good player
+* * Purple: Very good player
 
-Red: Top player
+* * Red: Top player
 
-These badges help you understand how skilled someone is at a glance.
+* These badges help you understand how skilled someone is at a glance.
 
 4. Ways to View the Leaderboards
 You can sort the leaderboard in different ways:
