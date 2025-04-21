@@ -35,3 +35,4 @@
   * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
 
 * Interactive Fiction
+  * [User Stories](./Interactive Fiction-~-User-Stories)
