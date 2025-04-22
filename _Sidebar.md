@@ -12,6 +12,8 @@
 * Adding Games II
   * [Wireframes](./Adding-Games-II-~-Wireframes)
   * [User Stories](./Adding-Games-II-~-User-Stories)
+  * [Rules for "Words"](./Adding-Games-II-~-"Words"-Rules)
+
 * API
   * [User Stories](./API-~-User-Stories)
   * [JWT Documentation](./API-~-JWT-Documentation)
