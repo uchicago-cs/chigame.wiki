@@ -12,6 +12,7 @@
 * Adding Games II
   * [Wireframes](./Adding-Games-II-~-Wireframes)
   * [User Stories](./Adding-Games-II-~-User-Stories)
+  * [User Stories](./Adding-Games-II-~-ERD)
   * [Rules for "Words"](./Adding-Games-II-~-"Words"-Rules)
 
 * API
