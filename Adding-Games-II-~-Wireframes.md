@@ -6,8 +6,8 @@
 
 ### Wordle Selection Screen (Middle Panel)
 * Title: “Wordle” prominently displayed.
-  * Game Mode Selection:
-* Three modes: Solo, Versus, and Tournament.
+* Game Mode Selection:
+  * Three modes: Solo, Versus, and Tournament.
   * Each mode is highlighted in a green pill-shaped button.
   * Below each mode, there's a placeholder for a short explanation (e.g., Mode: Explanation).
 Consistent Header/Footer: The Navigation bar and footer are identical to the Game Screen.
