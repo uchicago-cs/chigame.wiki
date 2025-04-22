@@ -3,6 +3,7 @@
 * Achievements
   * [User Stories](./Achievements-~-User-Stories)
   * [ERD](./Achievements-~-ERD)
+  * [Data Model](./Achievements-~-Data-Model)
 
 * Adding Games
   * [User Stories](./Adding-Games-~-User-Stories)
