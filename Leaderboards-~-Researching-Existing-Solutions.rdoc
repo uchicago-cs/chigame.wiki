@@ -1,3 +1,20 @@
+= General Takeaways
+Each game gets its own leaderboard
+* Keeps rankings fair and game-specific.
+
+Only rank players after a few matches
+* Avoids flukes and gives a more accurate sense of skill.
+
+Score changes should reflect opponent strength or performance ✅
+* Board Game Arena uses chess-style ratings that factor in who you played.
+* Steam lets devs rank things like fastest time or most kills.
+
+Show rankings by friends, region, or global
+
+Drop inactive players over time
+
+Seasonal resets can help with incentivizing new players
+
 = Board Game Arena
 
 (1) Each Game Has Its Own Rankings
