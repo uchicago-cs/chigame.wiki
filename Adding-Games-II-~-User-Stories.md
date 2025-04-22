@@ -1,4 +1,4 @@
-### Story 1:
+### Story 1 (Guessing Correctly):
 
 
 Jordan goes to our game and clicks on “Start Game.” The site presents a brief how-to-play instruction, explaining that they need to guess a secret 5-letter word within 6 tries.
@@ -13,7 +13,7 @@ On his third attempt, Jordan types “PLANE.” All five letters turn green. The
 
 Jordan is given the option to share their result, play again tomorrow, or play past day’s games. The results that Jordan can share disguises the letters, but shows the colors of each letter spot at every guess stage
 
-### Story 2: 
+### Story 2 (Guessing Incorrectly): 
 
 
 Taylor visits our game and clicks on “Start Game.” Taylor begins playing the daily game.
@@ -33,5 +33,20 @@ After pressing “Enter,” the letters animate — L, O, C, K are left green.
 The screen dims slightly, and the game displays the message: “Out of tries! The word was: BLOCK.”
 
 Taylor sees a note: “Try again tomorrow!” and an option to review their guesses or share their score with friends.
+
+
+### Story 3 (Saved Game Data): 
+
+After guessing the correct word in today’s Words, Priya sees a message: “Nice job! You got it in 4 tries!” 
+
+Below the message is a “Play again” button, but it’s grayed out with a note that says, “New puzzle available tomorrow.”
+
+Curious to keep playing, Priya notices a link that says “Try a past one.” Clicking it opens a calendar-style menu labeled “Archive,” showing previous dates. 
+
+She scrolls and can see the days where she successfully attempted a word. She goes back to last week and selects last Thursday.
+
+The game loads with a fresh grid and keyboard, and Priya begins playing just like today’s game. At the top, it says “Word from April 11, 2025.” 
+
+After finishing that game, she picks another from earlier in the week, excited to see how many she can solve in one sitting.
 
 ## 
