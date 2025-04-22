@@ -1,4 +1,4 @@
-# # # ## ### Wireframe for the "Wordle-inspired games"
+# Wireframe for the "Wordle-inspired games"
 
 <img width="826" alt="Screenshot 2025-04-21 at 10 35 11 PM" src="https://github.com/user-attachments/assets/7a8c3466-c385-4f69-a782-27e8acc0e48b" />
 
