@@ -10,6 +10,7 @@
 * Past_Guesses (str)
 * Current_Guess (str)
 * Right_or_Wrong (bool)
+* Score (nullable int)
 
 ### Date
 * DateID (int)
