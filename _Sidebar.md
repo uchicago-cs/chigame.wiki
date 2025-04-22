@@ -9,6 +9,8 @@
   * [User Stories](./Adding-Games-~-User-Stories)
   * [Checkers User Stories](./Adding-Games-~-Checkers-User-Stories)
 
+* Adding Games II
+  * [Wireframes](./Adding-Games-II-~-Wireframes)
 * API
   * [User Stories](./API-~-User-Stories)
   * [JWT Documentation](./API-~-JWT-Documentation)
