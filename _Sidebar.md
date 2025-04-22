@@ -11,6 +11,7 @@
 
 * Adding Games II
   * [Wireframes](./Adding-Games-II-~-Wireframes)
+  * [User Stories](./Adding-Games-II-~-User-Stories)
 * API
   * [User Stories](./API-~-User-Stories)
   * [JWT Documentation](./API-~-JWT-Documentation)
