@@ -38,6 +38,7 @@
 
 * Knowledge Base
   * [User Stories](./Knowledge-Base-~-User-Stories)
+  * [ERD](./Knowledge-Base-~-ERD)
 
 * Live Chat
   * [User Stories](./Live-Chat-~-User-Stories)
