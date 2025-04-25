@@ -8,6 +8,7 @@
   - User (foreign key)
   - Status (one of: "pending", "changes requested", "accepted")
   - Content (long str)
+  - Number of likes (int)
   - Date created
 
 - Review Feedback
@@ -23,4 +24,6 @@
 - One game could have multiple guides archived.
 - One guide could have multiple pieces of feedback
 - One user can publish multiple guides
+- n users can like m guides
+- n users can save m guides
 - One moderator can review multiple guides
