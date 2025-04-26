@@ -24,7 +24,6 @@ Cols:
 * `timestamp` (date)
 
 Constraint:
-* Unique: (`guide_id`, `timestamp`)
 * Foreign key: `reviewer` references `user.user_id`
 * Foreign key: `guide_id` references `guide.guide_id`
 
