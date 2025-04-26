@@ -40,14 +40,14 @@ Constraint:
 
 ## Table `Like`
 Cols:
-`like_id` (integer) PRIMARY KEY
-`user_id` (integer)
-`guide_id` (integer)
+* `like_id` (integer) PRIMARY KEY
+* `user_id` (integer)
+* `guide_id` (integer)
 
 Constraint:
-Unique: (`user`, `guide`)
-Foreign key: `user` references `user.user_id`
-Foreign key: `guide_id` references `guide.guide_id`
+* Unique: (`user`, `guide`)
+* Foreign key: `user` references `user.user_id`
+* Foreign key: `guide_id` references `guide.guide_id`
 
 
 
