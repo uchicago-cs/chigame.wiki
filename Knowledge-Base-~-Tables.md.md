@@ -6,7 +6,7 @@ Cols:
 * `author` (integer)
 * `game_id` (integer)
 * `content` (long string)
-* `recent_upload` (date)
+* `recent_upload` (date, `auto_now_add = True`) -- updated for the recentest upload time
 * `status` (string, one of “Pending” “Accepted”, “Change Requested”, “Rejected”)
 * `n_likes` (integer, default = 0)
 
@@ -17,14 +17,14 @@ Constraint:
 ## Table `ReviewFeedback`
 Cols:
 * `review_feedback_id` (integer) PRIMARY KEY
-* `reviewer` (integer)
+* `reviewer_id` (integer)
 * `comment` (string)
 * `guide_id` (integer)
 * `status` (string, one of “Accepted”, “Change Requested”, “Rejected”)
-* `timestamp` (date)
+* `timestamp` (date, `auto_now_add = True`)
 
 Constraint:
-* Foreign key: `reviewer` references `user.user_id`
+* Foreign key: `reviewer_id` references `user.user_id`
 * Foreign key: `guide_id` references `guide.guide_id`
 
 ## Table `Favorite`
