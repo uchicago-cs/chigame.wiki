@@ -61,5 +61,6 @@
   * [Implementing Live Chat in Tournament](./Tournaments-~-Implementing-the-Live-Chat-in-Tournaments)
 
 * Users & Friending
+  * [User Stories](./Users-&-Friending-~-User-Stories)
   * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
 
