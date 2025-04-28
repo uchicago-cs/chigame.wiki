@@ -1,6 +1,6 @@
 # Notifications
 
-In general, when a user receives a notification, a banner pops up on the page that gives them information and will redirect them to the notification’s associated url when clicked. If the user is already in their inbox, they will not receive a banner pop up and instead will see the notification appear in real time at the top of their inbox. The banner pop up will remain on the user’s screen until the user clicks the ‘X’ button. 
+In general, when a user receives a notification, a banner pops up on the page that gives them information and will redirect them to the notification’s associated url when clicked. Note that this notification will also be available for viewing at the top of their inbox if the user chooses to navigate there. If the user is already in their inbox, they will not receive a banner pop up and instead will see the notification appear in real time at the top of their inbox. The banner pop ups will remain on the user’s screen until the user clicks the ‘X’ button. 
 
 Notifications can be marked as read, unread, or deleted in the inbox.
 
