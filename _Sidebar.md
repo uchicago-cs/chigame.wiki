@@ -10,6 +10,7 @@
   * [Checkers User Stories](./Adding-Games-~-Checkers-User-Stories)
   * [Checkers Rules](./Adding-Games-~-Checkers-Rules)
   * [Checkers ERD](./Adding-Games-~-Checkers-ERD)
+  * [Checkers Mockups](./Adding-Games-~-Checkers-Mockups)
 
 * Adding Games II
   * [Wireframes](./Adding-Games-II-~-Wireframes)
