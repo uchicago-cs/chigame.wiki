@@ -21,6 +21,6 @@ Piece capture:
 <br />
 
 Game over:
-![image](https://github.com/user-attachments/assets/9a20c1c4-f001-40ee-85bc-fb38235c5e07)
+![image](https://github.com/user-attachments/assets/59ef2bd7-7ee7-4f8f-9807-4c8c9be14ae5)
 
 
