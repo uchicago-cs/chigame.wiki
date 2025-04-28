@@ -8,7 +8,7 @@
 - **Result submission endpoint:** Create an API (e.g., REST via Django) to submit completed game results. Each submission would include player ID, score/time, win/loss outcome, and any relevant metadata. Upon receipt, update the player’s counters and scores for the relevant game.
 - **Ranking logic:** For the MVP, use straightforward ranking (e.g., total wins or lowest time). Ensure players are only ranked after a minimum number of games to avoid fluke scores.
 - **Leaderboard retrieval endpoint:** Work with API team to define endpoints to fetch leaderboard data by game and metric (e.g., `/api/leaderboard/checkers?metric=wins`). Allow parameters for sorting, paging, and filtering (e.g., by friends or region).
-- **User authentication & profiles:** Tie leaderboard entries to authenticated user profiles. Include player ID and possibly a display name/avatar. Ensure user privacy (no unauthorized personal data) and consider displaying only public profile info.
+- **User authentication & profiles:** Tie leaderboard entries to authenticated user profiles. Include player ID and possibly a display name/avatar.
 - **Admin interface:** Use Django’s admin or a simple config page so devs can activate which metrics are collected and visible for each game.
 
 ### Frontend
