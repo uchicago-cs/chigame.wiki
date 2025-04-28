@@ -1,4 +1,5 @@
-![Checkers ERD](https://github.com/user-attachments/assets/31797bcb-3c5b-4df5-878e-754b3d6640cf)
+[Checkers ERD.pdf](https://github.com/user-attachments/files/19947996/Checkers.ERD.pdf)
+
 # Entities
 ## User (Existing)
 
