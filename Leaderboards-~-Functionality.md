@@ -20,8 +20,6 @@
 ## Stretch Goals / Future Functionality
 
 ### Backend/API
-- **Seasonal and periodic resets:** Add support for seasons or time windows (e.g., monthly resets). Allow “all-time” vs “season” leaderboards.
-- **Inactive-player decay:** Automatically lower or remove players who haven’t played in a while.
 - **Expanded scopes & social integration:** Integrate friend lists or regional grouping (e.g., filter by friends or by region/country).
 - **Achievements/Badges:** Work with Achievements team to award badges or titles (e.g., Top 10%, Expert Player) based on leaderboard rankings.
 - **Analytics & insights:** Track and expose stats like win/loss streaks, rank trends, or player improvement over time.
