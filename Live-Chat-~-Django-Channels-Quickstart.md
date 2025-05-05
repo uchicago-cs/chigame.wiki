@@ -23,8 +23,9 @@ In contrast to HTTP polling (which repeatedly asks the server for updates), WebS
 
 ### Django Channels Setup
 **1. Install Required Packages**
-* Install `daphne` for ASGI support: `pip install daphne`
+* Install `daphne` and `channels` for ASGI support: `pip install daphne` `pip install channels`
 * Add `daphne` to `requirements/base.txt`
+* Add `channels` to `requirements/base.txt`
 
 **2. Create a New App for Chat**
 * Create a Django app named `chat`
