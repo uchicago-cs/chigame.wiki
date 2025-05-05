@@ -15,6 +15,12 @@ WebSockets are a communication protocol that provides full-duplex (two-way) comm
 
 In contrast to HTTP polling (which repeatedly asks the server for updates), WebSockets keep a connection open, so the server can push updates to the client as they happen. This is good for chat apps, where users expect messages to appear without delay.
 
+### Channel Packages
+* [Channels](https://github.com/django/channels/), the Django integration layer
+* [Daphne](https://github.com/django/daphne/), the HTTP and Websocket termination server
+* [asgiref](https://github.com/django/asgiref/), the base ASGI library
+* [channels_redis](https://github.com/django/channels_redis/), the Redis channel layer backend (optional)
+
 ### Django Channels Setup
 **1. Installed Required Packages**
 * Installed `daphne` for ASGI support: `pip install daphne`
@@ -29,12 +35,10 @@ In contrast to HTTP polling (which repeatedly asks the server for updates), WebS
 * Updated `asgi.py` to route WebSocket requests via `ProtocolTypeRouter` and `AuthMiddlewareStack`
 
 **4. Created Routing and Consumer**
-
-Added `chat/routing.py` for URL patterns
-
-Created a `ChatConsumer` class in `chat/consumers.py`
+* Added `chat/routing.py` for URL patterns
+* Created a `ChatConsumer` class in `chat/consumers.py`
 
 ### More Resources
 * Official Django Channels Docs: [link](https://channels.readthedocs.io/en/latest/)
-* TestDriven.io: Django Channels Guide[link](https://testdriven.io/blog/django-channels/#private-messaging)
-* GeeksforGeeks: Django Channels—Introduction and Basic Setup[link](https://www.geeksforgeeks.org/django-channels-introduction-and-basic-setup/)
+* TestDriven.io: Django Channels Guide: [link](https://testdriven.io/blog/django-channels/#private-messaging)
+* GeeksforGeeks: Django Channels—Introduction and Basic Setup: [link](https://www.geeksforgeeks.org/django-channels-introduction-and-basic-setup/)
