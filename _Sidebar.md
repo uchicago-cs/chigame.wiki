@@ -46,6 +46,7 @@
 
 * Live Chat
   * [User Stories](./Live-Chat-~-User-Stories)
+  * [Quickstart to Django Channels](./Live-Chat-~-Quickstart-to-Django-Channels)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
