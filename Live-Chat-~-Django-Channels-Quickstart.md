@@ -40,6 +40,6 @@ In contrast to HTTP polling (which repeatedly asks the server for updates), WebS
 * Create a `ChatConsumer` class in `chat/consumers.py`
 
 ### More Resources
-* Official Django Channels Docs: [link](https://channels.readthedocs.io/en/latest/)
-* TestDriven.io: Django Channels Guide: [link](https://testdriven.io/blog/django-channels/#private-messaging)
-* GeeksforGeeks: Django Channels—Introduction and Basic Setup: [link](https://www.geeksforgeeks.org/django-channels-introduction-and-basic-setup/)
+* Official Django Channels Docs ([link](https://channels.readthedocs.io/en/latest/))
+* TestDriven.io: Django Channels Guide ([link](https://testdriven.io/blog/django-channels/#private-messaging))
+* GeeksforGeeks: Django Channels—Introduction and Basic Setup ([link](https://www.geeksforgeeks.org/django-channels-introduction-and-basic-setup/))
