@@ -19,6 +19,7 @@ Note: For the entities that are already existing, I am just writing down the new
 * Relationships
 * * Leaderboard to Game (N:1) - ForeignKey for Game
 * * Leaderboard to Leaderboard_Entry (1:N)
+* * Leaderboard to Leaderboard_Privacy_Setting (1:N)
 
 ### Leaderboard_Entry
 * Attributes
@@ -58,15 +59,28 @@ Note: For the entities that are already existing, I am just writing down the new
 * Relationships
 * * Region to User (1:N)
 
+### Leaderboard_Privacy_Setting
+* Attributes
+* * ID - PK
+* * Complete_Opt_out - Boolean // completely opt out of the leaderboard
+* * Display_As_Anonymous - Boolean // appear as anonymous on the leaderboard
+* Relationships
+* * Leaderboard_Privacy_Setting to User (N:1) - ForeignKey for User
+* * Leaderboard_Privacy_Setting to Leaderboard (N:1) - ForeignKey for Leaderboard - nullable
+* * Leaderboard_Privacy_Setting to Game (N:1) - ForeignKey for Game - nullable
+
+
 ### Game (Existing Entity)
 * Relationships
 * * Game to Leaderboard (1:N)
 * * Game to Metric (1:N)
+* * Game to Leaderboard_Privacy_Setting (1:N)
 
 ### User (Existing Entity)
 * Relationships
 * * User to Leaderboard_Entry (1:N)
 * * User to Metric_Score (1:N)
+* * User to Leaderboard_Privacy_Setting (1:N)
 * * User to Region (N:1) - ForeignKey for Region
 
 ### Match (Existing Entity)
