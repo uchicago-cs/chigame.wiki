@@ -49,6 +49,7 @@
   * [Quickstart to Django Channels](./Live-Chat-~-Django-Channels-Quickstart)
   * [Chat App ERD](./Live-Chat-~-Chat-App-ERD)
   * [Chat App Tables](./Live-Chat-~-Chat-App-Tables)
+  * [Testing Walkthrough](./Live-Chat-~-Testing-Walkthrough)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
