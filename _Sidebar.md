@@ -50,6 +50,7 @@
   * [Chat App ERD](./Live-Chat-~-Chat-App-ERD)
   * [Chat App Tables](./Live-Chat-~-Chat-App-Tables)
   * [Testing Walkthrough](./Live-Chat-~-Testing-Walkthrough)
+  * [Consumers.py Explained](./Live-Chat-~-Consumers.py-Explained)
 
 * Matches
   * [User Stories](./Matches-~-User-Stories)
