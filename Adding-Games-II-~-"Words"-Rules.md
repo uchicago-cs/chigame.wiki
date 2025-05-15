@@ -39,11 +39,8 @@ There are also achievements that can be unlocked.
 Word Game Achievements:
 
 * First Win (Common)
-
 * One Week Streak (Uncommon)
-
 * One Month Streak (Rare)
-
 * One Year Streak (Precious)
 
 * Correct on the First Guess (Precious)
