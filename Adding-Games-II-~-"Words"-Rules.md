@@ -34,9 +34,7 @@ A letter will only be marked once per position. For repeated letters, correct pl
 
 You have exactly 6 attempts to guess the word correctly.
 
-There are also achievements that can be unlocked.
-
-Word Game Achievements:
+### Word Game Achievements:
 
 * First Win (Common)
 * One Week Streak (Uncommon)
