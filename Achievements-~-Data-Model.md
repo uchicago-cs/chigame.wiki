@@ -23,6 +23,7 @@ class Achievement(models.Model):
 - spoiler = models.BooleanField()
 - rarity = models.IntegerField(choices=Rarity.choices)
 - **game = models.ForeignKey(Game, on_delete = models.CASCADE)**
+- threshold = models.FloatField(null=True, blank=True, default=1)
 
 ***
 
@@ -34,6 +35,8 @@ class UserAchievement(models.Model):
 - **achievement = models.ForeignKey(Achievement, on_delete = models.CASCADE)**
 - pinned = models.BooleanField()
 - date_earned = models.DateTimeField()
+- last_updated = models.DateTimeField(auto_now=True)
+- progress = models.FloatField(null=True, blank=True, default=1)
 
 - class Meta:
   - unique_together = (user, achievement)
