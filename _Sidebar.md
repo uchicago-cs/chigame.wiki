@@ -17,6 +17,8 @@
   * [User Stories](./Adding-Games-II-~-User-Stories)
   * [ERD](./Adding-Games-II-~-ERD)
   * [Rules for "Words"](./Adding-Games-II-~-"Words"-Rules)
+  * [Versus mode rules](./Adding-Games-II-~-"Words"-Rules)
+
 
 * API
   * [User Stories](./API-~-User-Stories)
