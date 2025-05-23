@@ -5,6 +5,7 @@
   * [ERD](./Achievements-~-ERD)
   * [Data Model](./Achievements-~-Data-Model)
   * [Final Report 2025 - Achievements](./Achievements-~-Final-Report-2025)
+  * [User-Facing Documentation](./Achievements-~-User-Facing-Documentation)
 
 * Adding Games
   * [User Stories](./Adding-Games-~-User-Stories)
