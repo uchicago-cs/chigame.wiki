@@ -34,4 +34,6 @@ Sometimes an achievement is marked as a spoiler, in which case the achievement w
 Users can also see the percent of achievements they have earned out of all the achievements available in a game.
 
 ## Achievements on User Profiles
+On Chigame, users can show off their achievements on their profiles.
 ### Pinning achievements
+Users can pin achievements to the top of their profile.
