@@ -1,5 +1,5 @@
 ## Internal API Reference
-The internal achievements API uses the Django REST Framework. This API was created for the demo game so that achievements could be added without directly interfacing with the database.
+The internal achievements API uses the Django REST Framework. This API was created for the demo game so that achievements could be added without directly interfacing with the database. See the documentation for the demo game [here](https://github.com/uchicago-cs/chigame/wiki/Achievements-~-Demo-Game).
 
 ## Endpoints
 The internal API currently has the following endpoints: <br>
