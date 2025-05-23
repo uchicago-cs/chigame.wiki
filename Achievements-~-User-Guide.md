@@ -26,6 +26,7 @@ An achievement will have one of the following rarity levels:
 4. Precious <br>
 
 These rarity levels are reflected in the achievement icons.
+
 ### Progress
 Some achievements require users to complete more than one task. 
 ### Spoilers
