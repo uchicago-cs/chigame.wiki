@@ -4,7 +4,7 @@
   * [User Stories](./Achievements-~-User-Stories)
   * [ERD](./Achievements-~-ERD)
   * [Data Model](./Achievements-~-Data-Model)
-  * [Final Report 2025 - Achievements](./Achievements-~-Final-Report-2025---Achievements)
+  * [Final Report 2025 - Achievements](./Achievements-~-Final-Report-2025-Achievements)
 
 * Adding Games
   * [User Stories](./Adding-Games-~-User-Stories)
