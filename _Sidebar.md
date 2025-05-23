@@ -6,6 +6,7 @@
   * [Data Model](./Achievements-~-Data-Model)
   * [Final Report 2025 - Achievements](./Achievements-~-Final-Report-2025)
   * [User Guide](./Achievements-~-User-Guide)
+  * [Internal API Documentation](./Achievements-~-Internal-API)
 
 * Adding Games
   * [User Stories](./Adding-Games-~-User-Stories)
