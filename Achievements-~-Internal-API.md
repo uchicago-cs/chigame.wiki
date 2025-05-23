@@ -15,3 +15,5 @@ The internal API currently has the following endpoints: <br>
 * achievements/api/award-achievement/
   * POST - Creates an achievement in the demo game for clicking a button
 
+* achievements/api/award-threshold-achievement
+  * POST - Creates a threshold achievement in the demo game for clicking a button 5 times
