@@ -27,6 +27,13 @@ An achievement will have one of the following rarity levels:
 
 These rarity levels are reflected in the achievement icons.
 
+![Common](https://github.com/user-attachments/assets/0fc7b46d-a426-45e8-9c99-1dfabfedc98d)
+![Uncommon](https://github.com/user-attachments/assets/d9f85dd3-f69d-41f1-b5ce-6af91e946aef)
+![Rare](https://github.com/user-attachments/assets/c00beb56-b83a-40ea-9f7f-3395f96b4911)
+![Precious](https://github.com/user-attachments/assets/98758d24-788d-434d-89a4-4e076822ad55)
+
+
+
 ### Progress
 Some achievements require users to complete more than one task. 
 ### Spoilers
@@ -36,5 +43,8 @@ Users can also see the percent of achievements they have earned out of all the a
 
 ## Achievements on User Profiles
 On Chigame, users can show off their achievements on their profiles.
+
+![Achievements-page](https://github.com/user-attachments/assets/dd71ff39-9f4c-4ae8-9243-639d92d1e817)
+
 ### Pinning achievements
 Users can pin achievements to the top of their profile.
