@@ -48,3 +48,16 @@ On Chigame, users can show off their achievements on their profiles.
 
 ### Pinning achievements
 Users can pin achievements to the top of their profile.
+
+![image](https://github.com/user-attachments/assets/5d8ffbbd-fd13-4d58-8d4a-720c9e85a620)
+
+### Filtering achievements
+Users can search for specific achievements by achievement name and game name
+
+<img width="695" alt="image" src="https://github.com/user-attachments/assets/a5f29ecc-fc65-4021-93e2-5077de6a2213" />
+
+<img width="702" alt="image" src="https://github.com/user-attachments/assets/7ce771ec-4a8e-41a9-bbdd-d0785efc8723" />
+
+Users can also filter achievements by status: unlocked, in progress, not yet unlocked
+
+![image](https://github.com/user-attachments/assets/965a58a7-c7c1-4ef3-81e2-7bb9540185df)
