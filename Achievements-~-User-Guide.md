@@ -1,13 +1,13 @@
 # Achievements User Guide
 Welcome to the user guide for the achievements feature in Chigame! Read the sections below to learn more about achievements and how you can interact with them.
-* Introduction
-* Achievement Features
-  * Rarity
-  * Progress
-  * Completion 
-  * Spoilers
-* Achievements on User Profiles
-  * Pinning achievements
+* [Introduction](#Introduction)
+* [Achievement Features](#Achievement-Features)
+  * [Rarity](#Rarity)
+  * [Progress](#Progress)
+  * [Completion](#Completion)
+  * [Spoilers](#Spoilers)
+* [Achievements on User Profiles](#Achievements-on-User-Profiles)
+  * [Pinning achievements](#Pinning-achievements)
 ## Introduction
 The achievements feature in Chigame allows users to earn achievements during gameplay, which are awarded when a user meets a condition. <br>
 
@@ -52,12 +52,12 @@ Users can pin achievements to the top of their profile.
 ![image](https://github.com/user-attachments/assets/5d8ffbbd-fd13-4d58-8d4a-720c9e85a620)
 
 ### Filtering achievements
-Users can search for specific achievements by achievement name and game name
+Users can search for specific achievements by achievement and game name.
 
 <img width="695" alt="image" src="https://github.com/user-attachments/assets/a5f29ecc-fc65-4021-93e2-5077de6a2213" />
 
 <img width="702" alt="image" src="https://github.com/user-attachments/assets/7ce771ec-4a8e-41a9-bbdd-d0785efc8723" />
 
-Users can also filter achievements by status: unlocked, in progress, not yet unlocked
+Users can also filter achievements by the following statuses: unlocked, in progress, not yet unlocked.
 
 ![image](https://github.com/user-attachments/assets/965a58a7-c7c1-4ef3-81e2-7bb9540185df)
