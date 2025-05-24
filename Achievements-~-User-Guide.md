@@ -8,6 +8,8 @@ Welcome to the user guide for the achievements feature in Chigame! Read the sect
   * [Spoilers](#Spoilers)
 * [Achievements on User Profiles](#Achievements-on-User-Profiles)
   * [Pinning achievements](#Pinning-achievements)
+  * [Filtering achievements](#Filtering-achievements)
+
 ## Introduction
 The achievements feature in Chigame allows users to earn achievements during gameplay, which are awarded when a user meets a condition. <br>
 
