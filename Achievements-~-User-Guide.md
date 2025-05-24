@@ -60,6 +60,6 @@ Users can search for specific achievements by achievement and game name.
 
 <img width="702" alt="image" src="https://github.com/user-attachments/assets/7ce771ec-4a8e-41a9-bbdd-d0785efc8723" />
 
-Users can also filter achievements by the following statuses: unlocked, in progress, not yet unlocked.
+Users can also filter achievements by the following statuses: unlocked, in progress, and not yet unlocked.
 
 ![image](https://github.com/user-attachments/assets/965a58a7-c7c1-4ef3-81e2-7bb9540185df)
