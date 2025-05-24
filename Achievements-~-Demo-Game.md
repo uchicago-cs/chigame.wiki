@@ -36,7 +36,7 @@ The second achievement available in the demo game is awarded when five clicks ar
 
 ### Popups
 
-The demo game features popups that appear when an achievement is earned, and then disappears after three seconds. This is implemented through basic HTML/CSS and Javascript code. 
+The demo game features a popup that appears when an achievement is earned and then disappears after three seconds. This is implemented through basic HTML/CSS and Javascript code. 
 
 ![demo-game-popup](https://github.com/user-attachments/assets/52aa45a0-3d09-4bec-9cfd-fe889a6377b9)
 
