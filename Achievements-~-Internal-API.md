@@ -5,11 +5,11 @@ The internal achievements API uses the Django REST Framework. This API was creat
 The internal API currently has the following endpoints: <br>
 
 * `achievements/api/`
-  * GET - Gets all the achievements for all games (note: doesn't filter by game)
+  * GET - Gets all the achievements for all games (note: does not filter by game)
   * POST - Creates a new achievement
 
 * `achievements/api/user-achievements/`
-  * GET - Gets all the user achievements (note that it does not filter by user)
+  * GET - Gets all the user achievements (note: does not filter by user)
   * POST - Creates a new user achievement
 
 * `achievements/api/award-achievement/`
