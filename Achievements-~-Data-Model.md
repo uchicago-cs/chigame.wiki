@@ -3,8 +3,14 @@
 
 ***
 
+**A User has played Games:**
 
-**A Game has Achievements:**
+class User(AbstractUser): *from users/models.py
+- name = models.CharField(_("Name of User"), blank=True, max_length=255)
+- first_name = None  # type: ignore
+- last_name = None  # type: ignore
+- email = models.EmailField(_("email address"), unique=True)
+- etc.
 
 class Game(models.Model): *from games/models.py
 - name = models.TextField()
@@ -12,6 +18,10 @@ class Game(models.Model): *from games/models.py
 - year_published = models.IntegerField(null=True, blank=True)
 - users = models.ManyToManyField(User, related_name="games", blank=True)
 - etc.
+
+***
+
+**A Game has Achievements:**
 
 class Achievement(models.Model):
 - class Rarity(models.IntegerChoices):
@@ -28,7 +38,6 @@ class Achievement(models.Model):
 
 ***
 
-
 **A User has Achievements:**
 
 class UserAchievement(models.Model): 
@@ -41,16 +50,3 @@ class UserAchievement(models.Model):
 
 - class Meta:
   - unique_together = (user, achievement)
-
-
-***
-
-
-**A User has played Games:**
-
-class User(AbstractUser): *from users/models.py
-- name = models.CharField(_("Name of User"), blank=True, max_length=255)
-- first_name = None  # type: ignore
-- last_name = None  # type: ignore
-- email = models.EmailField(_("email address"), unique=True)
-- etc.
