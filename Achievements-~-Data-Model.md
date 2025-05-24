@@ -10,6 +10,7 @@ class Game(models.Model): *from games/models.py
 - name = models.TextField()
 - description = models.TextField()
 - year_published = models.IntegerField(null=True, blank=True)
+- users = models.ManyToManyField(User, related_name="games", blank=True)
 - etc.
 
 class Achievement(models.Model):
@@ -47,10 +48,9 @@ class UserAchievement(models.Model):
 
 **A User has played Games:**
 
-class UserProfile(models.Model): *from user/models.py
-- user = models.OneToOneField(User, on_delete=models.CASCADE)
-- display_name = models.TextField()
-- bio = models.TextField(blank=True)
-- friends = models.ManyToManyField(User, related_name="friendship", blank=True)
-- date_joined = models.DateTimeField(auto_now_add=True)
-- **games = models.ManyToManyField(Game)**
+class User(AbstractUser): *from users/models.py
+- name = models.CharField(_("Name of User"), blank=True, max_length=255)
+- first_name = None  # type: ignore
+- last_name = None  # type: ignore
+- email = models.EmailField(_("email address"), unique=True)
+- etc.
