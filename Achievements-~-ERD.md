@@ -18,4 +18,4 @@
 **Relationships**
 - A user has N achievements (1-to-many)
 - A game has N achievements (1-to-many)
-- A user has played N games (1-to-many)
+- A user N has played M games (many-to-many)
