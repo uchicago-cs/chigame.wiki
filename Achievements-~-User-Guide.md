@@ -35,7 +35,7 @@ These rarity levels are reflected in the achievement icons.
 
 
 ### Progress
-Some achievements require users to complete more than one task. 
+Some achievements require users to complete more than one task, and the user's progress will be reflected in the achievement. 
 ### Spoilers
 Sometimes an achievement is marked as a spoiler, in which case the achievement will remain hidden until the user earns it.
 ### Completion statistics
