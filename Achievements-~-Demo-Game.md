@@ -12,8 +12,8 @@
 ## Introduction
 The demo game was created for the 2025 final demo. Since many of the features we implemented were on the back-end, we wanted a user-facing way to showcase those features. The demo game's conceit is simple: users click the various buttons and can receive the following achievements:
 
-* **Clicked a Button**
-* **Clicked a Button 5 Times**
+* **Clicked a button**
+* **Clicked a button 5 times**
 
 ![chigame demo game](https://github.com/user-attachments/assets/09009c92-986d-4d57-a7aa-5f12add5d122)
 _What the demo game page might look like._
