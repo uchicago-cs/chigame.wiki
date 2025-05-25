@@ -43,7 +43,7 @@
 
 * Interactive Fiction
   * [User Stories](./Interactive-Fiction-~-User-Stories)
-  * [Uploading Twine File Documentation](./Interactive Fiction-~-Uploading Twine File Documentation)
+  * [Uploading Twine File Documentation](./Interactive-Fiction-~-Uploading-Twine-File-Documentation)
 
 * Knowledge Base
   * [User Stories](./Knowledge-Base-~-User-Stories)
