@@ -45,7 +45,7 @@ class UserAchievement(models.Model):
 - **achievement = models.ForeignKey(Achievement, on_delete = models.CASCADE)**
 - pinned = models.BooleanField()
 - date_earned = models.DateTimeField()
-- last_updated = models.DateTimeField(auto_now=True)
+- last_updated = models.DateTimeField(null=True, blank=True)
 - progress = models.FloatField(null=True, blank=True, default=1)
 
 - class Meta:
