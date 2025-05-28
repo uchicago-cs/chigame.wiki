@@ -239,13 +239,13 @@ A better fix might be to apply filtering dynamically on the frontend—so when m
 
 Throughout this report, we've highlighted several smaller fixes, but here are the **most important ones**—along with why they matter. Where relevant, we've linked backlog issues for reference.  
 
-### Adding Scroll-Based Chat Pagination** ([Issue #589](https://github.com/uchicago-cs/chigame/issues/589))
+#### Adding Scroll-Based Chat Pagination** ([Issue #589](https://github.com/uchicago-cs/chigame/issues/589))
 
 One of the biggest performance boosters for a chat app is pagination. A scroll-based approach would be ideal, as it allows users to load messages dynamically rather than all at once.  
 
 Since we're using Django templating (rather than a JS state management library such as Vue or React), implementing client-side pagination may be trickier—but it's definitely possible. This would **significantly** improve performance, especially for chats with 500+ messages (which can happen faster than expected, particularly in group chats).  
 
-### Migrating to Vue JS
+#### Migrating to Vue JS
 
 During development, we noticed that the Frontend team had started integrating Vue JS into the project. Vue offers client-side JavaScript with extended functionality, making it a much better fit for features like:
 
