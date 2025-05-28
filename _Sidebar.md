@@ -33,6 +33,9 @@
   * [Entity Relationship Diagram (ERD)](./Forums-~-Entity-Relationship-Diagram-(ERD))
   * [User Stories](./Forums-~-User-Stories)
 
+* ChiGame Frontend
+  *[Final Report 2025 - ChiGame Frontend](./ChiGame Frontend-~-Final-Report-2025)
+
 * Games
   * [User Stories](./Games-~-User-Stories)
   * [BoardGameGeek API Documentation](./Games-~-BoardGameGeek-(BGG)-API)
