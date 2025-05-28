@@ -10,6 +10,20 @@ We built the live chat feature using Django `channels`, opting for WebSockets in
 
 This feature stands out from the rest of the Chigame app, so we've put together dedicated external documentation for the finer details. The info present in this final report gives more of a high-level overview, we recommend checking out the existing documentation if any further clarification is needed.
 
+### Features
+
+Since LiveChat was a new feature, we kept things relatively simple and didn’t manage to polish every detail, but here’s what we did add:
+
+- Core live chat functionality—joining a channel, seeing messages, sending messages, etc.
+- Dedicated pages for individual live chats and an overview of all chats.
+- Message search to quickly find past conversations.
+- Replying & quoting similar to how other platforms handle message referencing.
+- Message deletion so users can remove their own messages.
+- Togglable profanity filtering for cleaner conversations.
+- Context menu (right-click on a message) for some of the options described above.
+
+Each of these ties into models, `consumers.py`, their own files, or dedicated views, all of which are covered in more depth throughout the rest of this report.
+
 ### Models
 
 The basic live chat feature and functionality relies on the following models:
