@@ -237,3 +237,42 @@ A better fix might be to apply filtering dynamically on the frontend—so when m
 
 ## Next Steps
 
+Throughout this report, we've highlighted several smaller fixes, but here are the **most important ones**—along with why they matter. Where relevant, we've linked backlog issues for reference.  
+
+### Adding Scroll-Based Chat Pagination** ([Issue #589](https://github.com/uchicago-cs/chigame/issues/589))
+
+One of the biggest performance boosters for a chat app is pagination. A scroll-based approach would be ideal, as it allows users to load messages dynamically rather than all at once.  
+
+Since we're using Django templating (rather than a JS state management library such as Vue or React), implementing client-side pagination may be trickier—but it's definitely possible. This would **significantly** improve performance, especially for chats with 500+ messages (which can happen faster than expected, particularly in group chats).  
+
+### Migrating to Vue JS
+
+During development, we noticed that the Frontend team had started integrating Vue JS into the project. Vue offers client-side JavaScript with extended functionality, making it a much better fit for features like:
+
+- Loading messages efficiently
+- Infinite scroll
+- Handling animations & context menus
+
+Migrating to Vue would also allow us to **leverage more libraries**, making future development smoother.  
+
+#### Fixing Message Deletion
+
+As mentioned earlier, deleting messages doesn’t live broadcast, it’s currently client-side only. If a user deletes a message, others won’t see it removed until they refresh the page.  
+
+This is not how message deletion should work. A proper fix would ensure that deletions are instantly reflected across all clients.  
+
+#### Popup Chat on Main Pages
+
+Originally, we envisioned LiveChat as an overlay, similar to Roblox’s chat system, allowing users to chat from non-game pages.  
+
+We did some frontend work to prototype a retractable/expandable chat, but we haven’t yet:  
+- Overlaid it onto other pages  
+- Added personal friend/message lists  
+
+A potential solution would be to query a list of chats the user is in and display them in the popup. This would be a great addition to the platform.  
+
+#### 5. Better Safety Features
+
+Right now, features like muting/blocking users are not fully implemented, and reporting users hasn’t been added at all.  
+
+As the game scales, user safety will become increasingly important. A centralized system for managing these issues would be a huge improvement.  
