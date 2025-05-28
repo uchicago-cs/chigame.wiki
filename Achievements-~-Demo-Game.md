@@ -32,7 +32,7 @@ All of the buttons are linked to a form, and once a click is registered, a scrip
 
 ## Features
 ### Two tiers of achievements
-The second achievement available in the demo game is awarded when five clicks are registered. The number of clicks are kept in a counter in the Javascript code. Unfortunately, this means that when the page is reloaded, the counter is reset to 0, which can make the number of clicks inaccurate. This second achievement is also not a true threshold achievement--see the description of [PR #1421](https://github.com/uchicago-cs/chigame/pull/1421) for more detail on this.
+The second achievement available in the demo game is awarded when five clicks are registered. The number of clicks are kept in a counter in the Javascript code. Unfortunately, this means that when the page is reloaded, the counter is reset to 0, which can make the number of clicks inaccurate. This second achievement is also not a true threshold achievement because the demo game developer didn't understand how threshold achievements worked... -- see the description of [PR #1421](https://github.com/uchicago-cs/chigame/pull/1421) for more detail on this.
 
 ### Popups
 
@@ -65,4 +65,3 @@ Another team has reported that this line has caused problems for their code, spe
 ### Future directions
 Tasks left unfinished, or future to-do list, if one wanted to expand on the demo game:
 * Write tests for the internal API (the developer of the demo game gave up on writing tests...)
-* Implement a proper threshold achievement (see [PR #1421](https://github.com/uchicago-cs/chigame/pull/1421) for more information)
