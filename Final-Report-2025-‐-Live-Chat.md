@@ -111,6 +111,23 @@ Currently, when a user deletes a message, it’s only removed from their fronten
 
 > In contrast to HTTP polling (which repeatedly asks the server for updates), WebSockets keep a connection open, so the server can push updates to the client as they happen. This is good for chat apps, where users expect messages to appear without delay. [(Django Channels Quickstart)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
+### Consumers.py
+
+> `consumers.py` implements real-time WebSocket communication using Django Channels (`channels` library). The class, `ChatConsumer` enables bidirectional, persistent connections between users in a chat room. [(Consumers.py Explained)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Consumers.py-Explained)
+
+This file is essential for WebSocket functionality. You can find more details in this guide: [Consumers.py Explained](https://github.com/uchicago-cs/chigame/wiki/Final-Report-2025-%E2%80%90-Live-Chat/_edit), which covers its purpose and features.  
+
+#### Quick Overview  
+
+`consumers.py` handles key operations like:
+
+- **Connecting** to a channel  
+- **Disconnecting** from a channel  
+- **Receiving** messages  
+- **Sending** messages  
+
+It also uses **decorators** for async database functions, allowing us to perform actions when sending and receiving messages efficiently.  
+
 ## Next Steps
 
 <Write the Next Steps section here>
