@@ -32,37 +32,39 @@ The basic live chat feature and functionality relies on the following models:
 - `user` (Foreign Key to User)
 - `live_chat` (Foreign Key to LiveChat)
 
-Each LiveChat has many messaages, and many users can belong to many live chats. We implement this to create a robust way of being able to add users and remove them from a live chat, also meaning that the size of a live chat is dynamic (supporting group chats out of the box). A feature we did not yet add was group chat creation, although, our models will support this.
+Each LiveChat handles multiple messages, and users can belong to multiple chats. We designed this to make adding and removing users seamless, ensuring that LiveChats remain dynamic, naturally supporting group chats from the start.
 
-Other than that, the rest of this is standard, though you may notice `reply_to` - this model is self-referential - allowing single replies to be made. This is part of the message repliyng feature we implemented, akin to 'quoting' a message on other platforms (something that you can achieve on Github in github comments by adding the `>` char and writing the user's message after). This is not necessarily ideal or bad, so in the future this could certainly improved by adding threads. We believe the model would need to be changed for this, perhaps into having `LiveChatThread` as a seperate model.
+One feature we haven't implemented yet is group chat creation, though our existing models are built to support it.
 
-The rest of the models we added were these:
+Aside from that, everything else follows standard functionality. You might notice the `reply_to` field, making the model 'self-referential', allowing for single-message replies. This is part of our message replying feature, similar to "quoting" a message on other platforms (like how GitHub comments let you quote someone by adding `>` before their message before yours).
+
+While this approach works, it's not necessarily the best or worst. In the future, we could improve it by introducing threads, likely requiring a model update—perhaps adding a `LiveChatThread` as a separate model.
+
+The rest of the (not crucial) models we added were as follows:
 
 `LiveChatMessageReaction`
-id (Autoincrementing Primary Key)
-user (Foreign Key to User)
-message (Foreign Key to LiveChatMessage)
-content (validated Char, max=10)
+- `id` (Autoincrementing Primary Key)
+- `user` (Foreign Key to User)
+- `message` (Foreign Key to LiveChatMessage)
+- `content` (validated Char, max=10)
 
 `LiveChatPollOption`
-id (Autoincrementing Primary Key)
-content (String)
+- `id` (Autoincrementing Primary Key)
+- `content` (String)
 
 `LiveChatPoll`
-id (Autoincrementing Primary Key)
-live_chat (Foreign Key to LiveChat)
-question (String)
-options (ManyToManyField to LiveChatPollOption)
-created_at (DateTimeField)
-updated_at (DateTimeField)
+- `id` (Autoincrementing Primary Key)
+- `live_chat` (Foreign Key to LiveChat)
+- `question` (String)
+- `options` (ManyToManyField to LiveChatPollOption)
+- `created_at` (DateTimeField)
+- `updated_at` (DateTimeField)
 
 `LiveChatPollVote`
-id (Autoincrementing Primary Key)
-poll (Foreign Key to LiveChatPoll)
-option (Foreign Key to LiveChatPollOption)
-user (Foreign Key to User)
-
-
+- `id` (Autoincrementing Primary Key)
+- `poll` (Foreign Key to LiveChatPoll)
+- `option` (Foreign Key to LiveChatPollOption)
+- `user` (Foreign Key to User)
 
 ## Next Steps
 
