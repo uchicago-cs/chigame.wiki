@@ -33,7 +33,7 @@
   * [User Stories](./Forums-~-User-Stories)
 
 * ChiGame Frontend
-  * [Final Report 2025 - ChiGame Frontend](./Final Report 2025 - ChiGame Frontend)
+  * [Final Report 2025 - ChiGame Frontend](./Final~Report~2025~-~ChiGame~Frontend)
 
 * Games
   * [User Stories](./Games-~-User-Stories)
