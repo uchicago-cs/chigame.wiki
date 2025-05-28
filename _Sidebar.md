@@ -22,6 +22,8 @@
   * [ERD](./Adding-Games-II-~-ERD)
   * [Rules for "Words"](./Adding-Games-II-~-"Words"-Rules)
   * [Versus Mode Rules](./Adding-Games-II-~-Versus-Mode-Rules)
+  * [Final Report 2025 - Adding Games II(./Adding-Games-II-~-Final-Report-2025)
+
 
 * API
   * [User Stories](./API-~-User-Stories)
