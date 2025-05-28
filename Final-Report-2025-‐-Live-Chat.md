@@ -126,7 +126,29 @@ This file is essential for WebSocket functionality. You can find more details in
 - **Receiving** messages  
 - **Sending** messages  
 
-It also uses **decorators** for async database functions, allowing us to perform actions when sending and receiving messages efficiently.  
+It also uses **decorators** for async database functions, allowing us to perform actions when sending and receiving messages efficiently.
+
+### Templates
+
+Below is the file structure of the `templates/chat` directory:
+
+```
+chat
+| components
+  | _context_menu.html
+  | _header.html
+  | _input.html
+  | _messages.html
+  | _script.html
+| index.html
+| live-chat-list.html
+``` 
+
+This outlines the pages we added, with `components` serving as a folder to organize the code for the chat page.
+
+We introduced:  
+- A **chat page** for real-time conversations.  
+- A **live chat list** that includes a **search** feature for easy navigation.  
 
 ## Next Steps
 
