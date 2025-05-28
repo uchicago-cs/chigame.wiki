@@ -23,7 +23,6 @@
   * [Rules for "Words"](./Adding-Games-II-~-"Words"-Rules)
   * [Versus Mode Rules](./Adding-Games-II-~-Versus-Mode-Rules)
 
-
 * API
   * [User Stories](./API-~-User-Stories)
   * [JWT Documentation](./API-~-JWT-Documentation)
@@ -34,7 +33,7 @@
   * [User Stories](./Forums-~-User-Stories)
 
 * ChiGame Frontend
-  *[Final Report 2025 - ChiGame Frontend](./ChiGame Frontend-~-Final-Report-2025)
+  * 
 
 * Games
   * [User Stories](./Games-~-User-Stories)
