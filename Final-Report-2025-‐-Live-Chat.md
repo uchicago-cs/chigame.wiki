@@ -271,7 +271,7 @@ We did some frontend work to prototype a retractable/expandable chat, but we hav
 
 A potential solution would be to query a list of chats the user is in and display them in the popup. This would be a great addition to the platform.  
 
-#### 5. Better Safety Features
+#### Better Safety Features
 
 Right now, features like muting/blocking users are not fully implemented, and reporting users hasn’t been added at all.  
 
