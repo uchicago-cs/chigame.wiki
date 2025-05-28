@@ -122,7 +122,11 @@ Currently, when a user deletes a message, it’s only removed from their fronten
 
 > `consumers.py` implements real-time WebSocket communication using Django Channels (`channels` library). The class, `ChatConsumer` enables bidirectional, persistent connections between users in a chat room. [(Consumers.py Explained)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Consumers.py-Explained)
 
-This file is essential for WebSocket functionality. You can find more details in this guide: [Consumers.py Explained](https://github.com/uchicago-cs/chigame/wiki/Final-Report-2025-%E2%80%90-Live-Chat/_edit), which covers its purpose and features.  
+This file is essential for WebSocket functionality. You can find more details in this guide: [Consumers.py Explained](https://github.com/uchicago-cs/chigame/wiki/Final-Report-2025-%E2%80%90-Live-Chat/_edit), which covers its purpose and features.
+
+Additionally, it's important to clarify that the `id` of the `LiveChat` model serves as the **unique WebSocket channel identifier* (this is the ID we connect to when establishing a WebSocket connection).  
+
+This means that each live chat instance has its own dedicated WebSocket channel, allowing users within that chat to send and receive messages in real time. By using the `id` as the channel identifier, we ensure that messages are properly routed to the correct chat session without interference from other chats.  
 
 #### Quick Overview  
 
@@ -134,6 +138,18 @@ This file is essential for WebSocket functionality. You can find more details in
 - **Sending** messages  
 
 It also uses **decorators** for async database functions, allowing us to perform actions when sending and receiving messages efficiently.
+
+#### Extending `consumers.py`
+
+As functionality for the live chat feature is expanded (for example, with the introduction of channel side message introduction), `consumers.py` will inevitably need to be extended with additional functionality.
+
+For a deeper dive, please check out [Consumers.py Explained](https://github.com/uchicago-cs/chigame/wiki/Final-Report-2025-%E2%80%90-Live-Chat/_edit). We **highly recommend** that you or your future team read this before making any changes. Since `consumers.py` is a **single file**, we can into quite a few merge conflicts during development. In the future, it might also be helpful to better organize functions, perhaps by adding comments to separate sections (as many methods serve specific purposes such as receiving, sending, etc.).
+
+#### Async Database Operations
+
+We also strongly recommend using `@database_async_to_async` when creating functions that add an extra database layer on top of channel functionality. This ensures that operations remain asynchronous, preventing lag or delays when sending and receiving messages.
+
+With this approach, users can instantly send and receive messages in channels, while the database updates happen lazily in the background. Maintaining this principle throughout the live chat feature development will ensure that we keep the chatting experience smooth and responsive (part of the reason why we migrated away from polling anyway).
 
 ### Templates
 
