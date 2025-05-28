@@ -84,7 +84,32 @@ The models for these features are pretty straightforward, but just to clarify—
 
 That said, all the models are in place, so with some API routes and frontend work, this could be resolved fairly quickly. It’s definitely an interesting feature to explore! However, it’s worth noting that polls aren’t strictly a chat feature—they could eventually be moved to the **`user` app** of Chigame.  
 
-For the latest details on models, check out [Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Hopefully, future teams working on Chigame will keep these pages updated!  
+For the latest details on models, check out [Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Hopefully, future teams working on Chigame will keep these pages updated!
+
+### Dependencies
+
+The two dependencies required for implementing the live chat feature are `channels` and `daphne`. Both have already been added to `requirements/base.txt`, so unless Django updates these libraries in the future, no changes should be needed for live chat to function properly.
+
+#### So, what is Django channels?
+
+> Django Channels extends the built-in Django abilities to handle not only HTTP but also protocols that require long-running connections, such as WebSockets, chatbots, IoT, and more. This makes it suitable for building real-time features like chat, notifications, or collaborative tools. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+
+> Unlike traditional Django (which uses WSGI and synchronous HTTP requests), Django Channels enables long-lived, bidirectional connections between client and server using ASGI (Asynchronous Server Gateway Interface). [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+
+This allows live chat to send and receive messages in real time without polling! A key part of this infrastructure is `consumers.py`, where we handle async database actions to ensure that changes made in the channel are also reflected in the database.
+
+The only thing we use WebSockets for is connecting to channels and sending messages—all other functionality is managed through additional frontend and backend layers.
+Something that has been mentioned a few times but not clarified are web sockets
+
+#### Message Deletion
+
+Currently, when a user deletes a message, it’s only removed from their frontend view. A request is then sent to the server to delete it from the database. However, this should be improved in the future to ensure messages are instantly removed for all users. A better approach would be to delete messages via the channel first, then update the database—ensuring that deleted messages are securely hidden.
+
+#### What are WebSockets?
+
+> WebSockets are a communication protocol that provides full-duplex (two-way) communication over a single TCP connection. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+
+> In contrast to HTTP polling (which repeatedly asks the server for updates), WebSockets keep a connection open, so the server can push updates to the client as they happen. This is good for chat apps, where users expect messages to appear without delay. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
 ## Next Steps
 
