@@ -92,7 +92,7 @@ For the latest details on models, check out [Tables](https://github.com/uchicago
 
 The two dependencies required for implementing the live chat feature are `channels` and `daphne`. Both have already been added to `requirements/base.txt`, so unless Django updates these libraries in the future, no changes should be needed for live chat to function properly.
 
-```python
+```txt
 channels==4.0.0  # https://github.com/django/channels
 daphne==4.0.0 # https://github.com/django/daphne
 ```
