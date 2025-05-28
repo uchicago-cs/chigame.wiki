@@ -173,6 +173,67 @@ We introduced:
 - A **chat page** for real-time conversations.  
 - A **live chat list** that includes a **search** feature for easy navigation.
 
+### Views
+
+We didnt actually have a lot of views to add for the app, we ceratinly expect this to grow as more functionaltiy is to be added to the function (like adding the ability to post or create chats, add users, mute and block, etc. (things we will go over in the "Next Steps" section).
+
+`def chat(request, chat_id): ...`
+
+First one is chat, relatively self explanatory, this is the chat page - we also add a check to see if the user was authenticated
+
+`def live_chat_list(request): ...`
+
+List of chats is also pretty straight forward
+
+`def delete_message(request, message_id): ...`
+
+```
+@csrf_exempt
+@require_POST
+def react_to_message(request, message_id): ...
+```
+
+### Explaining `utils.py`
+
+This is a section that is not that well documented in the project, and it could certainly benefit from being better documented. Utils, at the moment, only includes profanity filtering. We have created this fiele so that any sort of - miscellaneous functionality can be added in here, so this section of the report will be dedicated simply to cofvering profanity.
+
+If you wish to extend this file, i'd perhaps recommend separating utils into a seperate directory iwthin the `chat` app, and calling each python file within its own util, such as taking what is `utils.py` now and moving it to `utils/profanity.py`.
+
+### Profanity Filtering
+
+To enhance both safety and user experience, we introduced profanity filtering. Users can toggle this feature in their settings, allowing them to enable or disable profanity filtering at a high level. We also worked on per-chat profanity filtering, though it’s not as polished as it could be and may not function perfectly.
+
+### How Profanity Filtering Works
+
+We handle profanity filtering using regex. Initially, the list of profane words was hardcoded, but we later moved them to a text file: `PROFANITY.txt` within the `chat` app directory. This file contains comma-separated values, making it easy to update. In hindsight, a `.csv` file might have been a better choice for clarity, but since all current functionality is built around the TXT file, switching formats would be a future improvement.
+
+#### Implementation in `utils.py`
+
+The `utils.py` file includes the profanity filter class:
+
+```
+class ProfanityFilter:
+    """
+    A simple class that allows for filtering of profanity and censoring of messages.
+    """
+```
+
+Beyond initialization, this class contains two key methods:
+
+- `censor_message` – Filters profanity from messages.
+- `contains_profanity` – Checks if a message contains profanity
+
+#### Integration with `consumers.py`
+
+These methods are integrated into `consumers.py`, ensuring that messages are filtered before they are received. This means that the clean version of a message is stored in the database, while the displayed version is censored if the user has profanity filtering enabled.
+
+#### A Key Flaw & Future Improvement
+
+One major issue is that censored messages may still be loaded uncensored from the database, since filtering currently happens at the channel level rather than the database level.
+
+A possible solution would be to apply censorship before storing messages, ensuring profanity is consistently filtered across all layers. However, this approach would remove the ability to toggle profanity filtering, which is an important feature for user customization.
+
+A better fix might be to apply filtering dynamically on the frontend—so when messages are loaded, they are checked against the profanity filter and updated accordingly. This way, users who have profanity filtering enabled will see censored messages, while those who don’t will see the original text.
 ## Next Steps
 
 <Write the Next Steps section here>
