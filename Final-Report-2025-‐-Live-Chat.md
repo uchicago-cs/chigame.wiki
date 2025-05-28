@@ -92,9 +92,9 @@ The two dependencies required for implementing the live chat feature are `channe
 
 #### So, what is Django channels?
 
-> Django Channels extends the built-in Django abilities to handle not only HTTP but also protocols that require long-running connections, such as WebSockets, chatbots, IoT, and more. This makes it suitable for building real-time features like chat, notifications, or collaborative tools. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+> Django Channels extends the built-in Django abilities to handle not only HTTP but also protocols that require long-running connections, such as WebSockets, chatbots, IoT, and more. This makes it suitable for building real-time features like chat, notifications, or collaborative tools. [(Django Channels Quickstart)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
-> Unlike traditional Django (which uses WSGI and synchronous HTTP requests), Django Channels enables long-lived, bidirectional connections between client and server using ASGI (Asynchronous Server Gateway Interface). [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+> Unlike traditional Django (which uses WSGI and synchronous HTTP requests), Django Channels enables long-lived, bidirectional connections between client and server using ASGI (Asynchronous Server Gateway Interface). [(Django Channels Quickstart)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
 This allows live chat to send and receive messages in real time without polling! A key part of this infrastructure is `consumers.py`, where we handle async database actions to ensure that changes made in the channel are also reflected in the database.
 
@@ -107,9 +107,9 @@ Currently, when a user deletes a message, it’s only removed from their fronten
 
 #### What are WebSockets?
 
-> WebSockets are a communication protocol that provides full-duplex (two-way) communication over a single TCP connection. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+> WebSockets are a communication protocol that provides full-duplex (two-way) communication over a single TCP connection. [(Django Channels Quickstart)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
-> In contrast to HTTP polling (which repeatedly asks the server for updates), WebSockets keep a connection open, so the server can push updates to the client as they happen. This is good for chat apps, where users expect messages to appear without delay. [Django Channels Quickstart](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
+> In contrast to HTTP polling (which repeatedly asks the server for updates), WebSockets keep a connection open, so the server can push updates to the client as they happen. This is good for chat apps, where users expect messages to appear without delay. [(Django Channels Quickstart)](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Django-Channels-Quickstart)
 
 ## Next Steps
 
