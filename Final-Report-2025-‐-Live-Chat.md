@@ -84,7 +84,7 @@ The models for these features are pretty straightforward, but just to clarify—
 
 That said, all the models are in place, so with some API routes and frontend work, this could be resolved fairly quickly. It’s definitely an interesting feature to explore! However, it’s worth noting that polls aren’t strictly a chat feature—they could eventually be moved to the **`user` app** of Chigame.  
 
-For the latest details on models, check out [Live Chat - Chat App Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Hopefully, future teams working on Chigame will keep these pages updated!  
+For the latest details on models, check out [Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Hopefully, future teams working on Chigame will keep these pages updated!  
 
 ## Next Steps
 
