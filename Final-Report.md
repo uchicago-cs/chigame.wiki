@@ -11,7 +11,7 @@ Overall, we believe the design achieves a nice trade-off between complexity and 
 
 Next Steps
 
-	As we implemented The Words Game, we envisioned a few more features that would enhance the user experience. The features are as follows: 
+As we implemented The Words Game, we envisioned a few more features that would enhance the user experience. The features are as follows: 
 
 1. Currently we have a Versus Mode, where two users can race to guess a word. It’d be interesting to expand this into more than just two players. Either a group race or a tournament system where players can compete in brackets and spectate each other. We envisioned that this feature would require some sort of player lobby with an interface that easily lets users challenge others within a large group. 
 
