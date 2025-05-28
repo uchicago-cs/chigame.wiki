@@ -33,6 +33,8 @@ The basic live chat feature and functionality relies on the following models:
 - `name` (String)
 - `users` (ManyToManyField to User)
 
+One key detail to note is that we use the `id` as the unique **channel ID** for the Django `channels` library. This is explained in more depth later in the report.  
+
 `LiveChatMessage`
 - `id` (Autoincrementing Primary Key)
 - `live_chat` (Foreign Key to LiveChat)
@@ -84,11 +86,16 @@ The models for these features are pretty straightforward, but just to clarify—
 
 That said, all the models are in place, so with some API routes and frontend work, this could be resolved fairly quickly. It’s definitely an interesting feature to explore! However, it’s worth noting that polls aren’t strictly a chat feature—they could eventually be moved to the **`user` app** of Chigame.  
 
-For the latest details on models, check out [Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Hopefully, future teams working on Chigame will keep these pages updated!
+For the latest details on models, check out [Tables](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-Tables). If you have any questions about model relationships, refer to the [ERD](https://github.com/uchicago-cs/chigame/wiki/Live-Chat-~-Chat-App-ERD). Our hope is that future teams working on Chigame will keep these pages updated!
 
 ### Dependencies
 
 The two dependencies required for implementing the live chat feature are `channels` and `daphne`. Both have already been added to `requirements/base.txt`, so unless Django updates these libraries in the future, no changes should be needed for live chat to function properly.
+
+```python
+channels==4.0.0  # https://github.com/django/channels
+daphne==4.0.0 # https://github.com/django/daphne
+```
 
 #### So, what is Django channels?
 
@@ -148,7 +155,7 @@ This outlines the pages we added, with `components` serving as a folder to organ
 
 We introduced:  
 - A **chat page** for real-time conversations.  
-- A **live chat list** that includes a **search** feature for easy navigation.  
+- A **live chat list** that includes a **search** feature for easy navigation.
 
 ## Next Steps
 
