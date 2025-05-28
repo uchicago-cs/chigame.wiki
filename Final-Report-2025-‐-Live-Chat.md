@@ -234,6 +234,6 @@ One major issue is that censored messages may still be loaded uncensored from th
 A possible solution would be to apply censorship before storing messages, ensuring profanity is consistently filtered across all layers. However, this approach would remove the ability to toggle profanity filtering, which is an important feature for user customization.
 
 A better fix might be to apply filtering dynamically on the frontend—so when messages are loaded, they are checked against the profanity filter and updated accordingly. This way, users who have profanity filtering enabled will see censored messages, while those who don’t will see the original text.
+
 ## Next Steps
 
-<Write the Next Steps section here>
