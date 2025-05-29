@@ -35,13 +35,15 @@ Our implementation:
       - A play again prompt
         - Clicking yes will reset the game
         - Clicking no will display a spinning piece and a prompt relevant to the winning player 
-  - We have also implemented a simpler version on the Chigame server (in src/chigame/static/checkers-prototype)
-      - This version allows for two users to play with each other.
-        - It locks users out of moving pieces during their opponent's turn.
-        - Each user's pov places their pieces at the button of the screen.
-        - The board is updated in real time, using POST and GET requests.
-        - Only logged in players who are associated with a given checkers game can access that game. If an anonymous user tries to access a checkers game, they are directed to log in. If a user who isn't a player in a checkers game tries to access that game, they cannot view or interact with the board.
-        - This version also has a subset of the features from sandbox, such as colorblind mode and coordinates display, but many of these QOL features haven't been implemented yet.
+
+Chigame implementation (in src/chigame/static/checkers-prototype)
+Please note that the Chigame implementation currently has a conflict with the dev branch due to the addition of line 348 in `src/config/settings/base.py` that reads `"rest_framework.authentication.SessionAuthentication"`. This is an addition from the Achievements team which was required for their game demo. After communicating with them, it may be possible to remove this line entirely as their demo was just to show off their achievements’ functionality and will not necessarily be part of the actual Chigame achievement. If this line is not commented out or deleted, this will prevent the user from sending POST requests to update the state of the board. 
+
+Currently in the Chigame implementation, loading a checkers fixture will allow two different players to access the same board. These players and boards are all part of the `Checkers` and `CheckersTurn` models within the `src/chigame/games` folder, and using a specific URL `games/checkers/<game_id>` (in the `checkers-fixture.json` case `game_id` is 1) players can access the game. For the players to view the game, we implemented within `views.py`, `checkers_game_view`, which will ensure that only players associated with the game can access the board and return data regarding the state of the game. This view calls the `games/template/games/games_checkers.html` which additionally calls a css and javascript file from `games/static/checkers-prototype`. The main code for the game resides within the javascript’s `game.js` file. 
+
+With this whenever the user enters the URL, a checkers board will appear using a GET request within the `views.py`, `checkers_game_get_board_state`, that is called from the `url.py` via the `game.js`, `update` function. This board `state` uses the `CheckersBoard` model to acquire a 2D array of the state of the board. This board will also be mirrored for player 2 such that the player’s pieces will always be at the bottom. Clicking on a piece will highlight the piece and highlight tiles which the piece can move to. The `current_turn_player` in the CheckersBoard model will also be retrieved to lock movement for the next player and only allow the current player to move. Moving a piece will then call the `movePiece` function in the `game.js` which then calls the `checkers_game_update_board_state` from the `views.py` which sends a POST request to update the `state` of the board and the `current_turn_player` in the `CheckersBoard` model. These POST and GET requests ensure that the board is updated in real time. 
+
+Features from the sandbox implementation that have been added to the Chigame implementation include the colorblind mode, coordinates, and a win message once a player’s piece is all captured. The offer draw, forfeit, scaling the board, turn indicator, play again buttons, move animation, sound effects, king promotion, and double capture are features that have yet to be transferred over to the Chigame implementation.
 
 ## Next Steps
 
