@@ -68,6 +68,7 @@ Features from the sandbox implementation that have been added to the Chigame imp
    - Allow the bot to take over for a player midway through a turn.
    - Animate the movement of a promoted piece’s crown after a capturing jump.
    - Currently, the crown logo does not appear above the piece.
+   - Fix previous move highlight.
  - Integrate checkers with more Chigame features:
    - Achievements
    - Tournaments
