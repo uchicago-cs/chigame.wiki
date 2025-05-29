@@ -13,7 +13,7 @@ Chigame Dependencies:
  - Our non-sandbox version of checkers relies on Chigame’s user functionality. In order to play in a game of checkers, you must be logged into the chigame website as a user associated with the game.
 
 
-### **Our implementation**
+### **Our implementations**
 There are currently two implementations of the checkers game: one within the `src/chigame` folder which includes real-time multiplayer and will be referred to as the Chigame implementation, and another within the `src/sandbox` folder which is where all features are initially implemented before being merged into the main Chigame. This version will be referred to as the sandbox implementation. <br> 
 
 Checkers is, at its core, an 8x8 grid of rectangles with circles on top. The rectangles represent the checkers board and the circles represent the checkers pieces. 
