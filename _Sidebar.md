@@ -80,4 +80,5 @@
 * Users & Friending
   * [User Stories](./Users-&-Friending-~-User-Stories)
   * [Notification Model Documentation](./Users-&-Friending-~-Notification-Model-Documentation)
+  * [Final Report 2025 - Users & Friending](./Final-Report-2025-‐-Users-&-Friending)
 
