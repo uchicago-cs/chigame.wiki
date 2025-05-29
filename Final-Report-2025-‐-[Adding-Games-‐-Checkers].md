@@ -13,9 +13,11 @@ Chigame Dependencies:
  - Our non-sandbox version of checkers relies on Chigame’s user functionality. In order to play in a game of checkers, you must be logged into the chigame website as a user associated with the game.
 
 
-Our implementation:
- - Checkers is, at its core, an 8x8 grid of rectangles with circles on top. The rectangles represent the checkers board and the circles represent the checkers pieces. Promoted pieces have an SVG image of a crown drawn on top. 
- - We have implemented most of the basic checkers rules, including: promotions, multi jumps, capturing, winning, losing, forfeiting, and drawing
+### **Our implementation**
+There are currently two implementations of the checkers game: one within the `src/chigame` folder which includes real-time multiplayer and will be referred to as the Chigame implementation, and another within the `src/sandbox` folder which is where all features are initially implemented before being merged into the main Chigame. This version will be referred to as the sandbox implementation. <br> Checkers is, at its core, an 8x8 grid of rectangles with circles on top. The rectangles represent the checkers board and the circles represent the checkers pieces. 
+
+### **Sandbox implementation**
+- Promoted pieces have an SVG image of a crown drawn on top. We have implemented most of the basic checkers rules, including king promotions, multi capture, capturing, winning, losing, forfeiting, and drawing.
  - In addition to basic checkers functionality, we added some quality of life features in a navbar, settings menu, and informational overlays. These features could likely be extended to games other than checkers, too.
     - The navbar contains:
       - A forfeit button, allowing a player to surrender
@@ -37,7 +39,7 @@ Our implementation:
         - Clicking no will display a spinning piece and a prompt relevant to the winning player 
 
 ### **Chigame implementation** (in src/chigame/static/checkers-prototype) <br>
-**IMPORTANT:** Please note that the Chigame implementation currently has a conflict with the dev branch due to the addition of line 348 in `src/config/settings/base.py` that reads `"rest_framework.authentication.SessionAuthentication"`. This is an addition from the Achievements team which was required for their game demo. After communicating with them, it may be possible to remove this line entirely as their demo was just to show off their achievements’ functionality and will not necessarily be part of the actual Chigame achievement. If this line is not commented out or deleted, this will prevent the user from sending POST requests to update the state of the board. 
+**IMPORTANT:** Please note that the Chigame implementation currently has a conflict with the dev branch due to the addition of line 348 in `src/config/settings/base.py` that reads `"rest_framework.authentication.SessionAuthentication"`. This is an addition from the Achievements team which was required for their game demo. After communicating with them, it may be possible to remove this line entirely as their demo was just to show off their achievements’ functionality and will not necessarily be part of the actual Chigame achievement. If this line is not commented out or deleted, this will prevent the user from sending POST requests to update the `state` of the board. 
 
 Currently in the Chigame implementation, loading a checkers fixture will allow two different players to access the same board. These players and boards are all part of the `Checkers` and `CheckersTurn` models within the `src/chigame/games` folder, and using a specific URL `games/checkers/<game_id>` (in the `checkers-fixture.json` case `game_id` is 1) players can access the game. For the players to view the game, we implemented within `views.py`, `checkers_game_view`, which will ensure that only players associated with the game can access the board and return data regarding the state of the game. This view calls the `games/template/games/games_checkers.html` which additionally calls a css and javascript file from `games/static/checkers-prototype`. The main code for the game resides within the javascript’s `game.js` file. 
 
