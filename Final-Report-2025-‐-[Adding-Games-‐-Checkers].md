@@ -52,15 +52,22 @@ Features from the sandbox implementation that have been added to the Chigame imp
 ## Next Steps
 
  - Finish the leftover issues on the scrum board.
+ - Clean up the codes.
  - Add features from the sandbox implementation to the real implementation.
  - Score wins and losses in the Chigame database.
  - Feature wishlist (also check out the checkers user stories on the wiki for more ideas!) :
-   - move history functionality.
+   - Pressing ‘h’ generates a random move hint. Improve the UI/UX of this feature and make it provide a better hint.
+   - Implement different game modes. For example, allow the users to change the time limit of a game or add increments. Right now, the game only supports (5+0).
+   - Make the pieces draggable in addition to being clickable.
+   - In the real implementation, show the players’ usernames and profile pictures instead of the generic player ‘red’ and ‘black.'
+   - Implement move history functionality by displaying a table on the side that shows all past moves. Users can navigate through the game by pressing the left and right arrow keys to view previous or next board states.
+   - Implement more and better sound effects to the game.
    - move highlighting for promoted pieces moving backwards.
    - functionality for the bots to move promoted pieces.
    - Force users to make capturing jumps if one is available.
    - Allow the bot to take over for a player midway through a turn.
    - Animate the movement of a promoted piece’s crown after a capturing jump.
+   - Currently, the crown logo does not appear above the piece.
  - Integrate checkers with more Chigame features:
    - Achievements
    - Tournaments
