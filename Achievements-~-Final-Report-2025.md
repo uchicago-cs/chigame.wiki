@@ -36,6 +36,8 @@ The pin system allows users to bookmark their favorite achievements for quick ac
 **Recent Achievement Tracking**
 The recent achievement tracking feature is a window on the user achievements page showcasing the most recent achievements that user has obtained. This window limits the results to only show the latest unlocks which can be set manually in the backend. Each achievement is fetched in the proper order, with the achievement obtained time being displayed (i.e. “2 months ago”).
 
+For each of these features, both backend and frontend, we wrote extensive unit and integration tests to ensure that our displays were working correctly and our logic was retrieving the right data to be displayed.
+
 ## Next Steps
 Future Features
 Achievement view button to redirect to the achievements page
