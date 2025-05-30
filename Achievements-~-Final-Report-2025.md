@@ -31,7 +31,17 @@ The backend handles user data and achievement tracking through Django views.
 
 ### **Models**
 
-We created two models for achievements: `Achievement` and `UserAchievement`. We also relied on the `User` (from the user team) and `Game` (from the game team) models.
+## **Achievement Models Overview**
+
+As part of our contributions to ChiGame, we implemented two primary models to support the achievement system: `Achievement` and `UserAchievement`. These models enable the tracking, customization, and display of player progress across different games.
+
+- **Achievement Model**:  
+  Represents an individual achievement that can be earned within a game. Each achievement is associated with a specific game and contains fields such as a name, description, rarity level (e.g., Common, Rare), spoiler flag, and an optional progress threshold. This model supports dynamic achievements and allows for flexible definitions of player milestones.
+
+- **UserAchievement Model**:  
+  Tracks a specific user's progress on a given achievement. This includes whether the achievement is pinned, the date it was earned, the last time it was updated, and current progress. It establishes a many-to-one relationship between users and achievements, allowing personalized tracking.
+
+These models rely on existing `User` and `Game` models provided by the user and game teams, respectively, allowing seamless integration with the broader ChiGame ecosystem. Our implementation supports features like filtering achievements by rarity, tracking earned status, and displaying per-user progress.
 
 ### `Achievement` Model
 
