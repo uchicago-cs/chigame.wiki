@@ -39,8 +39,21 @@ The recent achievement tracking feature is a window on the user achievements pag
 For each of these features, both backend and frontend, we wrote extensive unit and integration tests to ensure that our displays were working correctly and our logic was retrieving the right data to be displayed.
 
 ## Next Steps
-Future Features
-Achievement view button to redirect to the achievements page
-Real push notifications
-Be able to see friends' achievement pages 
-Display user profile images instead of initials
+The following are features we envision future teams implementing:
+
+Achievement view button to redirect to the achievements page. Currently, the achievements page is only accessible by manually typing the url for ChiGame with the "/achievements" tag. Having a button on the user profile page to redirect to this page would make the process much more streamlined.
+
+Real push notifications. Having push notifications for updates in achievements could provide users real time analysis for their progress in achievements and when it is updated.
+
+Display user profile images instead of initials: currently, the “profile images” only show users’ initials instead of actual images. 
+
+The following are follow up features that are currently issues in the GitHub ChiGame SCRUM board.
+
+More robust admin interface for testing: #1571
+
+Be able to see friends' achievement pages: #1583
+
+Disable pinning achievements for other users: #1570
+
+UI improvements to collapsing descriptions: #1563
+
