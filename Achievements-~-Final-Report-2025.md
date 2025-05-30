@@ -9,7 +9,7 @@ The frontend implementation was written in HTML, JavaScript, and CSS. It include
 
 To enhance user experience, the interface also features a tab system that allows users to switch between viewing all games and their pinned achievements. A recent achievements section displays the latest achievements earned by the user. Each achievement shown in the recents window shows the title alongside how recently earned the achievement was (i.e., "2 weeks ago" rather than the actual date). Interactive components such as a live search box enable real-time filtering of games and achievements, while pin buttons let users bookmark their favorite achievements. Expandable descriptions provide readability for longer texts, and animated progress bars give users a visual sense of their achievement completion.
 
-## Backend Logic
+## Backend Design
 
 The backend handles user data and achievement tracking through Django views.
 
