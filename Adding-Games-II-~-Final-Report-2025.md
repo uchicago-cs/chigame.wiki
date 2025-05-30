@@ -4,7 +4,7 @@
 
 **Feature**: Adding Games II
 
-Design and Implementation:
+## Design and Implementation:
 
 The Words Game module in ChiGame is our interpretation of a word-guessing game offering single-player and multiplayer options with a couple of different mode-options. Essentially, the game functions closely (and in the case of the standard mode exactly) to the idea of Wordle but has been created with additional features and personalizations to showcase some software-development fundamentals. Our biggest priorities were maintaining good user experience, real-time connectivity, and integration with the rest of the ChiGame platform.
 
@@ -22,7 +22,7 @@ The versus mode in the Words Game is implemented as a real-time multiplayer syst
 
 Overall, we believe the design achieves a nice trade-off between complexity and maintainability and provides foundations for future development.
 
-Next Steps:
+## Next Steps:
 
 As we implemented The Words Game, we envisioned a few more features that would enhance the user experience. The features are as follows: 
 
