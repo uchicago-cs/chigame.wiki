@@ -14,38 +14,38 @@ This notion highlights the three main user types that interact with the Knowledg
   3. **Moderator:** Knowledge Base moderators are designated by the site admin to **review** incoming guides and manage existing published guides.
 
 ####  Guide Format
-The first major step in our development process was deciding how to represent the guides as data. We envisioned a interface like [JupyterLab Widget's documentation](https://ipywidgets.readthedocs.io/en/latest/) which had a links, table of contents, and rich text. Therfore, we couldn't merely store guides as plaintext. We first considered implementing an existing Wiki library, but found they would introduce too much complexity for the functionality we desired. Instead, we decided to store our guides as Markdown (which can encode a wide range of styling) and manage the rendering and presentation ourselves. Notably, this is also the same format used on GitHub and many CMSC220 assignments.
+The first major step in our development process was deciding how to represent the guides as data. We envisioned an interface like [JupyterLab Widget's documentation](https://ipywidgets.readthedocs.io/en/latest/) that has links, a table of contents, and rich text. Therefore, we couldn't merely store guides as plaintext. We first considered implementing an existing Wiki library, but found that they would introduce too much complexity for the functionality we desired. Instead, we decided to store our guides as Markdown (which can encode a wide range of styling) and manage the rendering and presentation ourselves. Notably, this is also the same format used on GitHub and many CMSC220 assignments.
 
 #### Data Storage
 Since the Knowledge Base is part of the larger ChiGame Django app, we only had to add a few additional models to store our guides and the state of submitted guides. There are three key models in our implementation:
 
-  - `Guide`: Stores game guides with content, status, and metadata
-  - `ReviewFeedback`: Stores moderator's decisions regarding guides, for example whether they are accepted, rejected, or have changes requested (akin to a GitHub PR).
-  - `GeneralFeedback`: Stores feedback submitted by users on the functionality of the Knowledge Base (akin to a company's "suggestion box")
+  1. The `Guide` model stores game guides with content, status, and metadata.
+  1. The `ReviewFeedback` model stores moderators' decisions regarding guides, specifically whether they are accepted, rejected, or have changes requested (similar to feedback in a GitHub pull request).
+  1. The `GeneralFeedback` model stores feedback submitted by users on the functionality of the Knowledge Base (akin to a company's "suggestion box").
 
-We extended the existing `Game` model to include a `published_guide_id` field, to track which guide is published. We also added a `moderator` boolean field to the `User` model. We recommend that you use our fixture which includes fairly robust test data for the knowledge base. You can read the instructions for how to install the fixture locally and the contents of the fixture in `src/chigame/knowledge_base/fixtures/README.md`.
+We extended the existing `Game` model to include a `published_guide_id` field to track which guide is published. We also added a `moderator` boolean field to the `User` model. We recommend that you use our fixture, which includes fairly robust test data for the Knowledge Base. You can read the instructions for how to install the fixture locally and the contents of the fixture in `src/chigame/knowledge_base/fixtures/README.md`.
 
 #### High-level Interfaces
 There are three main interaction flows with our feature that include a number of different pages. Rather than describe specific files, we will describe how a user walks through sequences of pages. Quoted phrases are intended to identify specific pages.
 
-A normal user browsing the Knowledge Base starts on the "landing page." This presents a list of published game guides, a search bar for finding specific guides, and links to log-in/contribute a guide. 
+A normal user browsing the Knowledge Base starts on the "landing page." This presents a list of published game guides, a search bar for finding specific guides, and links to log in and contribute a guide. 
 
 Once a user has contributed a guide, they are now a "contributor" and can "manage their guides." This presents as a list of previously-submitted guides, the current status, and a link to view feedback from moderators. They can also resubmit if a guide is in "request change" status.
 
 Finally, moderators are given their own custom views to manage published and pending guides. From the landing page, they can access the moderator dashboard which displays a list of pending guides. They can also access a second management view containing a list of games with accepted guides. This page allows them to change which guide is published and therefore displayed to users for any game.
 
 #### Markdown Parsing System
-We were particularly interested in how to convert Markdown text into something that can be rendered within Django. We began implementing a parser in the sandbox before transitioning the functionality into the Knowledge Base subapp. We debated using an external Wiki library, but we ultimately built our own implementation by extending an existing Markdown parser to prevent code injection (removing HTML tags and JS code contained within a Markdown submission) and external links. It supports formatting such as *italics*, **bold text**, and `codeblocks` (with 3 backticks). We included CSS examples to `src/static/css/knowledge-base/markdown.css` that demonstrates how to add additional styles. There are also other sandbox-supported features that haven't been transferred to the ChiGame parser yet:
+We were particularly interested in how to convert Markdown text into something that can be rendered within Django. We began implementing a parser in the sandbox before transitioning the functionality into the Knowledge Base subapp. We debated using an external Wiki library, but we ultimately built our own implementation by extending an existing Markdown parser to prevent code injection (removing HTML tags and JS code contained within a Markdown submission) and external links. It supports formatting such as *italics*, **bold text**, and `codeblocks` (with 3 backticks). We included CSS examples in `src/static/css/knowledge-base/markdown.css` that demonstrate how to add additional styles. There are also other sandbox-supported features that haven't been transferred to the ChiGame parser yet:
 
 - The **Game Link Extension** converts game references to clickable links
 - The **Code Block Extension** enhances code block handling with language detection
 - The **Table Extension** improves table rendering with Bootstrap styling
 - The **Image Extension** secures image handling with lazy loading
 
-In general, the main security features implemented are (1) CSS-highlighted content sanitization, (2) link validation and sanitization, (3) resource loading restrictions, and (4) cache control for sensitive content. The additional extensions above can be a great first feature for future teams to implement.
+These additional extensions can be a great first feature for future teams to implement. In general, the main security features implemented are (1) CSS-highlighted content sanitization, (2) link validation and sanitization, (3) resource loading restrictions, and (4) cache control for sensitive content. 
 
 #### Notifications
-As a small quality of life feature, we added notifications to provide real-time feedback to users. It is implemented on top of Django's message framework. We've implemented the feature across a few key areas, and we think that future work might want to consider adding this functionality to other areas of the Knowledge Base. First, contributors receive confirmation when their guides are implemented. Second, moderators receive notifications when guides are received for review. Both have different displays depending on review action (accepted vs. rejected).
+As a small quality-of-life feature, we added notifications to provide real-time feedback to users. It is implemented on top of Django's message framework. We've implemented the feature across a few key areas, and we think that future work might want to consider adding this functionality to other areas of the Knowledge Base. First, contributors receive confirmation when their guides are implemented. Second, moderators receive notifications when guides are received for review. Both have different displays depending on review action (accepted vs. rejected).
 
 ### Dependencies
 Our feature's implementation relies on a number of existing libraries and functionalities, provided by ChiGame and external resources. The Knowledge Base is stable at the time of writing, so there should not be any need to debug the interactions with these dependencies. 
