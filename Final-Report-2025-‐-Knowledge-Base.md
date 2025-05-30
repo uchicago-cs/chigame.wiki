@@ -35,14 +35,14 @@ Once a user has contributed a guide, they are now a "contributor" and can "manag
 Finally, moderators are given their own custom views to manage published and pending guides. From the landing page, they can access the moderator dashboard which displays a list of pending guides. They can also access a second management view containing a list of games with accepted guides. This page allows them to change which guide is published and therefore displayed to users for any game.
 
 #### Markdown Parsing System
-We were particular interested in how to convert Markdown text into something that can be rendered within Django. We began implementing a parser in the sandbox before transitioning the functionality into the Knowledge Base subapp. We debated using an external library, but we ultimately built our own implementation by extending an existing parser to prevent code injection (removing HTML tags and JS code contained within a markdown submission) and external links. It supports formatting such as *italics*, **bold text**, and `codeblocks` (3 backticks). We included CSS examples to `src/static/css/knowledge-base/markdown.css` to demonstrate how to add additional styles. There are also other sandbox supported features that haven't been transferred to the ChiGame parser yet:
+We were particularly interested in how to convert Markdown text into something that can be rendered within Django. We began implementing a parser in the sandbox before transitioning the functionality into the Knowledge Base subapp. We debated using an external Wiki library, but we ultimately built our own implementation by extending an existing Markdown parser to prevent code injection (removing HTML tags and JS code contained within a Markdown submission) and external links. It supports formatting such as *italics*, **bold text**, and `codeblocks` (with 3 backticks). We included CSS examples to `src/static/css/knowledge-base/markdown.css` that demonstrates how to add additional styles. There are also other sandbox-supported features that haven't been transferred to the ChiGame parser yet:
 
 - The **Game Link Extension** converts game references to clickable links
 - The **Code Block Extension** enhances code block handling with language detection
 - The **Table Extension** improves table rendering with Bootstrap styling
 - The **Image Extension** secures image handling with lazy loading
 
-In general, the main security features implemented are (1) CSS-highlighted content sanitization, (2) link validation and sanitization, (3) resource loading restrictions, and (4) cache control for sensitive content.
+In general, the main security features implemented are (1) CSS-highlighted content sanitization, (2) link validation and sanitization, (3) resource loading restrictions, and (4) cache control for sensitive content. The additional extensions above can be a great first feature for future teams to implement.
 
 #### Notifications
 As a small quality of life feature, we added notifications to provide real-time feedback to users. It is implemented on top of Django's message framework. We've implemented the feature across a few key areas, and we think that future work might want to consider adding this functionality to other areas of the Knowledge Base. First, contributors receive confirmation when their guides are implemented. Second, moderators receive notifications when guides are received for review. Both have different displays depending on review action (accepted vs. rejected).
@@ -60,6 +60,7 @@ While we try to mainly use `Bootstrap` for styling, we often defined our own cus
 There are four improvements future CMSC220 Knowledge base teams can consider:
 
 1. **Render Table of Content for Guide Detail Page**
+    
     Currently, the guide detail page for each single guide lacks a "Table of Content" portion. This feature is implemented in the sandbox markdown parser, and should be integrated into the knowledge base codebase. We hope that a user can click on a section or subsection on the table of content, and jump to that guide region. Future work can start by integrating according to the sandbox feature, and then make improvements from there.
 
     > Issues related: #1579, "Integrate Table of Content from Markdown Parser to Guide Detail Page"
