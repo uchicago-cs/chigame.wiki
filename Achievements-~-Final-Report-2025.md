@@ -1,7 +1,7 @@
 # Final Report
 ## Design and Implementation
 
-###Frontend design
+### Frontend design
 
 The frontend implementation includes HTML, javascript and css.
 **User Profile Display**
