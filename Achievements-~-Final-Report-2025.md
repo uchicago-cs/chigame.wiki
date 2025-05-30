@@ -1,7 +1,7 @@
 # Final Report
 ## Design and Implementation
 
-### Frontend design
+## Frontend design
 
 The frontend implementation includes HTML, javascript and css.
 **User Profile Display**
@@ -25,11 +25,11 @@ The frontend implementation includes HTML, javascript and css.
 - Expand buttons reveal full descriptions for long text
 - Progress bars show animated completion percentages
 
-### Backend Logic
+## Backend Logic
 
 The backend handles user data and achievement tracking through Django views.
 
-## **Models**
+### **Models**
 
 We created two models for achievements: `Achievement` and `UserAchievement`. We also relied on the `User` (from the user team) and `Game` (from the game team) models.
 
