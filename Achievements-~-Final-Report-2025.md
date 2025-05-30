@@ -1,6 +1,8 @@
 # Final Report
 ## Design and Implementation
 
+An achievement is a trophy awarded to the player for their dedication and skills in a game. The achievements feature, which is a completely new feature to Chigame, allows users to earn achievements from games when certain conditions are met. These conditions are set by the game developers. It also allows users to display their achievements on their profiles. Our implementation of achievements features consists of the front-end design (the way achievements are displayed on users’ profiles) and back-end logic (models and views).
+
 ## Frontend design
 
 The frontend implementation includes HTML, javascript and css.
