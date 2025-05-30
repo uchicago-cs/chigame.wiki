@@ -29,6 +29,71 @@ The frontend implementation includes HTML, javascript and css.
 
 The backend handles user data and achievement tracking through Django views.
 
+## **Models**
+
+We created two models for achievements: `Achievement` and `UserAchievement`. We also relied on the `User` (from the user team) and `Game` (from the game team) models.
+
+### `Achievement` Model
+
+```python
+class Achievement(models.Model):
+
+    class Rarity(models.IntegerChoices):
+        COMMON = 1, 'Common'
+        UNCOMMON = 2, 'Uncommon'
+        RARE = 3, 'Rare'
+        PRECIOUS = 4, 'Precious'
+
+    name = models.TextField()
+    description = models.TextField(null=True, blank=True)
+    spoiler = models.BooleanField()
+    rarity = models.IntegerField(choices=Rarity.choices)
+    game = models.ForeignKey(Game, on_delete=models.CASCADE)
+    threshold = models.FloatField(null=True, blank=True, default=1)
+```
+
+In the `Achievement` model, the `game` attribute relies on the `Game` model.
+
+### `Game` Model (from `games/models.py`)
+
+```python
+class Game(models.Model):
+    name = models.TextField()
+    description = models.TextField()
+    year_published = models.IntegerField(null=True, blank=True)
+    users = models.ManyToManyField(User, related_name="games", blank=True)
+    # etc.
+```
+
+### `UserAchievement` Model
+
+```python
+class UserAchievement(models.Model):
+    user = models.ForeignKey(User, on_delete=models.CASCADE)
+    achievement = models.ForeignKey(Achievement, on_delete=models.CASCADE)
+    pinned = models.BooleanField()
+    date_earned = models.DateTimeField()
+    last_updated = models.DateTimeField(null=True, blank=True)
+    progress = models.FloatField(null=True, blank=True, default=1)
+
+    class Meta:
+        unique_together = (("user", "achievement"),)
+```
+
+The `UserAchievement` attribute `user` relies on the `User` model.
+
+### `User` Model (from `users/models.py`)
+
+```python
+class User(AbstractUser):
+    name = models.CharField(_("Name of User"), blank=True, max_length=255)
+    first_name = None  # type: ignore
+    last_name = None   # type: ignore
+    email = models.EmailField(_("email address"), unique=True)
+    # etc.
+```
+
+
 **User Profile and Achievement Processing**
 - Generates complete user profile pages with all achievement data
 - Processes raw achievement data and adds display-ready information
