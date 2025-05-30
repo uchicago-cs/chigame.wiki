@@ -45,6 +45,9 @@
   * [Scraping BGG Categories and Mechanics](./Games-~-Scraping-Categories-and-Mechanics-from-BGG)
   * [Game Name Autocompletion](./Games-~-Game-Name-Autocompletion)
 
+* Game Management
+  * [Final Report 2025 - Game Management](./Final-Report-2025-‐-Game-Management)
+
 * Interactive Fiction
   * [User Stories](./Interactive-Fiction-~-User-Stories)
   * [Uploading Twine File Documentation](./Interactive-Fiction-~-Uploading-Twine-File-Documentation)
