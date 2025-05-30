@@ -2,6 +2,7 @@
 ## Design and Implementation
 
 ###Frontend design
+
 The frontend implementation includes HTML, javascript and css.
 **User Profile Display**
 - Displays first letter fallback of user's name
