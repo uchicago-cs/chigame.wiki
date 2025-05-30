@@ -49,11 +49,14 @@ Display user profile images instead of initials: currently, the “profile image
 
 The following are follow up features that are currently issues in the GitHub ChiGame SCRUM board.
 
-More robust admin interface for testing: #1571
+**More robust admin interface for testing: #1571** - This task could involve changing how data validation is done in the UserAchievement model or adding some specifications to the admin interface itself to allow for better testing and feedback.
 
-Be able to see friends' achievement pages: #1583
+**Be able to see friends' achievement pages: #1583** - This future goal goes along with friending, which isn’t entirely within the scope of the achievements feature. Nevertheless, completing this task would allow users to visit their friends’ achievements pages and see their friends' progress (view only)
 
-Disable pinning achievements for other users: #1570
+**Disable pinning achievements for other users: #1570** - Building on the previous issue, while we want users to be able to view their friends’ achievements, some permissions logic still needs to be implemented, including making sure users cannot pin/unpin other users’ achievements 
 
-UI improvements to collapsing descriptions: #1563
+**UI improvements to collapsing descriptions: #1563** - This is a smaller task that involves redesigning the frontend look of the collapse button. This button is in place to collapse/expand long achievement descriptions, but future teams can make the design of the button a little more intuitive or reflective of typical collapse buttons. 
+
+**Display user profile images instead of initials** - Currently, the “profile images” only show users’ initials instead of actual images. Ideally, the achievements page will display the user’s profile picture if it exists. 
+
 
