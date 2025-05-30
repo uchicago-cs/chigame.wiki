@@ -81,6 +81,7 @@
   * [Tournaments ~ Tables.md](https://github.com/uchicago-cs/chigame/wiki/Tournaments-~-Tables.md)
   * [Limitations for Users Creating Tournaments](./Tournaments-~-Limitations-for-Users-Creating-Tournaments)
   * [Implementing Live Chat in Tournament](./Tournaments-~-Implementing-the-Live-Chat-in-Tournaments)
+  * [Final Report 2025 ‐ Tournaments](./Final-Report-2025-‐-Tournaments)
 
 * Users & Friending
   * [User Stories](./Users-&-Friending-~-User-Stories)
