@@ -21,6 +21,7 @@ Since LiveChat was a new feature, we kept things relatively simple and didn’t 
 - Message deletion so users can remove their own messages.
 - Togglable profanity filtering for cleaner conversations.
 - Context menu (right-click on a message) for some of the options described above.
+- Floating and centered full-page chat view
 
 Each of these ties into models, `consumers.py`, their own files, or dedicated views, all of which are covered in more depth throughout the rest of this report.
 
@@ -276,3 +277,10 @@ A potential solution would be to query a list of chats the user is in and displa
 Right now, features like muting/blocking users are not fully implemented, and reporting users hasn’t been added at all.  
 
 As the game scales, user safety will become increasingly important. A centralized system for managing these issues would be a huge improvement.  
+
+### Bug Fixes
+A few bugs and user experience gaps should be addressed to ensure a fully smooth and stable live chat experience:
+- Improve reply scrolling reliability - ensure it works for freshly sent messages
+- Fix inconsistent behavior with context menu where it doesn't appear for some messages
+- Fix issue where usernames occasionally fail to display correctly when consecutive messages are sent
+- Add unauthenticated access handling - implement proper redirection or feedback when unauthenticated users try to access chat (currently results in a crash)
