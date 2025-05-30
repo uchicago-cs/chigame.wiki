@@ -1,7 +1,12 @@
-# Final Report
+# CMSC 22000 Final Report
+
+**Quarter**: Spring 2025
+
+**Feature**: Achievements
+
 ## Design and Implementation
 
-An achievement is a trophy awarded to the player for their dedication and skills in a game. The achievements feature, which is a completely new feature to ChiGame, allows users to earn achievements from games when certain conditions are met. These conditions are set by the game developers. It also allows users to display their achievements on their profiles. Our implementation of achievements features consists of the front-end design (the way achievements are displayed on users’ profiles) and back-end logic (models and views).
+An achievement is a trophy awarded to a player for their dedication and skills in a game. The achievements feature, which is a completely new feature to Chigame, allows users to earn achievements from games when certain conditions are met. These conditions are set by the game developers, so every game has its own unique set of achievements, which users can earn and display on their profiles. Our implementation of the achievements feature consists of the front-end design (the way achievements are displayed on users’ profiles) and back-end logic (models and views).
 
 ## Frontend design
 
@@ -15,6 +20,7 @@ The backend handles user data and achievement tracking through Django views.
 
 ### **Models**
 
+
 ## **Achievement Models Overview**
 
 As part of our contributions to ChiGame, we implemented two primary models to support the achievement system: `Achievement` and `UserAchievement`. These models enable the tracking, customization, and display of player progress across different games.
@@ -22,8 +28,32 @@ As part of our contributions to ChiGame, we implemented two primary models to su
 - **Achievement Model**:  
   Represents an individual achievement that can be earned within a game. Each achievement is associated with a specific game and contains fields such as a name, description, rarity level (e.g., Common, Rare), spoiler flag, and an optional progress threshold. The spoiler flag is a boolean that marks if the achievement would reveal story elements of the game it is associated with. The rarity of the achievement is defined by integers, with 1 being the most common and 4 being the most rare (common to precious). The progress threshold is meant for achievements that may need a certain criteria to be unlocked, rather than unlocking in a binary fashion based on circumstances ("obtain 7 coins", compared to "beat the boss").
 
+class Achievement(models.Model):
+* class Rarity(models.IntegerChoices):
+  * COMMON = 1, ‘Common’
+  * UNCOMMON = 2, ‘Uncommon’
+  * RARE = 3, ‘Rare’
+  * PRECIOUS = 4, ‘Precious’
+* name = models.TextField()
+* description = models.TextField(null=True, blank=True)
+* spoiler = models.BooleanField()
+* rarity = models.IntegerField(choices=Rarity.choices)
+* game = models.ForeignKey(Game, on_delete = models.CASCADE)
+* threshold = models.FloatField(null=True, blank=True, default=1)
+
+
 - **UserAchievement Model**:  
   Tracks a specific user's progress on a given achievement. This includes whether the achievement is pinned, the date it was earned, the last time it was updated, and current progress. It establishes a many-to-one relationship between users and achievements.
+
+class UserAchievement(models.Model):
+* user = models.ForeignKey(User, on_delete = models.CASCADE)
+* achievement = models.ForeignKey(Achievement, on_delete = models.CASCADE)
+* pinned = models.BooleanField()
+* date_earned = models.DateTimeField()
+* last_updated = models.DateTimeField(null=True, blank=True)
+* progress = models.FloatField(null=True, blank=True, default=1)
+* class Meta:
+  * unique_together = (user, achievement)
 
 These models rely on existing `User` and `Game` models provided by the user and game teams, respectively.
 
