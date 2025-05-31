@@ -84,14 +84,25 @@ Common issues, such as running npm commands in the wrong directory or port confl
 ## Next Steps
 
 The next steps for the ChiGame frontend involve implementing functionality, increasing user activity, and creating new features. Some new improvements/features that we have identified that could be implemented in the future are as follows:
+
 Collaborate with API team: In order to connect the front end features to the backend logic and functionality of Chigame, we need to utilize API’s. Communication between our team and the API team will allow for a smoother integration of functionality, potentially requesting the API team for a specific API to be implemented and then using that in our frontend implementation.
+
 Implement Game Screens: There isn’t a UI design for playing games yet. Design a UI for how Chigame looks when you are playing games, and use iframes(?) to embed the game into the screen. Reference the logic that the game teams have used to embed their games into the Django fronted.
+
 Game Creation Page (Issue #973 - Make game creation page): Users should be able to create their own Interactive Fiction games in Twine and upload it to the site. Make a game creation page referencing the one that the IF team uses in the Django backend for creating and uploading Twine IF games to the site.
+
 Search Bar Functionality (Issue  #1060 - Add functionality to search bar): There is currently a search bar in the navigation bar once a user is logged in. This search bar takes text input, but unfortunately we did not get to making it functional. A future improvement could be to implement this functionality so users can search for other users, games, tournaments, etc.
+
 Create User Inbox (Issue #1160 - Create Inbox for User Profiles Team): We created an inbox idea based upon a rough outline from the Users and Profiles Team, but their team decided to add new features that were not included in the original prototype. Due to this, in future courses, this team should collaborate with the User and Profiles team to re-prototype the inbox, implement the page, and work on functionality.  
+
 Create Pop-Up Notifications (Issue #713 - Create Pop-up Notifications for User Profiles and Friending Team): This quarter, we were able to create a pop-up notification prototype that the User Profiles and Friending Team approved, but we were unable to actually implement this. So in future quarters, this team could collaborate again with Users and Friending in order to bring this idea to life. 
+
 Making the site Mobile Friendly: Right now, everything looks best on desktop. There is not yet been time dedicated to making the site optimized on mobile devices, which we think, could be a task for future programmers.
+
 Saved/Favorite Game list: Lets users bookmark/save games. Perhaps, storing it locally, then later link it to their profile with backend support.
+
 404/Error Pages: Right now, routing to unknown paths only gives an error page. Adding a simple “Page not Found” (maybe, with a Chigame design) and route to it on fallback.
+
 Dark Mode Toggle: Gamers love dark mode. Use Vue state or local storage to toggle it from light to dark.
+
 Adding Animations: Adding animations and transitions, especially loading screens, could add some engagement and polish to the site. Use @vueuse/motion or just basic CSS to help page-switching look more polished.
