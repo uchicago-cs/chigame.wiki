@@ -1,4 +1,10 @@
-# Design and Implementation
+# CMSC 22000 Final report
+
+**Quarter**: Spring 2025
+
+**Feature**: Interactive Fiction
+
+## Design and Implementation
 
 Our team was the first to implement the Interactive Fiction (IF) functionality within the ChiGame platform, aimed at supporting creators who use tools like Twine to publish their story-driven, single-player games. The goal was to create a full pipeline—from upload to public play—for showcasing interactive fiction on the platform in a way that preserves the unique traits of IF while staying consistent with the general ChiGame UX/UI principles. Traditional game submission on ChiGame includes elements like player limits and match mechanics, which are irrelevant for IF titles. Interactive fiction is, by nature, self-paced and single-player, and the design of our components reflects this core distinction. To accommodate this, we built a separate game creation interface specifically for IF games, while integrating the rest of the user experience with shared platform components like genre selection, label tagging, and media upload.
 
@@ -45,9 +51,9 @@ Under the hood, to support Interactive Fiction (IF) on ChiGame, we extended the 
 
 ---
 
-# Next Steps
+## Next Steps
 
-## Issues to be addressed in Backlog:
+# Issues to be addressed in Backlog:
 
 This quarter, we have been able to implement basic functionality for users to upload interactive fiction games. We have included a few possible next steps to improve user experience and increase functionality.
 
