@@ -6,10 +6,12 @@
 
 ## Design and Implementation
 
-Why we chose vue
+Why we chose vue:
+
 We selected Vue.js for the ChiGame frontend due to its easy learning curve, dynamic capabilities, and strong community support. Vue’s architecture is component-based, which allows for modular and maintainable code, which is ideal for a project that will be handed off to future teams in upcoming quarters. Its clean rendering and data binding simplify the development of dynamic, interactive user interfaces. Additionally, Vue’s documentation and tools (such as Vue CLI and Vite) makes everything run smoother, making fixes easier.
 
-How it works
+How it works:
+
 The frontend is organized into multiple files and directories, each serving a specific purpose. Major pages of the ChiGame website (Home, Games, Lobbies, Tournaments, Forums, and Profile) are each implemented as individual Vue components located in `frontend/vue/src/pages`. These page components are responsible for rendering the main content for each route and often contain or import additional child components for specific UI elements.
 
 Reusable UI elements, such as the navigation bar, footer, and various form components, are stored in `frontend/vue/src/components`. This separation ensures that common interface elements remain consistent across the site and can be easily updated in one place.
@@ -20,12 +22,14 @@ Routing between pages is handled by Vue Router, with all routes defined in `fron
 
 Most of our scripts are written using Vue’s Composition API, which provides a more flexible and powerful way to organize logic compared to the older Options API. This makes it easier to share logic between components and adapt to future changes in Vue’s ecosystem.
 
-Dependencies
+Dependencies:
+
 Our Vue implementation is designed to be fully decoupled from the Django backend, communicating exclusively through RESTful API calls. This separation allows frontend and backend teams to work more independently and makes it easier to test and deploy each part of the system. The frontend relies on API endpoints provided by the Django server for tasks such as user authentication, fetching forum posts, and managing tournaments. As a result, the Django server must be running in a separate terminal window alongside the Vue development server.
 
 In addition to core Vue dependencies, we use `Axios` for making HTTP requests to the backend APIs. `Axios` is a promise-based HTTP client that simplifies sending requests and handling responses, including error handling and token management for authentication. For our image carousel feature, we use the `Swiper` library, which provides a responsive, touch-friendly slider that enhances the visual appeal of the site.
 
-How to run
+How to run:
+
 To run the frontend of ChiGame, we do it locally through Vue. Currently, this version has a massive visual difference from the base Django server of ChiGame.
 
 To run the Vue frontend locally from the ChiGame directory in Linux:
@@ -48,7 +52,8 @@ To connect to the backend, you must also start the Django server in another term
 Authentication
 Our authentication system is built on Django’s `simple-jwt` library, which issues JWT tokens for secure, stateless authentication. We have a set of API endpoints (defined in the loginpatterns section of `src/chigame/api/urls.py`) that handle login, logout, user registration, and token validation. On the frontend, authentication logic is encapsulated in a Vue composable (`frontend/vue/src/composables/auth.js`), which manages token storage, checks login status, and updates the UI accordingly.
 
-Pages
+Pages:
+
 Currently, we have created the following pages. Almost all of these need to be linked to the backend to be made fully functional:
 AboutPage.vue
 ForumsPage.vue
