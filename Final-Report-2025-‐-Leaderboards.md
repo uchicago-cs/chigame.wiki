@@ -6,34 +6,35 @@
 
 ## Design and Implementation
 
-Leaderboard Base Models:
+**Leaderboard Base Models**:
 	The design of the models was based mainly on the user stories that we had come up with. The models that we decided to design and implement were Leaderboard, LeaderboardEntry, Metric, MetricScore, and Region. A LeaderboardEntry is a singular entry on a Leaderboard; the entry references a specific user and is also connected to a Leaderboard and MetricScore. The Leaderboard houses all of the LeaderboardEntries and is connected to a game. There can be multiple Metrics defined for a game, and each Metric will have a MetricScore that tracks how well the user is doing along the associated Metric. The Region model is basically a location region that was built for region-based filtering.
 	There are dependencies to other models found in the Chigame code base; the UserProfile model from the users sub-app is referenced, and the Game and Match models from the games sub-app. 
 
-Privacy Setting Models / Views / Forms / Templates:
+**Privacy Setting Models / Views / Forms / Templates**:
 	The design of this feature was based on the user story where someone wants to opt out entirely from a leaderboard or where they want to stay on the leaderboard but want to remain anonymous. In terms of models, there is only one new model, LeaderboardPrivacySetting. This tracks the opt-out and anonymous status associated with a user, leaderboard, and game. Obviously, it depends on the UserProfile model from the users subapp, and it depends on the Game model from the games subapp.
 	This model also includes a method that gets a specific user’s setting where the associated game and leaderboard are optionally provided. This operates in a specific hierarchy from highest to lowest priority: Specific leaderboard setting -> Game-level setting -> Global setting. Basically, it looks for a leaderboard-specific setting, then a game-wide setting, then a setting for the entire site.  
 There is a form associated with the views to alter and set settings. Basically it allows the user to click a checkbox for the setting that they want to set, opt-out or anonymous. There are 3 new views for this feature: one for listing all settings, one for managing a setting, and one for deleting the setting. The “manage” view basically allows one to either set a new setting or alter an existing one. Found in the frontend, form, and model are a few protections for basically forcing the user to either opt-out or anonymous; it does not make any sense for the user to be both opted out and anonymous for the same leaderboard.
 
 	
-API Integration:
+**API Integration**:
 In collaboration with the API team, we began implementing the leaderboards API. Two endpoints were introduced in Django REST Framework: POST /api/games/{game_id}/scores/ stores a player’s MetricScore and updates the corresponding LeaderboardEntry, while GET /api/games/{game_id}/leaderboard/ returns the leaderboard for a game, ordered by its default metric. Both routes build on the existing Game, Match, and UserProfile models and leverage the new leaderboard models (Leaderboard, LeaderboardEntry, Metric, MetricScore).
 
-Data Visualizations:
+** Data Visualizations **:
 The data visualizations so far are designed as horizontal bar charts. There is a different bar chart for each scoring metric. There are also bar charts for each scoring metric for each game. Currently, the scoring metrics and games for which there are bar chart visualizations are based on the fixture data (scoring metrics: points earned, minutes played, games won; games: chess, checkers, backgammon). The structure of the bar charts implementation is by different views for each game and scoring metric. Within views.py, there is a separate function for displaying the bar charts for each scoring metric. The bar chart visualizations were implemented in a single bar chart HTML file using the chart.js library. This HTML file also implements the tiers, which were added for each type of scoring metric, with corresponding badges in the form of emojis. These badges are displayed alongside the players’ names as labels on the bar charts.
 
-Leaderboard View:
 
 
-Landing Page View:
+** Landing Page View **:
 We created a view, leaderboards_landing, that loads the landing page (roughly laid out according to our Wireframes). In Chigame home (base.html), we added ‘Leaderboards’ to the nav bar, and it loads the landing page. The landing page shows an entry for each game, and the corresponding leader and leader region, that when clicked, redirects the user to the leaderboard for that game and metric (more on metric below). 
 There are dropdowns for “Default view metric” (DVM) and “Anonymity”. The DVM dropdown will control which metric is used to rank the players for the selected game. The three DVMs that we implemented are “Points”, “Games Won”, and “Time Played”, as we felt that these are the only three metrics that could reasonably used to rank players across any game (assuming someone creates a standardized “Points” metric like ExP), whereas metrics like “Goals” or “Captures” are game specific, and would thus be implemented by the game devs (according to an API that the leaderboards team could help create). Note that we were unable to merge a small number of changes that are required for the DVM dropdown to work. To make it work, you MUST modify leaderboards/[views.py](http://views.py/) according to PR 1578 (7 lines of code). 
 The second dropdown, “Anonymity”, will be selectable when you apply the changes above, but it should be removed nonetheless because privacy settings eventually got implemented at leaderboards/privacy (our miscommunication). 
 We also considered implementing a feature to show the rank and username of the logged in player in the landing page (when they are logged in) but never got around to it. The final note about our landing page is that we applied some light CSS styling, but it was somewhat last minute and can definitely be improved upon (and be made more in line with the rest of the website). 
 
-Filtering:
+** Filtering **:
 The filtering functionality for leaderboards was implemented to enhance the user experience by allowing customization and region-specific views. Key enhancements include filtering leaderboard entries based on regions, where users can specify a region parameter to view rankings relevant to a specific geographic area. Additionally, the filtering logic incorporates tier-based categorization of scores, providing visual representations like badges and tier names for metrics such as “Points,” “Games Won,” and “Time Played.” This not only adds an interactive visual appeal but also helps users understand their standings effectively.
-Next Steps
+
+
+##Next Steps
 Specific tasks:
 Apply modifications to leaderboards/[views.py](http://views.py/) from PR 1578
 This should be task #1. Per the Landing Page View section in Design and Implementation above, these small changes are required to make the user able to load a game leaderboard ranked by different metrics (as opposed to being stuck on “Points”).
