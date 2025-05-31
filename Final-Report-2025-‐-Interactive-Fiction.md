@@ -53,9 +53,7 @@ Under the hood, to support Interactive Fiction (IF) on ChiGame, we extended the 
 
 ## Next Steps
 
-# Issues to be addressed in Backlog:
-
-This quarter, we have been able to implement basic functionality for users to upload interactive fiction games. We have included a few possible next steps to improve user experience and increase functionality.
+This quarter, we have been able to implement basic functionality for users to upload interactive fiction games. We have included a few possible next steps and issues to be addressed in order to improve user experience and increase functionality.
 
 The first possible step is to add functionality to genre choice in IF_create_game.html. This step is preliminarily discussed in Issue #1460. In the IF_game_create.html, there is a placeholder drop down for a genre choice that is nonfunctional. Genre choices need to be created, populated, and integrated as potentially another model in Chigame with a ManytoMany feature. Then, drop down functionality should be implemented on IF_create_game.html for users to pick from given Genres to assign to their game.
 
