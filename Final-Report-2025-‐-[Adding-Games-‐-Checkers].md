@@ -66,17 +66,26 @@ The following list is a recommendation for future teams to consider adding.
 * Score wins and losses in the Chigame database for each player. This may require editing the existing models or adding new models entirely. 
 * Feature wishlist (also check out the checkers user stories on the wiki for more ideas!) :
 > * Pressing `h` generates a random move hint. Improve the UI/UX of this feature and make it provide a better hint.
-* > Implement different game modes. For example, allow the users to change the time limit of a game or add increments. Right now, the game only supports (5+0).
-* > Make the pieces draggable in addition to being clickable.
-* > In the real implementation, show the players’ usernames and profile pictures instead of the generic player ‘red’ and ‘black.'
-* > Implement move history functionality by displaying a table on the side that shows all past moves. Users can navigate through the game by pressing the left and right arrow keys to view previous or next board states. Please note that this was attempted but failed due to unknown reasons. Our best guess was that we were sending two concurrent POST requests (one to update the board once the player makes a move, and one to store the old board’s state) and this was causing issues with the database. Perhaps the easiest fix around this would be to just send one POST request. 
-* > Implement more and better sound effects to the game.
-* > Ensure that highlighting potential moves also works for promoted pieces as they currently do not highlight backward moves.
-* > Allow the bot to move promoted pieces as the current bots do not have the capability to move a piece backwards. 
-* > Force users to make capturing jumps if one is available (although this is entirely dependent on your decisions regarding the rules of the game).
-* > Allow the bot to take over for a player midway through a turn.
-* > Animate the movement of a promoted piece’s crown after a capturing jump.
-* > The crown logo is currently drawn beneath the piece due to a visual bug and should be fixed. It is important to note that this is just a visual bug and does not affect whether the piece is promoted or not. 
-* > Fix the issue where the previous move indicator does not scale properly with the board scaling. To recreate this, make a move and then rescale the board. This can be easily fixed by ensuring that the previous move indicator rescales properly. 
-* > Fix the issue where toggling colorblind mode on and off produces a visual bug for the red turn indicator. The indicator right now shows a black piece, however, this is just a visual bug and does not affect the gameplay. 
+> * Implement different game modes. For example, allow the users to change the time limit of a game or add increments. Right now, the game only supports (5+0).
+> * Make the pieces draggable in addition to being clickable.
+> * In the real implementation, show the players’ usernames and profile pictures instead of the generic player ‘red’ and ‘black.'
+> * Implement move history functionality by displaying a table on the side that shows all past moves. Users can navigate through the game by pressing the left and right arrow keys to view previous or next board states. Please note that this was attempted but failed due to unknown reasons. Our best guess was that we were sending two concurrent POST requests (one to update the board once the player makes a move, and one to store the old board’s state) and this was causing issues with the database. Perhaps the easiest fix around this would be to just send one POST request. 
+> * Implement more and better sound effects to the game.
+> * Ensure that highlighting potential moves also works for promoted pieces as they currently do not highlight backward moves.
+> * Allow the bot to move promoted pieces as the current bots do not have the capability to move a piece backwards. 
+> * Force users to make capturing jumps if one is available (although this is entirely dependent on your decisions regarding the rules of the game).
+> * Allow the bot to take over for a player midway through a turn.
+> * Animate the movement of a promoted piece’s crown after a capturing jump.
+> * The crown logo is currently drawn beneath the piece due to a visual bug and should be fixed. It is important to note that this is just a visual bug and does not affect whether the piece is promoted or not. 
+> * Fix the issue where the previous move indicator does not scale properly with the board scaling. To recreate this, make a move and then rescale the board. This can be easily fixed by ensuring that the previous move indicator rescales properly. 
+> * Fix the issue where toggling colorblind mode on and off produces a visual bug for the red turn indicator. The indicator right now shows a black piece, however, this is just a visual bug and does not affect the gameplay. 
+
+* Integrate checkers with more Chigame features:
+> * Achievements: some example of this include capturing your first piece, winning a game, getting a king promotion. 
+> * Tournaments
+> * In-game messages/taunts: this could be incorporated with the live chat feature. 
+* Add more features to Chigame to make playing checkers better:
+> * Report cheating and bad sportsmanship
+
+
 
