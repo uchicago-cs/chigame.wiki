@@ -19,26 +19,33 @@ There are currently two implementations of the checkers game: one within the `sr
 Checkers is, at its core, an 8x8 grid of rectangles with circles on top. The rectangles represent the checkers board and the circles represent the checkers pieces. 
 
 ### **Sandbox implementation**
-- Promoted pieces have an SVG image of a crown drawn on top. We have implemented most of the basic checkers rules, including king promotions, multi capture, capturing, winning, losing, forfeiting, and drawing.
- - In addition to basic checkers functionality, we added some quality of life features in a navbar, settings menu, and informational overlays. These features could likely be extended to games other than checkers, too.
-    - The navbar contains:
-      - A forfeit button, allowing a player to surrender
-      - An offer draw button, which, on click, sends a popup to  the other player asking them to accept or reject the offer. On an accept, the game is ended, otherwise the game continues.
-      - A button to toggle a bot on or off so that single player games can be played
-      - A button that links to the wiki page for the rules to be referenced during play 
-    - The settings menu contains:
-      - Colorblind mode to change the color of the pieces
-      - Coordinates to display grid markings
-      - Mute to turn on sounds
-      - Volume slider to adjust the strength of  sounds
-      - Resize slider to adjust the size of the board
-    - The overlays contain:
-      - The score and time of each player
-      - The winner of the game
-      - Winning prompt changes depending on method of win
-      - A play again prompt
-        - Clicking yes will reset the game
-        - Clicking no will display a spinning piece and a prompt relevant to the winning player 
+The sandbox implementation has a fully functional checkers game. Pieces can move, capture, multi-capture, and be promoted to kings. The king pieces have an SVG image of a crown drawn on top, but there exists a bug in the `dev` branch that draws the image below the piece. The king piece, however, still functions properly and can move backwards or forwards one tile. The implementation also includes winning, losing, forfeiting, and tieing. Everytime a player makes a move, the game switches to the other player’s turn, although this is not tied to a player’s account (i.e. you are essentially taking turns playing as both players in one tab). 
+
+Some additional features include highlighting a piece with a white outline when clicked, highlighting the potential moves a piece can make, and a previous turn indicator. The ability to multi-capture is done using the highlighting potential moves function. For example, let's say that the red piece can capture two black pieces through a multi-capture. The player will have a choice to either complete a single capture and end their round or complete the multi-capture and end their round. Note that either choice is completed in one move. By highlighting potential moves, the game allows the player to either capture one piece or both pieces in one turn. This simplifies things as the game will not need to keep track if the player can capture another piece after already capturing one piece. 
+
+In addition to these basic checkers functionalities, we added some quality of life features in the navbar, settings menu, and an informational overlay. These features could likely be extended to games other than checkers, too.
+
+The navbar’s features include:
+* A forfeit button, allowing a player to surrender
+* An offer draw button, which, on click, sends a popup to the other player asking them to accept or reject the offer. On an accept, the game is ended, otherwise the game continues. 
+* A button to toggle a bot on or off so that single player games can be played
+* A button that links to the wiki page for the rules to be referenced during play
+
+The settings’ features include:
+* A colorblind mode to change the color of the pieces. There is currently a small bug that affects the color of the turn indicator of the red piece (making it a black piece) when a user toggles the colorblind mode on then off. This does not affect the gameplay but is just a visual bug, as it will still be the red player’s turn.
+* Coordinates to display grid markings
+* A mute button to turn on sounds which can also be toggled by pressing `m` on the keyboard
+* A volume slider to adjust the strength of sounds
+* A resize slider to adjust the size of the board. There is currently another small bug where resizing the board will resize the previous move indicator incorrectly. To recreate this, make a move and then rescale the board. This can be easily fixed by ensuring that the previous move indicator rescales properly. 
+
+The overlays contain:
+* The score and time of each player. The timer currently begins once the red player makes a move, however, there is a small bug where toggling on the bot will start the red player’s timer. 
+* The winner of the game
+* A winning prompt that changes depending on method of win
+* A play again prompt
+* Clicking yes will reset the game
+* Clicking no will display a spinning piece and a prompt relevant to the winning player
+
 
 ### **Chigame implementation** (in src/chigame/static/checkers-prototype) <br>
 **IMPORTANT:** Please note that the Chigame implementation currently has a conflict with the dev branch due to the addition of line 348 in `src/config/settings/base.py` that reads `"rest_framework.authentication.SessionAuthentication"`. This is an addition from the Achievements team which was required for their game demo. After communicating with them, it may be possible to remove this line entirely as their demo was just to show off their achievements’ functionality and will not necessarily be part of the actual Chigame achievement. If this line is not commented out or deleted, this will prevent the user from sending POST requests to update the `state` of the board. 
