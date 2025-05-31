@@ -29,6 +29,7 @@ The navbar’s features include:
 * A forfeit button, allowing a player to surrender
 * An offer draw button, which, on click, sends a popup to the other player asking them to accept or reject the offer. On an accept, the game is ended, otherwise the game continues. 
 * A button to toggle a bot on or off so that single player games can be played
+> * The bot has three different stages: easy, medium, hard. The easy bot makes random moves, the medium bot captures when it can, and the hard bot runs through a more sophisticated algorithm to determine the best possible move. 
 * A button that links to the wiki page for the rules to be referenced during play
 
 The settings’ features include:
